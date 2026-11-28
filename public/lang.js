@@ -101,7 +101,21 @@
         continue;
       }
 
-      const hit = dict && dict[key];
+      let hit = dict && dict[key];
+
+      // 老批次词条的键被剥掉了句尾标点，这里去掉标点再查一次
+      if (!hit || !hit[lang]) {
+        const stripped = key.replace(/[。！？；：，、.!?;:,]+$/, '').trim();
+        const tailPunct = key.slice(stripped.length);
+        if (stripped && stripped !== key && dict && dict[stripped] && dict[stripped][lang]) {
+          hit = dict[stripped];
+          const lead = base.match(/^\s*/)[0];
+          const tailWs = base.match(/\s*$/)[0];
+          node.nodeValue = lead + hit[lang] + tailPunct + tailWs;
+          continue;
+        }
+      }
+
       if (hit && hit[lang]) {
         const lead = base.match(/^\s*/)[0];
         const tail = base.match(/\s*$/)[0];
