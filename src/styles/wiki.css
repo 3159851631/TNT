@@ -1383,3 +1383,38 @@ body.wiki-body { overflow-x: hidden; }
   background: rgba(198, 164, 104, 0.12);
   letter-spacing: 0.04em;
 }
+
+
+/* ---- 语言切换器（右下角固定）---- */
+.lang-switch {
+  position: fixed;
+  right: 14px;
+  bottom: 14px;
+  z-index: 9999;
+  display: flex;
+  gap: 2px;
+  padding: 3px;
+  border: 1px solid var(--w-line, rgba(198,164,104,0.28));
+  background: rgba(10, 14, 11, 0.9);
+  backdrop-filter: blur(6px);
+}
+.lang-switch button {
+  padding: 4px 8px;
+  border: 0;
+  background: transparent;
+  font-family: var(--mono, ui-monospace, monospace);
+  font-size: 9px;
+  letter-spacing: 0.08em;
+  color: var(--w-muted, #8b8574);
+  cursor: pointer;
+  transition: color .18s, background .18s;
+}
+.lang-switch button:hover { color: var(--w-ink, #ece6d6); }
+.lang-switch button.is-active {
+  background: rgba(198, 164, 104, 0.16);
+  color: var(--w-gold, #c6a468);
+}
+@media (max-width: 700px) {
+  .lang-switch { right: 8px; bottom: 8px; }
+  .lang-switch button { padding: 3px 6px; font-size: 8.5px; }
+}
