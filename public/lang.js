@@ -229,6 +229,18 @@
     document.dispatchEvent(new CustomEvent('tnt:lang', { detail: { lang } }));
   }
 
+  // 点击用 document 级委托：ClientRouter 换页后按钮被重建也不会丢监听
+  function onDocClick(e) {
+    const btn = e.target && e.target.closest ? e.target.closest('[data-lang-btn]') : null;
+    if (!btn) return;
+    e.preventDefault();
+    const lang = btn.getAttribute('data-lang-btn');
+    store.set(lang);
+    loadDict()
+      .then(() => apply(lang))
+      .catch((err) => console.error('[i18n] 切换失败', err));
+  }
+
   function buildSwitch() {
     if (document.querySelector('[data-lang-switch]')) return;
     const box = document.createElement('div');
@@ -240,17 +252,17 @@
     ).join('');
     document.body.appendChild(box);
 
-    box.addEventListener('click', (e) => {
-      const btn = e.target.closest('[data-lang-btn]');
-      if (!btn) return;
-      const lang = btn.getAttribute('data-lang-btn');
-      store.set(lang);
-      loadDict().then(() => apply(lang));
-    });
+    // 监听已改为 document 级委托（见 onDocClick）
   }
+
+  let delegated = false;
 
   function init() {
     buildSwitch();
+    if (!delegated) {
+      document.addEventListener('click', onDocClick, true);
+      delegated = true;
+    }
     const lang = store.get();
     updateSwitch(lang);
     if (lang !== 'zh') {
@@ -266,6 +278,12 @@
     current: () => current,
     reload: () => { dict = null; loading = null; return loadDict().then(() => apply(current)); },
   };
+
+  document.addEventListener('astro:page-load', () => {
+    buildSwitch();
+    if (!delegated) { document.addEventListener('click', onDocClick, true); delegated = true; }
+    if (current !== 'zh') loadDict().then(() => apply(current));
+  });
 
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', init, { once: true });
