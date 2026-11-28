@@ -1,0 +1,4552 @@
+{
+"全部": {
+"en": "All",
+"ja": "すべて",
+"ko": "전체"
+},
+"分类": {
+"en": "Category",
+"ja": "カテゴリ",
+"ko": "카테고리"
+},
+"制作站": {
+"en": "Crafting Station",
+"ja": "製作ステーション",
+"ko": "제작 스테이션"
+},
+"最后更新：2026-10-20": {
+"en": "Last updated: 2026-10-20",
+"ja": "最終更新：2026-10-20",
+"ko": "최종 업데이트: 2026-10-20"
+},
+"海啸": {
+"en": "Tsunami",
+"ja": "大津波",
+"ko": "해일"
+},
+"视频": {
+"en": "Videos",
+"ja": "動画",
+"ko": "영상"
+},
+"丝绸": {
+"en": "Silk",
+"ja": "絹",
+"ko": "비단"
+},
+"丢失的刀": {
+"en": "Lost Blade",
+"ja": "失われた刀",
+"ko": "잃어버린 칼"
+},
+"中级魔法书": {
+"en": "Intermediate Spellbook",
+"ja": "中級魔法書",
+"ko": "중급 마법서"
+},
+"仙人掌": {
+"en": "Cactus",
+"ja": "サボテン",
+"ko": "선인장"
+},
+"仙人掌法杖": {
+"en": "Cactus Staff",
+"ja": "サボテンの杖",
+"ko": "선인장 지팡이"
+},
+"低级黑暗魔法书": {
+"en": "Lesser Dark Spellbook",
+"ja": "下級闇魔法書",
+"ko": "하급 암흑 마법서"
+},
+"光之护符": {
+"en": "Amulet of Light",
+"ja": "光の護符",
+"ko": "빛의 부적"
+},
+"关闭": {
+"en": "Close",
+"ja": "閉じる",
+"ko": "닫기"
+},
+"冥月之弓": {
+"en": "Nethermoon Bow",
+"ja": "冥月の弓",
+"ko": "명월의 활"
+},
+"冰刃": {
+"en": "Frost Edge",
+"ja": "氷刃",
+"ko": "얼음 칼날"
+},
+"冰晶之刃": {
+"en": "Ice Crystal Blade",
+"ja": "氷晶の刃",
+"ko": "빙정의 칼날"
+},
+"冰棘爆裂弹": {
+"en": "Ice Thorn Burst",
+"ja": "氷棘爆裂弾",
+"ko": "빙극 폭렬탄"
+},
+"冰棘陷阱": {
+"en": "Ice Thorn Trap",
+"ja": "氷棘の罠",
+"ko": "빙극 함정"
+},
+"冰焰魔法书": {
+"en": "Frostflame Spellbook",
+"ja": "氷炎魔法書",
+"ko": "빙염 마법서"
+},
+"冰球发射器": {
+"en": "Ice Ball Launcher",
+"ja": "氷球発射装置",
+"ko": "얼음공 발사기"
+},
+"凝胶发射器": {
+"en": "Gel Launcher",
+"ja": "ゲル発射装置",
+"ko": "젤 발사기"
+},
+"初学者魔法书": {
+"en": "Novice Spellbook",
+"ja": "初級者魔法書",
+"ko": "초보자 마법서"
+},
+"剧情": {
+"en": "Story",
+"ja": "ストーリー",
+"ko": "스토리"
+},
+"加强版火焰魔法书": {
+"en": "Enhanced Fire Spellbook",
+"ja": "強化版火炎魔法書",
+"ko": "강화판 화염 마법서"
+},
+"半神之刃": {
+"en": "Demigod's Blade",
+"ja": "半神の刃",
+"ko": "반신의 칼날"
+},
+"南瓜": {
+"en": "Pumpkin",
+"ja": "カボチャ",
+"ko": "호박"
+},
+"南瓜炸弹": {
+"en": "Pumpkin Bomb",
+"ja": "カボチャ爆弾",
+"ko": "호박 폭탄"
+},
+"卡卡修战斧": {
+"en": "Kakashi Battle Axe",
+"ja": "カカシの戦斧",
+"ko": "카카시 전투 도끼"
+},
+"卡奇大法师的魔法书": {
+"en": "Archmage Kachi's Spellbook",
+"ja": "大魔道士カチの魔法書",
+"ko": "대마법사 카치의 마법서"
+},
+"叛逆之怒": {
+"en": "Wrath of Rebellion",
+"ja": "叛逆の怒り",
+"ko": "반역의 분노"
+},
+"圣辉裁决弹": {
+"en": "Radiant Judgment Shot",
+"ja": "聖輝裁決弾",
+"ko": "성휘 재결탄"
+},
+"圣辉裁决阵": {
+"en": "Radiant Judgment Array",
+"ja": "聖輝裁決陣",
+"ko": "성휘 재결진"
+},
+"地下城黑血之刃": {
+"en": "Dungeon Blackblood Blade",
+"ja": "ダンジョンの黒血刃",
+"ko": "던전 흑혈 칼날"
+},
+"大地弓箭": {
+"en": "Earth Bow",
+"ja": "大地の弓",
+"ko": "대지의 활"
+},
+"太阳神的目录": {
+"en": "Sun God's Catalog",
+"ja": "太陽神の目録",
+"ko": "태양신의 목록"
+},
+"夺血鬼齿·无限": {
+"en": "Blooddrain Demon Fang · Infinity",
+"ja": "奪血鬼牙・無限",
+"ko": "탈혈귀아 · 무한"
+},
+"寒冰弓": {
+"en": "Frost Bow",
+"ja": "氷結の弓",
+"ko": "빙결의 활"
+},
+"寒冰法杖": {
+"en": "Frost Staff",
+"ja": "氷結の杖",
+"ko": "빙결의 지팡이"
+},
+"寒霜冻结晶": {
+"en": "Frostbound Crystal",
+"ja": "寒霜凍結晶",
+"ko": "서리 동결정"
+},
+"带电骨片": {
+"en": "Charged Bone Shard",
+"ja": "帯電骨片",
+"ko": "대전 골편"
+},
+"影噬禁域": {
+"en": "Shadowdevour Forbidden Zone",
+"ja": "影喰の禁域",
+"ko": "그림자 포식의 금역"
+},
+"影蚀虚空球": {
+"en": "Shadoweat Void Orb",
+"ja": "影蝕虚空球",
+"ko": "영식 허공구"
+},
+"微型太阳": {
+"en": "Miniature Sun",
+"ja": "ミニ太陽",
+"ko": "미니 태양"
+},
+"无疲灵辉护符": {
+"en": "Tireless Spiritlight Amulet",
+"ja": "無疲の霊輝護符",
+"ko": "무피의 영휘 부적"
+},
+"星闪之剑": {
+"en": "Starflash Sword",
+"ja": "星閃の剣",
+"ko": "성섬의 검"
+},
+"晨星祈光弓": {
+"en": "Morningstar Prayer Bow",
+"ja": "明星祈光の弓",
+"ko": "샛별 기광의 활"
+},
+"暗影低语": {
+"en": "Shadow Whisper",
+"ja": "影の囁き",
+"ko": "그림자 속삭임"
+},
+"木剑": {
+"en": "Wooden Sword",
+"ja": "木の剣",
+"ko": "나무 검"
+},
+"木弓": {
+"en": "Wooden Bow",
+"ja": "木の弓",
+"ko": "나무 활"
+},
+"木板": {
+"en": "Wooden Plank",
+"ja": "木の板",
+"ko": "나무 판자"
+},
+"木棍": {
+"en": "Wooden Stick",
+"ja": "木の棒",
+"ko": "나무 막대기"
+},
+"极寒庇护戒": {
+"en": "Bittercold Ward Ring",
+"ja": "極寒の加護指輪",
+"ko": "극한의 가호 반지"
+},
+"极炎庇护戒": {
+"en": "Blazing Ward Ring",
+"ja": "極炎の加護指輪",
+"ko": "극염의 가호 반지"
+},
+"枯木": {
+"en": "Deadwood",
+"ja": "枯れ木",
+"ko": "고목"
+},
+"枯木弓": {
+"en": "Deadwood Bow",
+"ja": "枯れ木の弓",
+"ko": "고목 활"
+},
+"枯木法杖": {
+"en": "Deadwood Staff",
+"ja": "枯れ木の杖",
+"ko": "고목 지팡이"
+},
+"毒泡": {
+"en": "Poison Bubble",
+"ja": "毒の泡",
+"ko": "독거품"
+},
+"毒疱弓": {
+"en": "Poison Blister Bow",
+"ja": "毒疱の弓",
+"ko": "독포의 활"
+},
+"毒藤弯刀": {
+"en": "Poison Vine Scimitar",
+"ja": "毒蔦のシミター",
+"ko": "독덩굴 시미터"
+},
+"毒雨": {
+"en": "Poison Rain",
+"ja": "毒の雨",
+"ko": "독비"
+},
+"水泡": {
+"en": "Water Bubble",
+"ja": "水の泡",
+"ko": "물거품"
+},
+"水系法杖": {
+"en": "Water Staff",
+"ja": "水系の杖",
+"ko": "물 속성 지팡이"
+},
+"水龙卷": {
+"en": "Waterspout",
+"ja": "水竜巻",
+"ko": "물 회오리"
+},
+"永冻之弦": {
+"en": "String of Eternal Frost",
+"ja": "永凍の弦",
+"ko": "영동의 현"
+},
+"泡泡头": {
+"en": "Bubble Head",
+"ja": "バブルヘッド",
+"ko": "버블 헤드"
+},
+"波纹剑": {
+"en": "Ripple Sword",
+"ja": "波紋の剣",
+"ko": "파문검"
+},
+"海月之弓": {
+"en": "Seamoon Bow",
+"ja": "海月の弓",
+"ko": "해월의 활"
+},
+"海神巨尺": {
+"en": "Sea God's Great Ruler",
+"ja": "海神の大尺",
+"ko": "해신의 거대한 자"
+},
+"深海涡旋弹": {
+"en": "Deepsea Vortex Bolt",
+"ja": "深海渦旋弾",
+"ko": "심해 와선탄"
+},
+"深海鸣潮戟": {
+"en": "Deepsea Tidecall Halberd",
+"ja": "深海鳴潮の戟",
+"ko": "심해 명조의 극"
+},
+"深渊低语者": {
+"en": "Abyss Whisperer",
+"ja": "深淵の囁き手",
+"ko": "심연의 속삭이는 자"
+},
+"渴望的弓弩": {
+"en": "Crossbow of Desire",
+"ja": "渇望の弩",
+"ko": "갈망의 쇠뇌"
+},
+"潮刃·碧浪之剑": {
+"en": "Tideblade · Sword of Azure Waves",
+"ja": "潮刃・碧浪の剣",
+"ko": "조인 · 벽랑의 검"
+},
+"潮汐回响": {
+"en": "Tidal Echo",
+"ja": "潮汐の残響",
+"ko": "조석의 메아리"
+},
+"潮汐束缚阵": {
+"en": "Tidal Binding Array",
+"ja": "潮汐束縛陣",
+"ko": "조석 속박진"
+},
+"潮汐鳞片": {
+"en": "Tidal Scale",
+"ja": "潮汐の鱗",
+"ko": "조석 비늘"
+},
+"潮流弓": {
+"en": "Tidal Current Bow",
+"ja": "潮流の弓",
+"ko": "조류의 활"
+},
+"激荡电流": {
+"en": "Raging Current",
+"ja": "激流電流",
+"ko": "격류 전류"
+},
+"火焰魔法书": {
+"en": "Fire Spellbook",
+"ja": "火炎魔法書",
+"ko": "화염 마법서"
+},
+"火球法杖": {
+"en": "Fireball Staff",
+"ja": "火球の杖",
+"ko": "화염구 지팡이"
+},
+"火耀岩": {
+"en": "Fireglow Stone",
+"ja": "火耀岩",
+"ko": "화요암"
+},
+"火药": {
+"en": "Gunpowder",
+"ja": "火薬",
+"ko": "화약"
+},
+"灵木": {
+"en": "Spiritwood",
+"ja": "霊木",
+"ko": "영목"
+},
+"灵木法杖": {
+"en": "Spiritwood Staff",
+"ja": "霊木の杖",
+"ko": "영목 지팡이"
+},
+"灵辉花瓣": {
+"en": "Spiritlight Petal",
+"ja": "霊輝の花びら",
+"ko": "영휘 꽃잎"
+},
+"炎杀号角": {
+"en": "Flamekill War Horn",
+"ja": "炎殺の角笛",
+"ko": "염살의 뿔피리"
+},
+"炎虫之剑": {
+"en": "Flamebug Sword",
+"ja": "炎虫の剣",
+"ko": "염충의 검"
+},
+"炎霜双生吊坠": {
+"en": "Flamefrost Twin Pendant",
+"ja": "炎霜の双生ペンダント",
+"ko": "염상 쌍생 펜던트"
+},
+"炼狱弓": {
+"en": "Purgatory Bow",
+"ja": "煉獄の弓",
+"ko": "연옥의 활"
+},
+"烈焰弓箭": {
+"en": "Blaze Bow",
+"ja": "烈焰の弓",
+"ko": "열염의 활"
+},
+"熔火喷涌机关": {
+"en": "Molten Eruption Mechanism",
+"ja": "熔火噴出機関",
+"ko": "용화 분출 기관"
+},
+"熔火燃烧瓶": {
+"en": "Molten Fire Flask",
+"ja": "熔火の火炎瓶",
+"ko": "용화 화염병"
+},
+"燧石": {
+"en": "Flint",
+"ja": "火打石",
+"ko": "부싯돌"
+},
+"爆炎火核": {
+"en": "Blast Flame Core",
+"ja": "爆炎の火核",
+"ko": "폭염 화핵"
+},
+"爆炎焚烧阵": {
+"en": "Blast Flame Array",
+"ja": "爆炎焚焼陣",
+"ko": "폭염 소각진"
+},
+"爆破法杖": {
+"en": "Demolition Staff",
+"ja": "爆破の杖",
+"ko": "폭파 지팡이"
+},
+"猎魔人之刃": {
+"en": "Demon Hunter's Blade",
+"ja": "魔物狩人の刃",
+"ko": "마물 사냥꾼의 칼날"
+},
+"王·弓": {
+"en": "King's Bow",
+"ja": "王の弓",
+"ko": "왕의 활"
+},
+"玻璃瓶": {
+"en": "Glass Bottle",
+"ja": "ガラス瓶",
+"ko": "유리병"
+},
+"瘴毒扩散瓶": {
+"en": "Miasma Flask",
+"ja": "瘴毒拡散瓶",
+"ko": "장독 확산병"
+},
+"瘴毒扩散阵": {
+"en": "Miasma Diffusion Array",
+"ja": "瘴毒拡散陣",
+"ko": "장독 확산진"
+},
+"石剑": {
+"en": "Stone Sword",
+"ja": "石の剣",
+"ko": "돌 검"
+},
+"石头": {
+"en": "Stone",
+"ja": "石",
+"ko": "돌"
+},
+"砂铁": {
+"en": "Iron Sand",
+"ja": "砂鉄",
+"ko": "사철"
+},
+"砂铁之刃": {
+"en": "Iron Sand Blade",
+"ja": "砂鉄の刃",
+"ko": "사철의 칼날"
+},
+"碧海流光弓": {
+"en": "Azure Sea Shimmer Bow",
+"ja": "碧海流光の弓",
+"ko": "벽해 유광의 활"
+},
+"空气水压缩魔导球": {
+"en": "Air-Water Compression Magical Orb",
+"ja": "空気水圧縮魔導球",
+"ko": "공기수 압축 마도구"
+},
+"空辉·天穹之弓": {
+"en": "Skyglow · Firmament Bow",
+"ja": "空輝・天穹の弓",
+"ko": "공휘 · 천궁의 활"
+},
+"类型": {
+"en": "Type",
+"ja": "タイプ",
+"ko": "유형"
+},
+"精灵公主的硬币": {
+"en": "Elf Princess's Coin",
+"ja": "エルフ姫の硬貨",
+"ko": "엘프 공주의 동전"
+},
+"精炼铁": {
+"en": "Refined Iron",
+"ja": "精錬鉄",
+"ko": "정련철"
+},
+"精炼铜": {
+"en": "Refined Copper",
+"ja": "精錬銅",
+"ko": "정련동"
+},
+"耀光·璀璨明珠": {
+"en": "Radiant Gleam · Dazzling Pearl",
+"ja": "耀光・璀璨珠",
+"ko": "요광 · 찬란한 진주"
+},
+"老鼠夹": {
+"en": "Mousetrap",
+"ja": "ねずみ取り",
+"ko": "쥐덫"
+},
+"腐朽法杖": {
+"en": "Decayed Staff",
+"ja": "朽ちた杖",
+"ko": "부후 지팡이"
+},
+"自制雷管": {
+"en": "Homemade Detonator",
+"ja": "手製起爆装置",
+"ko": "자제 뇌관"
+},
+"草": {
+"en": "Grass",
+"ja": "草",
+"ko": "풀"
+},
+"草皮藤蔓弓箭": {
+"en": "Turf Vine Bow",
+"ja": "草皮蔦の弓",
+"ko": "잔디 덩굴 활"
+},
+"藤蔓": {
+"en": "Vine",
+"ja": "蔦",
+"ko": "덩굴"
+},
+"藤蔓法杖": {
+"en": "Vine Staff",
+"ja": "蔦の杖",
+"ko": "덩굴 지팡이"
+},
+"虚无截断锯": {
+"en": "Void Sever Saw",
+"ja": "虚無截断の鋸",
+"ko": "허무 절단톱"
+},
+"蜘蛛丝": {
+"en": "Spider Silk",
+"ja": "蜘蛛の糸",
+"ko": "거미줄"
+},
+"行者之徽": {
+"en": "Wayfarer's Emblem",
+"ja": "旅人の徽章",
+"ko": "나그네의 휘장"
+},
+"被诅咒的刀": {
+"en": "Cursed Blade",
+"ja": "呪われた刀",
+"ko": "저주받은 칼"
+},
+"诅咒之书": {
+"en": "Book of Curses",
+"ja": "呪いの書",
+"ko": "저주의 서"
+},
+"赤龙斩": {
+"en": "Red Dragon Slash",
+"ja": "赤龍斬",
+"ko": "적룡참"
+},
+"轰雷感应地雷": {
+"en": "Thunder Sensor Mine",
+"ja": "轟雷感知地雷",
+"ko": "굉뢰 감응 지뢰"
+},
+"轰雷跳跃弹": {
+"en": "Thunder Jump Bolt",
+"ja": "轟雷跳躍弾",
+"ko": "굉뢰 도약탄"
+},
+"轻薄兽皮": {
+"en": "Light Hide",
+"ja": "薄手の獣皮",
+"ko": "얇은 가죽"
+},
+"辉光巨斧": {
+"en": "Radiant Great Axe",
+"ja": "輝光の大斧",
+"ko": "휘광 대부"
+},
+"辛哉·辉耀之剑": {
+"en": "Shinsai · Sword of Radiance",
+"ja": "辛哉・輝耀の剣",
+"ko": "신재 · 휘요의 검"
+},
+"近战武器": {
+"en": "Melee Weapon",
+"ja": "近接武器",
+"ko": "근접 무기"
+},
+"远程武器": {
+"en": "Ranged Weapon",
+"ja": "遠距離武器",
+"ko": "원거리 무기"
+},
+"金剑": {
+"en": "Golden Sword",
+"ja": "金の剣",
+"ko": "금 검"
+},
+"金弓": {
+"en": "Golden Bow",
+"ja": "金の弓",
+"ko": "금 활"
+},
+"铜剑": {
+"en": "Copper Sword",
+"ja": "銅の剣",
+"ko": "구리 검"
+},
+"铜弓": {
+"en": "Copper Bow",
+"ja": "銅の弓",
+"ko": "구리 활"
+},
+"铜锤": {
+"en": "Copper Hammer",
+"ja": "銅の槌",
+"ko": "구리 망치"
+},
+"长矛": {
+"en": "Spear",
+"ja": "長槍",
+"ko": "장창"
+},
+"闪电魔法书": {
+"en": "Lightning Spellbook",
+"ja": "雷光魔法書",
+"ko": "번개 마법서"
+},
+"阜岩火之刃": {
+"en": "Fuyan Flame Blade",
+"ja": "阜岩火の刃",
+"ko": "부암 화염의 칼날"
+},
+"雷之弓": {
+"en": "Thunder Bow",
+"ja": "雷の弓",
+"ko": "뇌의 활"
+},
+"雷罚·天鸣之刃": {
+"en": "Thunder Verdict · Skyrend Blade",
+"ja": "雷罰・天鳴の刃",
+"ko": "뇌벌 · 천명의 칼날"
+},
+"雷霆裁决": {
+"en": "Thunder Judgment",
+"ja": "雷霆裁決",
+"ko": "뇌정 재결"
+},
+"雷鸣木": {
+"en": "Thunderwood",
+"ja": "雷鳴木",
+"ko": "뇌명목"
+},
+"雷鸣震荡球": {
+"en": "Thunderclap Shock Orb",
+"ja": "雷鳴振動球",
+"ko": "뇌명 진동구"
+},
+"霜冻禁行阵": {
+"en": "Frost Barrier Array",
+"ja": "霜凍禁行陣",
+"ko": "서리 금행진"
+},
+"霜月寒弓": {
+"en": "Frostmoon Bow",
+"ja": "霜月寒弓",
+"ko": "상월 한궁"
+},
+"霜棱寒晶杖": {
+"en": "Frost Prism Staff",
+"ja": "霜稜寒晶の杖",
+"ko": "상릉 한정 지팡이"
+},
+"风之魔法杖": {
+"en": "Wind Magic Staff",
+"ja": "風の魔法杖",
+"ko": "바람의 마법 지팡이"
+},
+"高级魔法书": {
+"en": "Advanced Spellbook",
+"ja": "上級魔法書",
+"ko": "상급 마법서"
+},
+"高级黑暗魔法书": {
+"en": "Advanced Dark Spellbook",
+"ja": "上級闇魔法書",
+"ko": "상급 암흑 마법서"
+},
+"鬼牙刀": {
+"en": "Oni Fang Blade",
+"ja": "鬼牙の刀",
+"ko": "귀아도"
+},
+"魔力精华": {
+"en": "Magic Essence",
+"ja": "魔力のエキス",
+"ko": "마력 정수"
+},
+"魔法武器": {
+"en": "Magic Weapon",
+"ja": "魔法武器",
+"ko": "마법 무기"
+},
+"鲛人之泪": {
+"en": "Mermaid's Tear",
+"ja": "人魚の涙",
+"ko": "인어의 눈물"
+},
+"CONTENT NOTICE / 内容提示": {
+"en": "CONTENT NOTICE / Content Notice",
+"ja": "CONTENT NOTICE / 内容に関する注意",
+"ko": "CONTENT NOTICE / 콘텐츠 안내"
+},
+"MONSTERS / 怪物": {
+"en": "MONSTERS / Monsters",
+"ja": "MONSTERS / モンスター",
+"ko": "MONSTERS / 몬스터"
+},
+"tony的弓": {
+"en": "Tony's Bow",
+"ja": "トニーの弓",
+"ko": "토니의 활"
+},
+"一年没洗的袜子": {
+"en": "Sock Unwashed for a Year",
+"ja": "一年洗っていない靴下",
+"ko": "1년 동안 빨지 않은 양말"
+},
+"世界地图": {
+"en": "World Map",
+"ja": "ワールドマップ",
+"ko": "세계 지도"
+},
+"云翼核心": {
+"en": "Cloudwing Core",
+"ja": "雲翼の核心",
+"ko": "운익 핵심"
+},
+"五宗罪": {
+"en": "Five Deadly Sins",
+"ja": "五宗罪",
+"ko": "오종죄"
+},
+"亡灵结晶": {
+"en": "Undead Crystal",
+"ja": "亡霊の結晶",
+"ko": "망령 결정"
+},
+"伯爵魔法书": {
+"en": "Count's Spellbook",
+"ja": "伯爵の魔法書",
+"ko": "백작의 마법서"
+},
+"全部作品": {
+"en": "All Works",
+"ja": "作品一覧",
+"ko": "전체 작품"
+},
+"关于": {
+"en": "About",
+"ja": "プロフィール",
+"ko": "소개"
+},
+"兽皮": {
+"en": "Beast Hide",
+"ja": "獣皮",
+"ko": "짐승 가죽"
+},
+"冰晶女皇·雪女（冰晶之刃）": {
+"en": "Ice Crystal Empress · Yuki-onna (Ice Crystal Blade)",
+"ja": "氷晶女皇・雪女（氷晶の刃）",
+"ko": "빙정 여제 · 설녀 (빙정의 칼날)"
+},
+"冰焰石": {
+"en": "Frostflame Stone",
+"ja": "氷炎石",
+"ko": "빙염석"
+},
+"凝胶": {
+"en": "Gel",
+"ja": "ゲル",
+"ko": "젤"
+},
+"初始森林": {
+"en": "Starting Forest",
+"ja": "始まりの森",
+"ko": "초기 숲"
+},
+"初学者法杖": {
+"en": "Novice Staff",
+"ja": "初級者の杖",
+"ko": "초보자 지팡이"
+},
+"匕首": {
+"en": "Dagger",
+"ja": "短剣",
+"ko": "단검"
+},
+"区域": {
+"en": "Region",
+"ja": "地域",
+"ko": "지역"
+},
+"华丽弓": {
+"en": "Ornate Bow",
+"ja": "華麗な弓",
+"ko": "화려한 활"
+},
+"华丽西洋剑": {
+"en": "Ornate Rapier",
+"ja": "華麗なレイピア",
+"ko": "화려한 레이피어"
+},
+"卡卡魔法书": {
+"en": "Kaka's Spellbook",
+"ja": "カカの魔法書",
+"ko": "카카의 마법서"
+},
+"卡德尔·维迦": {
+"en": "Kadel Vega",
+"ja": "カデル・ヴェガ",
+"ko": "카델 베가"
+},
+"原生态金钢剑": {
+"en": "Primal Steel Sword",
+"ja": "原初の金鋼剣",
+"ko": "원시 금강검"
+},
+"可合成": {
+"en": "Synthesizable",
+"ja": "合成可能",
+"ko": "합성 가능"
+},
+"吸血鬼之书": {
+"en": "Vampire's Book",
+"ja": "吸血鬼の書",
+"ko": "흡혈귀의 서"
+},
+"哥布林弓": {
+"en": "Goblin Bow",
+"ja": "ゴブリンの弓",
+"ko": "고블린 활"
+},
+"哥布林短刀": {
+"en": "Goblin Dagger",
+"ja": "ゴブリンの短刀",
+"ko": "고블린 단도"
+},
+"哥布林长矛": {
+"en": "Goblin Spear",
+"ja": "ゴブリンの長槍",
+"ko": "고블린 장창"
+},
+"回灵藤": {
+"en": "Spirit Return Vine",
+"ja": "回霊の蔦",
+"ko": "회령 덩굴"
+},
+"地牢（无限地下城）": {
+"en": "Dungeon (Endless Dungeon)",
+"ja": "ダンジョン（無限地下城）",
+"ko": "던전 (무한 지하성)"
+},
+"基础锻造台": {
+"en": "Basic Forge",
+"ja": "基本の鍛冶台",
+"ko": "기본 단조대"
+},
+"复合弓": {
+"en": "Composite Bow",
+"ja": "複合弓",
+"ko": "복합궁"
+},
+"夏日泡浮": {
+"en": "Summer Bubble Float",
+"ja": "夏の泡浮き",
+"ko": "여름 거품 부표"
+},
+"大冒险家魔法书": {
+"en": "Great Adventurer's Spellbook",
+"ja": "大冒険者の魔法書",
+"ko": "대모험가의 마법서"
+},
+"大地之力": {
+"en": "Power of the Earth",
+"ja": "大地の力",
+"ko": "대지의 힘"
+},
+"大地巨刃": {
+"en": "Great Earth Blade",
+"ja": "大地の巨刃",
+"ko": "대지의 대검"
+},
+"大法师吊坠": {
+"en": "Archmage's Pendant",
+"ja": "大魔道士のペンダント",
+"ko": "대마법사 펜던트"
+},
+"大王花怪": {
+"en": "Rafflesia Beast",
+"ja": "ラフレシア怪",
+"ko": "대왕화 괴물"
+},
+"天空城（魔羽天城）": {
+"en": "Sky City (Demonwing Sky Citadel)",
+"ja": "天空城（魔羽天城）",
+"ko": "천공성 (마우천성)"
+},
+"天罚": {
+"en": "Divine Punishment",
+"ja": "天罰",
+"ko": "천벌"
+},
+"太阳石": {
+"en": "Sunstone",
+"ja": "太陽石",
+"ko": "태양석"
+},
+"太阳石剑→闪光": {
+"en": "Sunstone Sword → Flash",
+"ja": "太陽石剣→閃光",
+"ko": "태양석검→섬광"
+},
+"寒霜斧→冰川": {
+"en": "Frost Axe → Glacier",
+"ja": "寒霜斧→氷河",
+"ko": "서리 도끼→빙하"
+},
+"层级": {
+"en": "Tier",
+"ja": "ティア",
+"ko": "등급"
+},
+"屏障法杖": {
+"en": "Barrier Staff",
+"ja": "障壁の杖",
+"ko": "장벽 지팡이"
+},
+"屠龙剑": {
+"en": "Dragonslayer",
+"ja": "竜殺しの剣",
+"ko": "용살검"
+},
+"山下小镇": {
+"en": "Foothill Town",
+"ja": "山麓の町",
+"ko": "산기슭 마을"
+},
+"巨型·蚀铁蟹咩咩（空气水压缩魔导球）": {
+"en": "Giant · Iron-Eating Crab Miemie (Air-Water Compression Magical Orb)",
+"ja": "巨型・蝕鉄蟹メイメイ（空気水圧縮魔導球）",
+"ko": "거형 · 식철게 메이메이 (공기수 압축 마도구)"
+},
+"巨型龙骨": {
+"en": "Giant Dragon Bone",
+"ja": "巨大な竜骨",
+"ko": "거대 용골"
+},
+"巫师法杖": {
+"en": "Wizard Staff",
+"ja": "魔術師の杖",
+"ko": "마법사 지팡이"
+},
+"巴哈姆特龙神之子（龙鳞项坠）": {
+"en": "Son of Bahamut the Dragon God (Dragon Scale Pendant)",
+"ja": "竜神バハムートの子（竜鱗のペンダント）",
+"ko": "용신 바하무트의 아들 (용비늘 목걸이)"
+},
+"巴尼尔山脉·伯爵（夺血鬼齿·无限）": {
+"en": "Banir Mountains · Count (Blooddrain Demon Fang · Infinity)",
+"ja": "バニル山脈・伯爵（奪血鬼牙・無限）",
+"ko": "바니르 산맥 · 백작 (탈혈귀아 · 무한)"
+},
+"幻影弓": {
+"en": "Phantom Bow",
+"ja": "幻影の弓",
+"ko": "환영의 활"
+},
+"幽冥双刀→暗裔": {
+"en": "Nether Twin Blades → Darkborn",
+"ja": "幽冥双刀→暗裔",
+"ko": "유명 쌍도→암예"
+},
+"异能珊瑚": {
+"en": "Esper Coral",
+"ja": "異能珊瑚",
+"ko": "이능 산호"
+},
+"异能锻造台": {
+"en": "Esper Forge",
+"ja": "異能の鍛冶台",
+"ko": "이능 단조대"
+},
+"待补充": {
+"en": "TBA",
+"ja": "準備中",
+"ko": "추후 추가"
+},
+"微信": {
+"en": "WeChat",
+"ja": "WeChat",
+"ko": "위챗"
+},
+"情绪戳手": {
+"en": "Emotion Poker",
+"ja": "感情つつきの手",
+"ko": "감정 찌르는 손"
+},
+"手枪": {
+"en": "Pistol",
+"ja": "拳銃",
+"ko": "권총"
+},
+"手雷": {
+"en": "Grenade",
+"ja": "手榴弾",
+"ko": "수류탄"
+},
+"投掷 / 陷阱": {
+"en": "Throwing / Traps",
+"ja": "投擲 / 罠",
+"ko": "투척 / 함정"
+},
+"新海神佩利伽（海神巨尺）": {
+"en": "New Sea God Periga (Sea God's Great Ruler)",
+"ja": "新海神ペリガ（海神の大尺）",
+"ko": "신해신 페리가 (해신의 거대한 자)"
+},
+"无尽的邪恶": {
+"en": "Endless Evil",
+"ja": "終わりなき悪",
+"ko": "끝없는 악"
+},
+"日辉圣典→审判": {
+"en": "Sunradiance Codex → Judgment",
+"ja": "日輝聖典→審判",
+"ko": "일휘 성전→심판"
+},
+"星云浮怪火焰魔法书": {
+"en": "Nebula Drifter Fire Spellbook",
+"ja": "星雲浮怪の火炎魔法書",
+"ko": "성운 부유괴 화염 마법서"
+},
+"星光吞噬者": {
+"en": "Starlight Devourer",
+"ja": "星光の吞噬者",
+"ko": "성광 포식자"
+},
+"星辰碎片": {
+"en": "Star Shard",
+"ja": "星辰の欠片",
+"ko": "성진 파편"
+},
+"暗影残片": {
+"en": "Shadow Remnant",
+"ja": "影の残片",
+"ko": "그림자 잔편"
+},
+"暗影碎体": {
+"en": "Shadow Debris",
+"ja": "影の砕体",
+"ko": "그림자 파편체"
+},
+"暗影蝙蝠": {
+"en": "Shadow Bat",
+"ja": "影の蝙蝠",
+"ko": "그림자 박쥐"
+},
+"暗焰魔法书": {
+"en": "Darkflame Spellbook",
+"ja": "暗炎魔法書",
+"ko": "암염 마법서"
+},
+"暗电脉冲核心": {
+"en": "Dark Lightning Pulse Core",
+"ja": "暗電パルス核心",
+"ko": "암전 펄스 핵심"
+},
+"暗蚀猎魂弓→日落": {
+"en": "Darkeat Soulhunter Bow → Sunset",
+"ja": "暗蝕狩魂弓→日落",
+"ko": "암식 수혼궁→일락"
+},
+"木头": {
+"en": "Wood",
+"ja": "木材",
+"ko": "나무"
+},
+"极寒冰魄": {
+"en": "Bittercold Frostsoul",
+"ja": "極寒の氷魄",
+"ko": "극한 빙백"
+},
+"查看 →": {
+"en": "View →",
+"ja": "表示 →",
+"ko": "보기 →"
+},
+"栗子": {
+"en": "Chestnut",
+"ja": "栗",
+"ko": "밤"
+},
+"格瑞克的法杖": {
+"en": "Grek's Staff",
+"ja": "グレイクの杖",
+"ko": "그레크의 지팡이"
+},
+"棒球": {
+"en": "Baseball",
+"ja": "野球ボール",
+"ko": "야구공"
+},
+"棒球棍": {
+"en": "Baseball Bat",
+"ja": "野球バット",
+"ko": "야구 방망이"
+},
+"武士刀": {
+"en": "Katana",
+"ja": "刀",
+"ko": "카타나"
+},
+"毒气弹": {
+"en": "Poison Gas Grenade",
+"ja": "毒ガス弾",
+"ko": "독가스탄"
+},
+"毕业级武器": {
+"en": "Endgame Weapon",
+"ja": "エンドコンテンツ武器",
+"ko": "엔드게임 무기"
+},
+"水果刀": {
+"en": "Fruit Knife",
+"ja": "果物ナイフ",
+"ko": "과일칼"
+},
+"永冬封印之书": {
+"en": "Tome of the Eternal Winter Seal",
+"ja": "永冬封印の書",
+"ko": "영동 봉인의 서"
+},
+"永冻琥珀": {
+"en": "Everfrost Amber",
+"ja": "永凍の琥珀",
+"ko": "영동 호박"
+},
+"永夜区（荒漠）": {
+"en": "Eternal Night Region (Wasteland)",
+"ja": "永夜区（荒漠）",
+"ko": "영야 구역 (황무지)"
+},
+"永暗晶石": {
+"en": "Eternal Darkness Crystal",
+"ja": "永暗晶石",
+"ko": "영암 결정석"
+},
+"沙发": {
+"en": "Sofa",
+"ja": "ソファ",
+"ko": "소파"
+},
+"沙暴核心": {
+"en": "Sandstorm Core",
+"ja": "砂嵐の核心",
+"ko": "모래폭풍 핵심"
+},
+"沙暴核心·沙巴之王": {
+"en": "Sandstorm Core · King of Shaba",
+"ja": "砂嵐の核心・シャバの王",
+"ko": "모래폭풍 핵심 · 샤바의 왕"
+},
+"沙滩区（海洋）": {
+"en": "Beach Zone (Ocean)",
+"ja": "砂浜区（海洋）",
+"ko": "해변 구역 (해양)"
+},
+"沙漠（炎沙国）": {
+"en": "Desert (Blazing Sand Kingdom)",
+"ja": "砂漠（炎砂国）",
+"ko": "사막 (염사국)"
+},
+"沙灵珠": {
+"en": "Sand Spirit Orb",
+"ja": "砂霊珠",
+"ko": "모래 정령 구슬"
+},
+"沼蚀毒核": {
+"en": "Swampeat Poison Core",
+"ja": "沼蝕の毒核",
+"ko": "소식 독핵"
+},
+"流浪者短刀": {
+"en": "Wanderer's Dagger",
+"ja": "放浪者の短刀",
+"ko": "방랑자의 단도"
+},
+"海妖区（艾兰德里亚）": {
+"en": "Siren Zone (Elandria)",
+"ja": "海妖区（エランドリア）",
+"ko": "해요 구역 (엘란드리아)"
+},
+"海盗弯刀": {
+"en": "Pirate Cutlass",
+"ja": "海賊のカットラス",
+"ko": "해적 커틀러스"
+},
+"消防斧": {
+"en": "Fire Axe",
+"ja": "消防斧",
+"ko": "소방 도끼"
+},
+"深渊潮核": {
+"en": "Abyss Tide Core",
+"ja": "深淵潮核",
+"ko": "심연 조핵"
+},
+"混沌之心": {
+"en": "Heart of Chaos",
+"ja": "混沌の心臓",
+"ko": "혼돈의 심장"
+},
+"混沌魔法书": {
+"en": "Chaos Spellbook",
+"ja": "混沌魔法書",
+"ko": "혼돈 마법서"
+},
+"潮珠": {
+"en": "Tide Bead",
+"ja": "潮珠",
+"ko": "파도 구슬"
+},
+"潮鸣水刃→暗涌": {
+"en": "Tidemurmur Water Blade → Undercurrent",
+"ja": "潮鳴水刃→暗涌",
+"ko": "조명 수인→암용"
+},
+"激光剑": {
+"en": "Laser Sword",
+"ja": "レーザーソード",
+"ko": "레이저 소드"
+},
+"火晶": {
+"en": "Fire Crystal",
+"ja": "火晶",
+"ko": "화정"
+},
+"火石领": {
+"en": "Firestone Territory",
+"ja": "火石領",
+"ko": "화석령"
+},
+"灰烬": {
+"en": "Ash",
+"ja": "灰",
+"ko": "재"
+},
+"灵丝织片": {
+"en": "Spirit Silk Weave",
+"ja": "霊糸織片",
+"ko": "영사 직물"
+},
+"灵界之刃": {
+"en": "Spiritrealm Blade",
+"ja": "霊界の刃",
+"ko": "영계의 칼날"
+},
+"灼心炎刃→火山": {
+"en": "Heartsearing Flame Blade → Volcano",
+"ja": "灼心炎刃→火山",
+"ko": "작심 염인→화산"
+},
+"炎虫·熔岩皇后（炎虫之剑）": {
+"en": "Flamebug · Lava Queen (Flamebug Sword)",
+"ja": "炎虫・溶岩女王（炎虫の剣）",
+"ko": "염충 · 용암 여왕 (염충의 검)"
+},
+"烛心燃粉": {
+"en": "Candlecore Burn Powder",
+"ja": "燭心燃粉",
+"ko": "촉심 연분"
+},
+"煤炭": {
+"en": "Coal",
+"ja": "石炭",
+"ko": "석탄"
+},
+"熔岩寄生虫 · 烬蜴": {
+"en": "Lava Parasite · Cinder Lizard",
+"ja": "溶岩寄生虫・燼蜥蜴",
+"ko": "용암 기생충 · 잿불 도마뱀"
+},
+"熔火烬心": {
+"en": "Molten Ember Heart",
+"ja": "熔火の燼心",
+"ko": "용화 진심"
+},
+"燃烧瓶": {
+"en": "Molotov",
+"ja": "火炎瓶",
+"ko": "화염병"
+},
+"物品": {
+"en": "Items",
+"ja": "アイテム",
+"ko": "아이템"
+},
+"瘟神（雷恩特）（渴望的弓弩）": {
+"en": "Plague God (Rente) (Crossbow of Desire)",
+"ja": "疫病神（レント）（渇望の弩）",
+"ko": "역병신 (렌테) (갈망의 쇠뇌)"
+},
+"皇家魔导书": {
+"en": "Royal Grimoire",
+"ja": "皇家魔導書",
+"ko": "황가 마도서"
+},
+"皇帝之刃": {
+"en": "Emperor's Blade",
+"ja": "皇帝の刃",
+"ko": "황제의 칼날"
+},
+"石料": {
+"en": "Stone Block",
+"ja": "石材",
+"ko": "석재"
+},
+"矿物精炼器": {
+"en": "Ore Refiner",
+"ja": "鉱物精錬器",
+"ko": "광물 정련기"
+},
+"破伤风之刃": {
+"en": "Tetanus Blade",
+"ja": "破傷風の刃",
+"ko": "파상풍의 칼날"
+},
+"硬兽皮": {
+"en": "Hard Hide",
+"ja": "硬い獣皮",
+"ko": "단단한 가죽"
+},
+"穹翼族（瘟疫之地）": {
+"en": "Skywing Clan (Plague Lands)",
+"ja": "穹翼族（疫病の地）",
+"ko": "궁익족 (역병의 땅)"
+},
+"空中之神·翼天使": {
+"en": "God of the Sky · Winged Angel",
+"ja": "空中の神・翼天使",
+"ko": "공중의 신 · 익천사"
+},
+"空中之神·翼天使（耀光）": {
+"en": "God of the Sky · Winged Angel (Radiant Gleam)",
+"ja": "空中の神・翼天使（耀光）",
+"ko": "공중의 신 · 익천사 (요광)"
+},
+"章鱼手之书": {
+"en": "Book of the Octopus Hand",
+"ja": "蛸の手の書",
+"ko": "문어 손의 서"
+},
+"箱子": {
+"en": "Chest",
+"ja": "箱",
+"ko": "상자"
+},
+"精灵弓": {
+"en": "Elven Bow",
+"ja": "エルフの弓",
+"ko": "엘프 활"
+},
+"精灵族（丛林）": {
+"en": "Elf Clan (Jungle)",
+"ja": "エルフ族（ジャングル）",
+"ko": "엘프족 (정글)"
+},
+"精炼永暗晶": {
+"en": "Refined Eternal Dark Crystal",
+"ja": "精錬永暗晶",
+"ko": "정련 영암정"
+},
+"精炼砂铁": {
+"en": "Refined Iron Sand",
+"ja": "精錬砂鉄",
+"ko": "정련 사철"
+},
+"精炼绿脉魔矿": {
+"en": "Refined Green Vein Magic Ore",
+"ja": "精錬緑脈魔鉱",
+"ko": "정련 녹맥 마광"
+},
+"精炼蓝晶": {
+"en": "Refined Blue Crystal",
+"ja": "精錬青晶",
+"ko": "정련 청수정"
+},
+"精炼金": {
+"en": "Refined Gold",
+"ja": "精錬金",
+"ko": "정련금"
+},
+"绿脉魔矿": {
+"en": "Green Vein Magic Ore",
+"ja": "緑脈魔鉱",
+"ko": "녹맥 마광"
+},
+"罗拉斯·沙漠之神（太阳神的目录）": {
+"en": "Rolas · God of the Desert (Sun God's Catalog)",
+"ja": "ロラス・砂漠の神（太陽神の目録）",
+"ko": "롤라스 · 사막의 신 (태양신의 목록)"
+},
+"老家俱": {
+"en": "Old Furniture",
+"ja": "古い家具",
+"ko": "낡은 가구"
+},
+"老武器 + 捕捉网": {
+"en": "Old Weapon + Capture Net",
+"ja": "古い武器＋捕獲網",
+"ko": "낡은 무기 + 포획망"
+},
+"聚雷符": {
+"en": "Lightning Gathering Talisman",
+"ja": "聚雷符",
+"ko": "취뢰부"
+},
+"腐噬藤": {
+"en": "Rotdevour Vine",
+"ja": "腐喰の蔦",
+"ko": "부식 덩굴"
+},
+"腐孢催生球": {
+"en": "Rotspore Growth Orb",
+"ja": "腐胞催生球",
+"ko": "부포 최생구"
+},
+"极速史莱姆": {
+"en": "Swift Slime",
+"ja": "俊足スライム",
+"ko": "질풍 슬라임"
+},
+"树妖": {
+"en": "Dryad",
+"ja": "ドリアード",
+"ko": "드라이어드"
+},
+"树枯魔*哀嚎浮木妖": {
+"en": "Withered Treant*Wailing Driftwood Fiend",
+"ja": "枯れ木の魔*哭き流木妖",
+"ko": "마른나무 마귀*울부짖는 유목 요괴"
+},
+"树精蝶妖": {
+"en": "Tree Spirit Butterfly Nymph",
+"ja": "木精の蝶妖",
+"ko": "수정 나비요괴"
+},
+"格雷拉海怪(人类传说中的怪物)": {
+"en": "Grella Sea Monster (A Monster of Human Legend)",
+"ja": "グレイラ海獣（人類伝説の怪物）",
+"ko": "그레이라 해수 (인간 전설 속 괴물)"
+},
+"桥上的石巨人": {
+"en": "Stone Giant on the Bridge",
+"ja": "橋の上の石巨人",
+"ko": "다리 위의 돌거인"
+},
+"梅花鹿": {
+"en": "Sika Deer",
+"ja": "花鹿",
+"ko": "꽃사슴"
+},
+"梦之眼": {
+"en": "Eye of Dreams",
+"ja": "夢の眼",
+"ko": "꿈의 눈"
+},
+"梦魇": {
+"en": "Nightmare",
+"ja": "ナイトメア",
+"ko": "악몽"
+},
+"梦魇喃喃": {
+"en": "Nightmare Murmur",
+"ja": "夢魔の囁き",
+"ko": "악몽의 속삭임"
+},
+"梦魇魔": {
+"en": "Nightmare Fiend",
+"ja": "夢魔",
+"ko": "악몽마"
+},
+"梳妆台": {
+"en": "Vanity Table",
+"ja": "化粧台",
+"ko": "화장대"
+},
+"棘尾鳄龙": {
+"en": "Thorntail Drake",
+"ja": "棘尾の竜",
+"ko": "가시꼬리 용"
+},
+"森之妻": {
+"en": "Wife of the Forest",
+"ja": "森の妻",
+"ko": "숲의 아내"
+},
+"森林哥布林": {
+"en": "Forest Goblin",
+"ja": "森のゴブリン",
+"ko": "숲 고블린"
+},
+"棱境碎片": {
+"en": "Prism Shard",
+"ja": "棱鏡の欠片",
+"ko": "프리즘 조각"
+},
+"椅子": {
+"en": "Chair",
+"ja": "椅子",
+"ko": "의자"
+},
+"步枪子弹": {
+"en": "Rifle Bullet",
+"ja": "ライフル弾",
+"ko": "소총탄"
+},
+"武器图鉴": {
+"en": "Weapon Codex",
+"ja": "武器図鑑",
+"ko": "무기 도감"
+},
+"武器图鉴 →": {
+"en": "Weapon Codex →",
+"ja": "武器図鑑 →",
+"ko": "무기 도감 →"
+},
+"死亡蠕虫": {
+"en": "Death Worm",
+"ja": "デスワーム",
+"ko": "죽음의 벌레"
+},
+"毒沼魔杖": {
+"en": "Venom Marsh Wand",
+"ja": "毒沼の魔杖",
+"ko": "독늪 마법봉"
+},
+"毒蜥蜴": {
+"en": "Venom Lizard",
+"ja": "毒蜥蜴",
+"ko": "독도마뱀"
+},
+"水下呼吸药水": {
+"en": "Water Breathing Potion",
+"ja": "水中呼吸の薬",
+"ko": "수중 호흡 물약"
+},
+"水晶簇灵·晶歌者": {
+"en": "Crystal Cluster Spirit · Crystalsinger",
+"ja": "水晶簇の精・晶歌者",
+"ko": "수정 송이 정령 · 수정 노래꾼"
+},
+"水莲": {
+"en": "Water Lily",
+"ja": "水蓮",
+"ko": "수련"
+},
+"永夜低语者": {
+"en": "Evernight Whisperer",
+"ja": "永夜の囁き手",
+"ko": "영원한 밤의 속삭이는 자"
+},
+"汉堡包": {
+"en": "Hamburger",
+"ja": "ハンバーガー",
+"ko": "햄버거"
+},
+"沉睡女巨人": {
+"en": "Sleeping Giantess",
+"ja": "眠れる女巨人",
+"ko": "잠든 여거인"
+},
+"沉睡者": {
+"en": "The Sleeper",
+"ja": "眠り手",
+"ko": "잠자는 자"
+},
+"沙丘猫": {
+"en": "Dune Cat",
+"ja": "砂丘猫",
+"ko": "사구 고양이"
+},
+"沙喉潜行者": {
+"en": "Sandthroat Stalker",
+"ja": "砂喉の潜み手",
+"ko": "모래목 잠복자"
+},
+"沙子底下的蟹子头": {
+"en": "Crab Head Beneath the Sand",
+"ja": "砂の下の蟹頭",
+"ko": "모래 밑의 게머리"
+},
+"沙尘暴": {
+"en": "Sandstorm",
+"ja": "砂嵐",
+"ko": "모래폭풍"
+},
+"沙漠商人": {
+"en": "Desert Merchant",
+"ja": "砂漠の商人",
+"ko": "사막 상인"
+},
+"沼喉鲶": {
+"en": "Marshthroat Catfish",
+"ja": "沼喉の鯰",
+"ko": "늪목 메기"
+},
+"沼泽藤蔓怪": {
+"en": "Swamp Vine Horror",
+"ja": "沼の蔦魔",
+"ko": "늪 덩굴 괴물"
+},
+"法力恢复药水": {
+"en": "Mana Restore Potion",
+"ja": "魔力回復の薬",
+"ko": "마나 회복 물약"
+},
+"法力精华": {
+"en": "Mana Essence",
+"ja": "魔力のエキス",
+"ko": "마나 정수"
+},
+"泣孢哥布林": {
+"en": "Weeping Spore Goblin",
+"ja": "泣き胞子ゴブリン",
+"ko": "우는 포자 고블린"
+},
+"泰坦格鲁": {
+"en": "Titan Grelu",
+"ja": "タイタングルー",
+"ko": "타이탄 그루"
+},
+"泽噬龙虺": {
+"en": "Marshdevourer Wyrm",
+"ja": "沢喰らいの竜虺",
+"ko": "늪을 삼키는 용사"
+},
+"流放者": {
+"en": "Exile",
+"ja": "追放者",
+"ko": "추방자"
+},
+"流浪的魔神/落魄神明": {
+"en": "Wandering Demon God / Fallen Deity",
+"ja": "流浪の魔神／落ちぶれし神",
+"ko": "떠도는 마신/몰락한 신"
+},
+"浴缸": {
+"en": "Bathtub",
+"ja": "浴槽",
+"ko": "욕조"
+},
+"海妖(咩奈)": {
+"en": "Siren (Miena)",
+"ja": "セイレーン（メイナ）",
+"ko": "세이렌 (메이나)"
+},
+"海市蜃楼巨象": {
+"en": "Mirage Behemoth",
+"ja": "蜃気楼の巨象",
+"ko": "신기루 거상"
+},
+"海类捕捉网": {
+"en": "Marine Capture Net",
+"ja": "海獣捕獲網",
+"ko": "해양 포획망"
+},
+"深海鲨鲨(人鱼)": {
+"en": "Deepsea Sharkie (Mermaid)",
+"ja": "深海サメサメ（人魚）",
+"ko": "심해 상어상어 (인어)"
+},
+"深渊的低语者": {
+"en": "Whisperer of the Abyss",
+"ja": "深淵の囁き手",
+"ko": "심연의 속삭이는 자"
+},
+"渊喉巫妖": {
+"en": "Abyssthroat Lich",
+"ja": "淵喉のリッチ",
+"ko": "심연목 리치"
+},
+"游戏 Wiki": {
+"en": "Game Wiki",
+"ja": "ゲームWiki",
+"ko": "게임 위키"
+},
+"溺亡者的婚纱·苍纱": {
+"en": "Drowned One's Wedding Dress · Pale Veil",
+"ja": "溺れ人のウェディングドレス・蒼紗",
+"ko": "익사자의 웨딩드레스 · 푸른 장옷"
+},
+"漫画": {
+"en": "Comics",
+"ja": "漫画",
+"ko": "만화"
+},
+"潮汐法典": {
+"en": "Tidal Codex",
+"ja": "潮汐の法典",
+"ko": "조석 법전"
+},
+"火山螳螂 · 熔切者": {
+"en": "Volcano Mantis · Magmacutter",
+"ja": "火山の蟷螂・溶切り",
+"ko": "화산 사마귀 · 용암 절단자"
+},
+"火把": {
+"en": "Torch",
+"ja": "松明",
+"ko": "횃불"
+},
+"火焰弓": {
+"en": "Flame Bow",
+"ja": "炎の弓",
+"ko": "화염의 활"
+},
+"火焰法杖": {
+"en": "Flame Staff",
+"ja": "炎の杖",
+"ko": "화염 지팡이"
+},
+"火箭": {
+"en": "Fire Arrow",
+"ja": "火矢",
+"ko": "불화살"
+},
+"火蛇螳螂·烈焰蝠": {
+"en": "Fire Snake Mantis · Blaze Bat",
+"ja": "火蛇の蟷螂・炎蝙蝠",
+"ko": "불뱀 사마귀 · 화염 박쥐"
+},
+"灵魂结晶": {
+"en": "Soul Crystal",
+"ja": "魂の結晶",
+"ko": "영혼 결정"
+},
+"灾虫牙": {
+"en": "Calamity Insect Fang",
+"ja": "災虫の牙",
+"ko": "재앙충의 이빨"
+},
+"炎土·熔岩皇后": {
+"en": "Emberland · Lava Queen",
+"ja": "炎土・溶岩の女王",
+"ko": "염토 · 용암 여왕"
+},
+"炎爆法杖": {
+"en": "Flameburst Staff",
+"ja": "炎爆の杖",
+"ko": "폭염 지팡이"
+},
+"炎狱巡游者": {
+"en": "Inferno Rover",
+"ja": "炎獄の巡遊者",
+"ko": "염옥 배회자"
+},
+"炎狱监察者": {
+"en": "Inferno Overseer",
+"ja": "炎獄の監察者",
+"ko": "염옥 감시자"
+},
+"炮塔": {
+"en": "Turret",
+"ja": "砲塔",
+"ko": "포탑"
+},
+"炽热外壳": {
+"en": "Blazing Shell",
+"ja": "灼熱の外殻",
+"ko": "작열의 외각"
+},
+"炽鳞片": {
+"en": "Ember Scale",
+"ja": "灼鱗",
+"ko": "작열 비늘"
+},
+"热带沙蛛": {
+"en": "Tropical Sand Spider",
+"ja": "熱帯の砂蜘蛛",
+"ko": "열대 모래거미"
+},
+"焰心兰": {
+"en": "Flameheart Orchid",
+"ja": "炎心の蘭",
+"ko": "화염심 난초"
+},
+"煤矿怪": {
+"en": "Coal Golem",
+"ja": "炭鉱の魔",
+"ko": "탄광 괴물"
+},
+"熔岩寄生虫": {
+"en": "Lava Parasite",
+"ja": "溶岩の寄生虫",
+"ko": "용암 기생충"
+},
+"熵之羽": {
+"en": "Feather of Entropy",
+"ja": "エントロピーの羽",
+"ko": "엔트로피의 깃털"
+},
+"爆竹": {
+"en": "Firecracker",
+"ja": "爆竹",
+"ko": "폭죽"
+},
+"爪尾兽": {
+"en": "Clawtail Beast",
+"ja": "爪尾の獣",
+"ko": "발톱꼬리 짐승"
+},
+"爱娜": {
+"en": "Aina",
+"ja": "アイナ",
+"ko": "아이나"
+},
+"爱维达": {
+"en": "Aivita",
+"ja": "アイヴィダ",
+"ko": "아이비다"
+},
+"牛乳": {
+"en": "Milk",
+"ja": "牛乳",
+"ko": "우유"
+},
+"牛头怪": {
+"en": "Minotaur",
+"ja": "ミノタウロス",
+"ko": "미노타우로스"
+},
+"牛奶": {
+"en": "Cow Milk",
+"ja": "ミルク",
+"ko": "소젖"
+},
+"牛油果吐司": {
+"en": "Avocado Toast",
+"ja": "アボカドトースト",
+"ko": "아보카도 토스트"
+},
+"独立区域": {
+"en": "Standalone Region",
+"ja": "独立地域",
+"ko": "독립 지역"
+},
+"独立区域剧情：地牢·木偶师与邪神佐伊": {
+"en": "Standalone Region Story: Dungeon · Puppeteer and the Evil God Zoe",
+"ja": "独立地域ストーリー：ダンジョン・人形遣いと邪神ゾーイ",
+"ko": "독립 지역 스토리: 던전 · 인형술사와 사신 조이"
+},
+"独立区域剧情：天空城·坠落之翼与拾荒的龙": {
+"en": "Standalone Region Story: Sky City · The Fallen Wing and the Scavenging Dragon",
+"ja": "独立地域ストーリー：天空城・堕ちた翼と拾荒の竜",
+"ko": "독립 지역 스토리: 하늘도시 · 추락한 날개와 청소부 용"
+},
+"独立区域剧情：巴尼尔山脉·永夜古堡·吸血鬼女伯爵": {
+"en": "Standalone Region Story: Banir Mountains · Evernight Castle · Vampire Countess",
+"ja": "独立地域ストーリー：バニル山脈・永夜の古城・吸血鬼女伯",
+"ko": "독립 지역 스토리: 바닐 산맥 · 영원한 밤의 고성 · 흡혈귀 여백작"
+},
+"独立区域剧情：沙漠篇·沙缚之国·太阳神的血裔": {
+"en": "Standalone Region Story: Desert Chapter · Sandbound Kingdom · Bloodline of the Sun God",
+"ja": "独立地域ストーリー：砂漠編・砂縛の国・太陽神の血裔",
+"ko": "독립 지역 스토리: 사막편 · 모래에 묶인 나라 · 태양신의 혈육"
+},
+"独立区域剧情：瘟疫之地·菌母与瘟神": {
+"en": "Standalone Region Story: Plague Lands · Fungus Mother and the Plague God",
+"ja": "独立地域ストーリー：疫病の地・菌母と疫神",
+"ko": "독립 지역 스토리: 역병의 땅 · 균모와 역신"
+},
+"独立区域剧情：精灵丛林·遗忘密林与熊的挽歌": {
+"en": "Standalone Region Story: Elf Jungle · Forgotten Woods and the Bear's Elegy",
+"ja": "独立地域ストーリー：精霊の密林・忘れられた森と熊の挽歌",
+"ko": "독립 지역 스토리: 정령 밀림 · 잊힌 숲과 곰의 애가"
+},
+"独立区域剧情：龙之岛·巴哈姆特与佩露": {
+"en": "Standalone Region Story: Dragon Island · Bahamut and Pelu",
+"ja": "独立地域ストーリー：竜の島・バハムートとペル",
+"ko": "독립 지역 스토리: 용의 섬 · 바하무트와 페루"
+},
+"独立区域支线：瘟疫之地·孵化病之花": {
+"en": "Standalone Region Side Story: Plague Lands · Flower of the Hatching Disease",
+"ja": "独立地域サブストーリー：疫病の地・孵化病の花",
+"ko": "독립 지역 사이드 스토리: 역병의 땅 · 부화병의 꽃"
+},
+"独立区域：腐荒王国·五宗罪": {
+"en": "Standalone Region: Rotten Wastes Kingdom · Five Deadly Sins",
+"ja": "独立地域：腐荒王国・五つの大罪",
+"ko": "독립 지역: 부패황야 왕국 · 오대죄"
+},
+"狼人": {
+"en": "Werewolf",
+"ja": "狼人",
+"ko": "늑대인간"
+},
+"猪人": {
+"en": "Pigman",
+"ja": "豚人",
+"ko": "돼지인간"
+},
+"猪人村长": {
+"en": "Pigman Village Chief",
+"ja": "豚人の村長",
+"ko": "돼지인간 촌장"
+},
+"猪人狂战士": {
+"en": "Pigman Berserker",
+"ja": "豚人の狂戦士",
+"ko": "돼지인간 광전사"
+},
+"猪王": {
+"en": "Pig King",
+"ja": "豚王",
+"ko": "돼지왕"
+},
+"猪王BOSS爱维达": {
+"en": "Pig King BOSS Aivita",
+"ja": "豚王ボス・アイヴィダ",
+"ko": "돼지왕 BOSS 아이비다"
+},
+"猫头人": {
+"en": "Cat-headed Man",
+"ja": "猫頭人",
+"ko": "고양이머리 인간"
+},
+"王君": {
+"en": "Wang Jun",
+"ja": "王君",
+"ko": "왕쥔"
+},
+"王城学院": {
+"en": "Royal Capital Academy",
+"ja": "王城学院",
+"ko": "왕성 학원"
+},
+"王城学院的老师": {
+"en": "Teacher of the Royal Capital Academy",
+"ja": "王城学院の教師",
+"ko": "왕성 학원의 교사"
+},
+"琳雅": {
+"en": "Linya",
+"ja": "リンヤ",
+"ko": "린야"
+},
+"生命恢复药水": {
+"en": "Health Restore Potion",
+"ja": "生命回復の薬",
+"ko": "생명 회복 물약"
+},
+"生牛肉": {
+"en": "Raw Beef",
+"ja": "生の牛肉",
+"ko": "생소고기"
+},
+"番茄": {
+"en": "Tomato",
+"ja": "トマト",
+"ko": "토마토"
+},
+"瘟神(雷恩特)": {
+"en": "Plague God (Lent)",
+"ja": "疫神（レント）",
+"ko": "역신 (렌트)"
+},
+"瘴气石": {
+"en": "Miasma Stone",
+"ja": "瘴気石",
+"ko": "독기석"
+},
+"白毛巨人": {
+"en": "White-furred Giant",
+"ja": "白毛の巨人",
+"ko": "백모 거인"
+},
+"白毛雪巨人": {
+"en": "White-furred Snow Giant",
+"ja": "白毛の雪巨人",
+"ko": "백모 설인"
+},
+"白草虫": {
+"en": "White Grass Worm",
+"ja": "白草虫",
+"ko": "흰풀벌레"
+},
+"白酒": {
+"en": "Liquor",
+"ja": "白酒",
+"ko": "백주"
+},
+"百骸沼主(巴利特)": {
+"en": "Lord of the Hundred Bones Marsh (Balit)",
+"ja": "百骸沼主（バリト）",
+"ko": "백해 늪주 (발리트)"
+},
+"皮德鲁·路路修": {
+"en": "Pidru Lulus",
+"ja": "ピドル・ルルシュ",
+"ko": "피드루 루루슈"
+},
+"相关剧情": {
+"en": "Related Story",
+"ja": "関連ストーリー",
+"ko": "관련 스토리"
+},
+"盾兵": {
+"en": "Shield Soldier",
+"ja": "盾兵",
+"ko": "방패병"
+},
+"真菌团": {
+"en": "Fungus Cluster",
+"ja": "真菌団",
+"ko": "진균단"
+},
+"真菌怪": {
+"en": "Fungus Horror",
+"ja": "真菌の魔",
+"ko": "진균 괴물"
+},
+"石傀鬼": {
+"en": "Stone Puppet Demon",
+"ja": "石傀鬼",
+"ko": "석괴귀"
+},
+"石头人": {
+"en": "Stone Man",
+"ja": "石人",
+"ko": "돌인간"
+},
+"石头怪": {
+"en": "Stone Horror",
+"ja": "石の魔",
+"ko": "돌괴물"
+},
+"石斧": {
+"en": "Stone Axe",
+"ja": "石斧",
+"ko": "돌도끼"
+},
+"石炉": {
+"en": "Stone Furnace",
+"ja": "石炉",
+"ko": "돌화로"
+},
+"石爪熊漂": {
+"en": "Stoneclaw Bear Wanderer",
+"ja": "石爪の熊漂",
+"ko": "돌발톱 곰 떠돌이"
+},
+"石笋巨虫": {
+"en": "Stalagmite Giant Worm",
+"ja": "石筍の巨虫",
+"ko": "석순 거충"
+},
+"石谵山脉（山区）": {
+"en": "Shizhan Mountains (Mountain Region)",
+"ja": "石譫山脈（山岳地帯）",
+"ko": "석담 산맥 (산악 지대)"
+},
+"矿坑怨念集合体·噬铁蠕虫": {
+"en": "Mine Grudge Aggregate · Iron-devouring Worm",
+"ja": "鉱坑の怨念集合体・鉄喰らいの蠕虫",
+"ko": "광갱 원념 집합체 · 철을 먹는 벌레"
+},
+"矿工亡魂的器物·教会傀儡": {
+"en": "Miner Wraith's Relic · Church Puppet",
+"ja": "鉱夫の亡魂の器物・教会の傀儡",
+"ko": "광부 망령의 기물 · 교회 괴뢰"
+},
+"矿工亡魂的造物 · 怨念傀儡": {
+"en": "Miner Wraith's Creation · Grudge Puppet",
+"ja": "鉱夫の亡魂の造物・怨念の傀儡",
+"ko": "광부 망령의 창조물 · 원념 괴뢰"
+},
+"破云牙": {
+"en": "Cloudpiercer Fang",
+"ja": "破雲の牙",
+"ko": "파운의 이빨"
+},
+"破坏的捕捉网": {
+"en": "Broken Capture Net",
+"ja": "壊れた捕獲網",
+"ko": "파손된 포획망"
+},
+"破碎钢刀": {
+"en": "Shattered Steel Blade",
+"ja": "砕けた鋼の刀",
+"ko": "부서진 강철 칼"
+},
+"硝石": {
+"en": "Saltpeter",
+"ja": "硝石",
+"ko": "초석"
+},
+"碎裂面具": {
+"en": "Cracked Mask",
+"ja": "砕けた仮面",
+"ko": "금 간 가면"
+},
+"神秘幻影(白色影子会有控制攻击)": {
+"en": "Mysterious Phantom (The White Shadow Uses Control Attacks)",
+"ja": "神秘の幻影（白い影は操作攻撃を仕掛ける）",
+"ko": "신비한 환영 (하얀 그림자는 조종 공격을 한다)"
+},
+"空中的飞鱼": {
+"en": "Flying Fish in the Sky",
+"ja": "空の飛魚",
+"ko": "하늘의 날치"
+},
+"空中蛇妖": {
+"en": "Sky Serpent",
+"ja": "空中の蛇妖",
+"ko": "공중 뱀요괴"
+},
+"空冥妖羽": {
+"en": "Skyvoid Phantom Feather",
+"ja": "空冥の妖羽",
+"ko": "공명의 요수 깃"
+},
+"穿甲箭": {
+"en": "Armor-piercing Arrow",
+"ja": "貫通矢",
+"ko": "관통화살"
+},
+"第一阶段": {
+"en": "Phase 1",
+"ja": "第一段階",
+"ko": "제1단계"
+},
+"第七章": {
+"en": "Chapter 7",
+"ja": "第七章",
+"ko": "제7장"
+},
+"第七章：魔王之地与永夜区": {
+"en": "Chapter 7: Demon King's Domain and the Evernight Region",
+"ja": "第七章：魔王の地と永夜区",
+"ko": "제7장: 마왕의 땅과 영원한 밤 지역"
+},
+"第三章": {
+"en": "Chapter 3",
+"ja": "第三章",
+"ko": "제3장"
+},
+"第三章：火山章节": {
+"en": "Chapter 3: Volcano Chapter",
+"ja": "第三章：火山編",
+"ko": "제3장: 화산편"
+},
+"第二章": {
+"en": "Chapter 2",
+"ja": "第二章",
+"ko": "제2장"
+},
+"第二章：前往主城": {
+"en": "Chapter 2: Journey to the Capital",
+"ja": "第二章：主城へ",
+"ko": "제2장: 주성으로"
+},
+"第二阶段": {
+"en": "Phase 2",
+"ja": "第二段階",
+"ko": "제2단계"
+},
+"第五章": {
+"en": "Chapter 5",
+"ja": "第五章",
+"ko": "제5장"
+},
+"第五章支线：沙滩篇·迷雾灯塔·钓叟与塔影": {
+"en": "Chapter 5 Side Story: Beach Chapter · Misty Lighthouse · Old Angler and the Tower's Shadow",
+"ja": "第五章サブストーリー：砂浜編・霧の灯台・釣り翁と塔の影",
+"ko": "제5장 사이드 스토리: 해변편 · 안개 등대 · 낚시 늙은이와 탑의 그림자"
+},
+"第五章：沙滩篇·锈蚀港湾·咩咩": {
+"en": "Chapter 5: Beach Chapter · Rusted Harbor · Miemie",
+"ja": "第五章：砂浜編・錆びた港・メイメイ",
+"ko": "제5장: 해변편 · 녹슨 항구 · 메이메이"
+},
+"第八章": {
+"en": "Chapter 8",
+"ja": "第八章",
+"ko": "제8장"
+},
+"第八章：天空城·创世对决": {
+"en": "Chapter 8: Sky City — Creation Showdown",
+"ja": "第八章：天空城・創世対決",
+"ko": "제8장: 하늘 도시·창세 대결"
+},
+"第六章": {
+"en": "Chapter 6",
+"ja": "第六章",
+"ko": "제6장"
+},
+"第六章：深海篇·潮汐歌者与佩利伽": {
+"en": "Chapter 6: Deep Sea Arc — The Tide Singer and Periga",
+"ja": "第六章：深海編・潮汐の歌い手とペリガ",
+"ko": "제6장: 심해편·조수의 노래꾼과 페리가"
+},
+"第四章": {
+"en": "Chapter 4",
+"ja": "第四章",
+"ko": "제4장"
+},
+"第四章支线：雪山赤鬼": {
+"en": "Chapter 4 Side Story: The Red Ogre of the Snow Mountain",
+"ja": "第四章外伝：雪山の赤鬼",
+"ko": "제4장 외전: 설산의 붉은 오니"
+},
+"第四章：霜脉族·雪山": {
+"en": "Chapter 4: Frostvein Clan — Snow Mountain",
+"ja": "第四章：霜脈族・雪山",
+"ko": "제4장: 상맥족·설산"
+},
+"箭矢": {
+"en": "Arrows",
+"ja": "矢",
+"ko": "화살"
+},
+"精密捕捉网": {
+"en": "Precision Capture Net",
+"ja": "精密捕獲網",
+"ko": "정밀 포획망"
+},
+"精灵女王": {
+"en": "Elven Queen",
+"ja": "エルフの女王",
+"ko": "엘프 여왕"
+},
+"精灵魂魄": {
+"en": "Elven Soul",
+"ja": "エルフの魂",
+"ko": "엘프의 영혼"
+},
+"精葵": {
+"en": "Spirit Sunflower",
+"ja": "精霊葵",
+"ko": "정령 해바라기"
+},
+"系列": {
+"en": "Series",
+"ja": "シリーズ",
+"ko": "시리즈"
+},
+"素材 / 拾取": {
+"en": "Materials / Gathering",
+"ja": "素材・採取",
+"ko": "재료 / 채집"
+},
+"紫色史莱姆": {
+"en": "Purple Slime",
+"ja": "紫スライム",
+"ko": "보라 슬라임"
+},
+"繁殖虾": {
+"en": "Breeding Shrimp",
+"ja": "繁殖エビ",
+"ko": "번식 새우"
+},
+"红海星(杂交海星水母)": {
+"en": "Red Starfish (Hybrid Starfish Jellyfish)",
+"ja": "アカヒトデ（交雑ヒトデクラゲ）",
+"ko": "붉은 불가사리 (교잡 불가사리 해파리)"
+},
+"红色史莱姆": {
+"en": "Red Slime",
+"ja": "赤スライム",
+"ko": "붉은 슬라임"
+},
+"红色浆果": {
+"en": "Red Berry",
+"ja": "赤い実",
+"ko": "붉은 열매"
+},
+"红裙妖精": {
+"en": "Red-Skirted Fairy",
+"ja": "赤いスカートの妖精",
+"ko": "붉은 치마 요정"
+},
+"纱布种子": {
+"en": "Gauze Seed",
+"ja": "ガーゼの種",
+"ko": "거즈 씨앗"
+},
+"织梦章鱼": {
+"en": "Dreamweaver Octopus",
+"ja": "夢織りのタコ",
+"ko": "꿈을 짜는 문어"
+},
+"经营": {
+"en": "Business",
+"ja": "経営",
+"ko": "경영"
+},
+"绵羊": {
+"en": "Sheep",
+"ja": "羊",
+"ko": "양"
+},
+"绷带干尸": {
+"en": "Bandaged Mummy",
+"ja": "包帯のミイラ",
+"ko": "붕대 미라"
+},
+"绷带怪群": {
+"en": "Bandage Horde",
+"ja": "包帯の怪群",
+"ko": "붕대 괴물 떼"
+},
+"绿色史莱姆": {
+"en": "Green Slime",
+"ja": "緑スライム",
+"ko": "초록 슬라임"
+},
+"绿色水晶": {
+"en": "Green Crystal",
+"ja": "緑の水晶",
+"ko": "초록 수정"
+},
+"缝合憎恶": {
+"en": "Stitched Abomination",
+"ja": "縫合の憎悪",
+"ko": "봉합된 혐오체"
+},
+"羊毛": {
+"en": "Wool",
+"ja": "羊毛",
+"ko": "양털"
+},
+"翼族(大女妖)": {
+"en": "Winged Folk (Great Harpy)",
+"ja": "翼族（大ハーピー）",
+"ko": "유익족 (대 하피)"
+},
+"翼族(女妖)": {
+"en": "Winged Folk (Harpy)",
+"ja": "翼族（ハーピー）",
+"ko": "유익족 (하피)"
+},
+"翼族蛇型(女妖)": {
+"en": "Winged Folk, Serpent Type (Harpy)",
+"ja": "翼族・蛇型（ハーピー）",
+"ko": "유익족 뱀형 (하피)"
+},
+"耶梦加得": {
+"en": "Jormungandr",
+"ja": "ヨルムンガンド",
+"ko": "요르문간드"
+},
+"肥胖腐肉": {
+"en": "Bloated Carrion",
+"ja": "肥えた腐肉",
+"ko": "살찐 부패육"
+},
+"脊椎": {
+"en": "Spine",
+"ja": "脊椎",
+"ko": "척추"
+},
+"脱水的海螺(长了触手)": {
+"en": "Dehydrated Conch (Tentacled)",
+"ja": "脱水した巻貝（触手付き）",
+"ko": "탈수된 소라 (촉수 달림)"
+},
+"腐化史莱姆": {
+"en": "Corrupted Slime",
+"ja": "腐敗スライム",
+"ko": "부패 슬라임"
+},
+"腐化者(乌鸦变异)": {
+"en": "Corrupted One (Crow Mutation)",
+"ja": "腐敗者（カラス変異）",
+"ko": "부패자 (까마귀 변이)"
+},
+"腐化萨满·祖尔加": {
+"en": "Corrupted Shaman Zulga",
+"ja": "腐敗のシャーマン・ズルガ",
+"ko": "부패한 주술사 줄가"
+},
+"腐毒触须": {
+"en": "Rot-Venom Tentacle",
+"ja": "腐毒の触手",
+"ko": "부독 촉수"
+},
+"腐肉怪": {
+"en": "Carrion Beast",
+"ja": "腐肉の獣",
+"ko": "부패육 괴물"
+},
+"自动傀儡": {
+"en": "Automaton Puppet",
+"ja": "自動傀儡",
+"ko": "자동 인형"
+},
+"自律守卫": {
+"en": "Autonomous Guardian",
+"ja": "自律の守衛",
+"ko": "자율 수호자"
+},
+"色彩龙": {
+"en": "Prismatic Dragon",
+"ja": "色彩の竜",
+"ko": "색채룡"
+},
+"花瓶": {
+"en": "Vase",
+"ja": "花瓶",
+"ko": "꽃병"
+},
+"花盆": {
+"en": "Flower Pot",
+"ja": "植木鉢",
+"ko": "화분"
+},
+"荆棘行军蚁群": {
+"en": "Thorn Army Ant Swarm",
+"ja": "棘の軍蟻の群れ",
+"ko": "가시 군대개미 떼"
+},
+"草史莱姆": {
+"en": "Grass Slime",
+"ja": "草スライム",
+"ko": "풀 슬라임"
+},
+"莉亚": {
+"en": "Lia",
+"ja": "リア",
+"ko": "리아"
+},
+"获取与配方": {
+"en": "Obtaining & Recipes",
+"ja": "入手とレシピ",
+"ko": "획득과 레시피"
+},
+"葬山古骸": {
+"en": "Ancient Remains of Burial Mountain",
+"ja": "葬山の古骸",
+"ko": "장산의 고해"
+},
+"蓝色史莱姆": {
+"en": "Blue Slime",
+"ja": "青スライム",
+"ko": "푸른 슬라임"
+},
+"蓝色浆果": {
+"en": "Blue Berry",
+"ja": "青い実",
+"ko": "푸른 열매"
+},
+"蕾雅思": {
+"en": "Reias",
+"ja": "レイアス",
+"ko": "레이아스"
+},
+"薇薇安（黑兔审核长）": {
+"en": "Vivian (Black Rabbit Chief Censor)",
+"ja": "ヴィヴィアン（黒ウサギ審査長）",
+"ko": "비비안 (검은 토끼 심사장)"
+},
+"蘑菇": {
+"en": "Mushroom",
+"ja": "キノコ",
+"ko": "버섯"
+},
+"虚空脊髓": {
+"en": "Void Spinal Cord",
+"ja": "虚空の脊髄",
+"ko": "공허의 척수"
+},
+"虫子": {
+"en": "Bug",
+"ja": "虫",
+"ko": "벌레"
+},
+"蚀梦残片": {
+"en": "Dream-Eroded Fragment",
+"ja": "夢蝕の残片",
+"ko": "몽식 파편"
+},
+"蚀铁蟹": {
+"en": "Iron-Eating Crab",
+"ja": "鉄蝕の蟹",
+"ko": "철식 게"
+},
+"蛇发女妖": {
+"en": "Gorgon",
+"ja": "ゴルゴン",
+"ko": "고르곤"
+},
+"蛟蛟女": {
+"en": "Sea Serpent Girl",
+"ja": "蛟の娘",
+"ko": "교룡 소녀"
+},
+"蜈蚣女": {
+"en": "Centipede Girl",
+"ja": "ムカデ娘",
+"ko": "지네 소녀"
+},
+"蜈蚣女威特斯": {
+"en": "Centipede Girl Vetes",
+"ja": "ムカデ娘ウェテス",
+"ko": "지네 소녀 베테스"
+},
+"蜘蛛怪": {
+"en": "Spider Beast",
+"ja": "蜘蛛の怪",
+"ko": "거미 괴물"
+},
+"蜡烛": {
+"en": "Candle",
+"ja": "蝋燭",
+"ko": "양초"
+},
+"蜥蜴人": {
+"en": "Lizardman",
+"ja": "リザードマン",
+"ko": "리자드맨"
+},
+"蜥蜴怪": {
+"en": "Lizard Beast",
+"ja": "トカゲの怪",
+"ko": "도마뱀 괴물"
+},
+"蝎尾狮": {
+"en": "Manticore",
+"ja": "マンティコア",
+"ko": "만티코어"
+},
+"蝴蝶": {
+"en": "Butterfly",
+"ja": "蝶",
+"ko": "나비"
+},
+"蝶妖刺": {
+"en": "Butterfly Stinger",
+"ja": "蝶妖の棘",
+"ko": "접요 침"
+},
+"螃蟹泡": {
+"en": "Crab Bubble",
+"ja": "カニ泡",
+"ko": "게 거품"
+},
+"蟹人上岸群巢": {
+"en": "Crabfolk Landing Hive",
+"ja": "蟹人の上陸群巣",
+"ko": "게인 상륙 군집"
+},
+"蠕动的巨虫(古神)": {
+"en": "Writhing Giant Worm (Elder God)",
+"ja": "蠢く巨虫（古神）",
+"ko": "꿈틀대는 거대 벌레 (고대신)"
+},
+"血晶脉": {
+"en": "Blood Crystal Vein",
+"ja": "血晶脈",
+"ko": "혈정맥"
+},
+"血月狼人(雪山的传说)": {
+"en": "Blood Moon Werewolf (Legend of the Snow Mountain)",
+"ja": "血月の狼人（雪山の伝説）",
+"ko": "혈월 늑대인간 (설산의 전설)"
+},
+"血果女伯爵卡米拉": {
+"en": "Bloodfruit Countess Camilla",
+"ja": "血果の女伯爵カミラ",
+"ko": "혈과 백작부인 카미라"
+},
+"血沼蚊女皇": {
+"en": "Blood Marsh Mosquito Queen",
+"ja": "血沼の蚊の女皇",
+"ko": "혈沼 모기 여왕"
+},
+"血泪灵珠": {
+"en": "Blood-Tear Spirit Orb",
+"ja": "血涙の霊珠",
+"ko": "혈루 영주"
+},
+"血腥之钢": {
+"en": "Bloodsteel",
+"ja": "血腥の鋼",
+"ko": "혈성의 강"
+},
+"血腥化身(尸山)": {
+"en": "Bloody Avatar (Corpse Mountain)",
+"ja": "血腥の化身（屍の山）",
+"ko": "혈성 화신 (시체산)"
+},
+"血虫": {
+"en": "Blood Worm",
+"ja": "血虫",
+"ko": "혈충"
+},
+"被砍掉的藤蔓怪": {
+"en": "Slashed Vine Beast",
+"ja": "斬られた蔦の怪",
+"ko": "베인 덩굴 괴물"
+},
+"被魔法控制的骆驼": {
+"en": "Magically Controlled Camel",
+"ja": "魔法で操られたラクダ",
+"ko": "마법에 조종당한 낙타"
+},
+"裂头鱼(爬行怪)": {
+"en": "Split-Head Fish (Crawler)",
+"ja": "裂頭魚（這い怪）",
+"ko": "열두어 (기어다니는 괴물)"
+},
+"角色": {
+"en": "Characters",
+"ja": "キャラクター",
+"ko": "캐릭터"
+},
+"说明": {
+"en": "Description",
+"ja": "説明",
+"ko": "설명"
+},
+"贵族短刀": {
+"en": "Noble Dagger",
+"ja": "貴族の短刀",
+"ko": "귀족 단도"
+},
+"贵族精英派系「银杯会」": {
+"en": "Noble Elite Faction \"Silver Chalice\"",
+"ja": "貴族エリート派閥「銀杯会」",
+"ko": "귀족 엘리트 파벌 '은배회'"
+},
+"赤鬼（武士刀）": {
+"en": "Red Ogre (Katana)",
+"ja": "赤鬼（刀）",
+"ko": "붉은 오니 (카타나)"
+},
+"超市": {
+"en": "Supermarket",
+"ja": "スーパー",
+"ko": "슈퍼마켓"
+},
+"跳到正文": {
+"en": "Skip to Content",
+"ja": "本文へスキップ",
+"ko": "본문으로 건너뛰기"
+},
+"软尾毛": {
+"en": "Soft Tail Fur",
+"ja": "柔らかな尾毛",
+"ko": "부드러운 꼬리털"
+},
+"辣椒": {
+"en": "Chili Pepper",
+"ja": "唐辛子",
+"ko": "고추"
+},
+"远古守护者遗骸": {
+"en": "Ancient Guardian Remains",
+"ja": "古代守護者の遺骸",
+"ko": "고대 수호자의 유해"
+},
+"远古龙": {
+"en": "Ancient Dragon",
+"ja": "古の竜",
+"ko": "고대룡"
+},
+"远程/法师": {
+"en": "Ranged / Mage",
+"ja": "遠距離・魔法使い",
+"ko": "원거리 / 마법사"
+},
+"迷你捕捉网": {
+"en": "Mini Capture Net",
+"ja": "ミニ捕獲網",
+"ko": "미니 포획망"
+},
+"迷失剑客": {
+"en": "Lost Swordsman",
+"ja": "迷いの剣客",
+"ko": "길 잃은 검객"
+},
+"迷宫心兽": {
+"en": "Labyrinth Heart Beast",
+"ja": "迷宮の心獣",
+"ko": "미궁 심수"
+},
+"遗民共生体": {
+"en": "Remnant Symbiote",
+"ja": "遺民の共生体",
+"ko": "유민 공생체"
+},
+"邪晶": {
+"en": "Dark Crystal",
+"ja": "邪晶",
+"ko": "사정"
+},
+"邪焰魔法书": {
+"en": "Darkflame Grimoire",
+"ja": "邪炎の魔導書",
+"ko": "사염 마도서"
+},
+"酒吧老板娘": {
+"en": "Bar Mistress",
+"ja": "酒場の女将",
+"ko": "술집 여주인"
+},
+"重型捕捉网": {
+"en": "Heavy Capture Net",
+"ja": "重型捕獲網",
+"ko": "중형 포획망"
+},
+"野兔": {
+"en": "Hare",
+"ja": "野ウサギ",
+"ko": "산토끼"
+},
+"野牛": {
+"en": "Wild Buffalo",
+"ja": "野牛",
+"ko": "들소"
+},
+"野狼": {
+"en": "Wild Wolf",
+"ja": "野狼",
+"ko": "들개"
+},
+"野猪": {
+"en": "Boar",
+"ja": "イノシシ",
+"ko": "멧돼지"
+},
+"野猪威廉姆(大队长)": {
+"en": "Boar William (Captain)",
+"ja": "猪のウィリアム（隊長）",
+"ko": "멧돼지 윌리엄 (대장)"
+},
+"野猪獠牙": {
+"en": "Boar Tusk",
+"ja": "猪の牙",
+"ko": "멧돼지 엄니"
+},
+"野猪维纳嘉(公主)": {
+"en": "Boar Vinaga (Princess)",
+"ja": "猪のヴィナガ（王女）",
+"ko": "멧돼지 비나가 (공주)"
+},
+"野蛮猪人(红温)": {
+"en": "Savage Pigman (Red-Hot)",
+"ja": "野蛮な豚人（紅温）",
+"ko": "야만 돼지인 (홍온)"
+},
+"金蝎尾": {
+"en": "Golden Scorpion Tail",
+"ja": "金の蠍尾",
+"ko": "황금 전갈 꼬리"
+},
+"钉子头弗里茨": {
+"en": "Pinhead Fritz",
+"ja": "釘頭のフリッツ",
+"ko": "못머리 프리츠"
+},
+"钉子头弗里茨(巨型骷髅不死人)": {
+"en": "Pinhead Fritz (Giant Skeleton Undead)",
+"ja": "釘頭のフリッツ（巨大骸骨の不死者）",
+"ko": "못머리 프리츠 (거대 해골 불사자)"
+},
+"钓鱼竿": {
+"en": "Fishing Rod",
+"ja": "釣り竿",
+"ko": "낚싯대"
+},
+"钓鱼老": {
+"en": "Old Angler",
+"ja": "釣り老人",
+"ko": "낚시 노인"
+},
+"铁匠": {
+"en": "Blacksmith",
+"ja": "鍛冶屋",
+"ko": "대장장이"
+},
+"铁斧": {
+"en": "Iron Axe",
+"ja": "鉄の斧",
+"ko": "철 도끼"
+},
+"铁棚的老人": {
+"en": "Old Man of the Iron Shed",
+"ja": "鉄小屋の老人",
+"ko": "철 창고 노인"
+},
+"铁矿怪": {
+"en": "Iron Ore Beast",
+"ja": "鉄鉱の怪",
+"ko": "철광 괴물"
+},
+"铁镐": {
+"en": "Iron Pickaxe",
+"ja": "鉄のツルハシ",
+"ko": "철 곡괭이"
+},
+"铜矿怪": {
+"en": "Copper Ore Beast",
+"ja": "銅鉱の怪",
+"ko": "구리광 괴물"
+},
+"锄头": {
+"en": "Hoe",
+"ja": "鍬",
+"ko": "괭이"
+},
+"锈铠沼行蟹": {
+"en": "Rust-Armored Marsh Crab",
+"ja": "錆鎧の沼歩き蟹",
+"ko": "녹슨 갑옷 늪걸음 게"
+},
+"锯齿魔刃": {
+"en": "Sawtooth Demon Blade",
+"ja": "鋸歯の魔刃",
+"ko": "톱니 마인"
+},
+"镀金捕捉网": {
+"en": "Gilded Capture Net",
+"ja": "鍍金の捕獲網",
+"ko": "도금 포획망"
+},
+"镜面花": {
+"en": "Mirror Flower",
+"ja": "鏡面の花",
+"ko": "거울꽃"
+},
+"阿尔比亚": {
+"en": "Albia",
+"ja": "アルビア",
+"ko": "알비아"
+},
+"阿康": {
+"en": "Akon",
+"ja": "アコン",
+"ko": "아콘"
+},
+"附魔刀": {
+"en": "Enchanted Blade",
+"ja": "付呪の刀",
+"ko": "마법 부여 칼날"
+},
+"隐身药水": {
+"en": "Invisibility Potion",
+"ja": "透明化ポーション",
+"ko": "투명 물약"
+},
+"雪女(雪姬)": {
+"en": "Snow Woman (Yukihime)",
+"ja": "雪女（雪姫）",
+"ko": "설녀 (유키히메)"
+},
+"雪妖精": {
+"en": "Snow Fairy",
+"ja": "雪の妖精",
+"ko": "눈 요정"
+},
+"雪崩虫群": {
+"en": "Avalanche Swarm",
+"ja": "雪崩の虫群",
+"ko": "눈사태 벌레 떼"
+},
+"雪怪(传闻中的神级巨人)": {
+"en": "Snow Monster (Legendary God-Tier Giant)",
+"ja": "雪男（伝説の神級巨人）",
+"ko": "설인 (전설의 신급 거인)"
+},
+"雪羊": {
+"en": "Snow Ram",
+"ja": "雪羊",
+"ko": "눈양"
+},
+"零界（虚无的空间）": {
+"en": "Zero Realm (Void Space)",
+"ja": "零界（虚無の空間）",
+"ko": "영계 (허무의 공간)"
+},
+"雷击木法杖": {
+"en": "Lightning-Struck Wood Staff",
+"ja": "雷撃木の杖",
+"ko": "뇌격목 지팡이"
+},
+"雷击木精·眸岐": {
+"en": "Lightning-Struck Wood Spirit Mouki",
+"ja": "雷撃木精・眸岐（もうき）",
+"ko": "뇌격목정·모우키"
+},
+"雷霆椒": {
+"en": "Thunder Pepper",
+"ja": "雷霆椒",
+"ko": "뇌정초"
+},
+"霜喉龙": {
+"en": "Frostthroat Dragon",
+"ja": "霜喉の竜",
+"ko": "상후룡"
+},
+"霜牙兽": {
+"en": "Frostfang Beast",
+"ja": "霜牙の獣",
+"ko": "상아수"
+},
+"霜龙人入侵(霜龙骑士)": {
+"en": "Frost Dragonkin Invasion (Frost Dragon Knight)",
+"ja": "霜竜人侵攻（霜竜騎士）",
+"ko": "상룡인 침공 (상룡 기사)"
+},
+"霰弹": {
+"en": "Buckshot",
+"ja": "散弾",
+"ko": "산탄"
+},
+"青藤果": {
+"en": "Green Vine Fruit",
+"ja": "青蔓の実",
+"ko": "푸른 덩굴 열매"
+},
+"青蛙": {
+"en": "Frog",
+"ja": "カエル",
+"ko": "개구리"
+},
+"飞天鸟妖": {
+"en": "Skyborne Harpy",
+"ja": "飛天のハーピー",
+"ko": "비천 하피"
+},
+"飞龙(古薇尔)": {
+"en": "Wyvern (Guver)",
+"ja": "飛竜（グヴェル）",
+"ko": "비룡 (구베르)"
+},
+"飞龙(吉罗特)": {
+"en": "Wyvern (Jirot)",
+"ja": "飛竜（ジロット）",
+"ko": "비룡 (지로트)"
+},
+"海底之花": {
+"en": "Undersea Flower",
+"ja": "海底の花",
+"ko": "해저의 꽃"
+},
+"海底海苔基石群": {
+"en": "Seabed Kelp Bedrock Cluster",
+"ja": "海底海苔の基石群",
+"ko": "해저 해태 암반군"
+},
+"海港区": {
+"en": "Harbor District",
+"ja": "海港区",
+"ko": "항구 구역"
+},
+"海纹石": {
+"en": "Seastone",
+"ja": "海紋石",
+"ko": "해문석"
+},
+"消失的金身人雕像": {
+"en": "The Vanished Gilded Statue",
+"ja": "消えた金身像",
+"ko": "사라진 금빛 조상"
+},
+"涉及未成年人色情、暴力、恐怖主义或违法交易的内容": {
+"en": "Content involving the sexual depiction of minors, violence, terrorism, or illegal trade",
+"ja": "未成年者の性的描写、暴力、テロリズム、違法取引に関する内容",
+"ko": "미성년자의 성적 묘사, 폭력, 테러리즘 또는 불법 거래와 관련된 내용"
+},
+"深海之核": {
+"en": "Core of the Deep",
+"ja": "深海の核",
+"ko": "심해의 핵"
+},
+"深海鲸鲨（人鱼）": {
+"en": "Deep-sea Whale Shark (Mermaid)",
+"ja": "深海のクジラザメ（人魚）",
+"ko": "심해 고래상어 (인어)"
+},
+"深渊之眼": {
+"en": "Eye of the Abyss",
+"ja": "深淵の眼",
+"ko": "심연의 눈"
+},
+"深渊泥": {
+"en": "Abyss Mud",
+"ja": "深淵の泥",
+"ko": "심연의 진흙"
+},
+"混血精灵母亲": {
+"en": "Half-elf Mother",
+"ja": "混血エルフの母",
+"ko": "혼혈 엘프 어머니"
+},
+"清理者": {
+"en": "Cleaner",
+"ja": "掃除屋",
+"ko": "청소부"
+},
+"温迪斯皇子": {
+"en": "Prince Windis",
+"ja": "ウィンディス皇子",
+"ko": "윈디스 황자"
+},
+"港口": {
+"en": "Port",
+"ja": "港",
+"ko": "항구"
+},
+"游戏仍在开发中，本 Wiki 会持续补充 · 内容以实际版本为准": {
+"en": "The game is still in development and this Codex keeps growing · Content follows the current build",
+"ja": "ゲームは開発中で、本図鑑は随時更新されます · 内容は実際のバージョンに準じます",
+"ko": "게임은 아직 개발 중이며 이 도감은 계속 보강됩니다 · 내용은 실제 버전을 기준으로 합니다"
+},
+"游戏内 Q 版形象": {
+"en": "In-game Chibi Art",
+"ja": "ゲーム内ちびキャラ姿",
+"ko": "인게임 SD 캐릭터"
+},
+"游戏厅": {
+"en": "Arcade",
+"ja": "ゲームセンター",
+"ko": "오락실"
+},
+"游戏实机片段和更多作品视频都在那边": {
+"en": "Gameplay clips and more of my work videos are over there",
+"ja": "ゲームの実機映像や他の作品動画はそちらに",
+"ko": "게임 플레이 영상과 더 많은 작업물 영상은 그쪽에 있습니다"
+},
+"游戏是怎么长出来的": {
+"en": "How the Game Grew",
+"ja": "ゲームがどう育ったか",
+"ko": "게임이 어떻게 자라났는지"
+},
+"游戏是表达和放松的方式，不应该反过来消耗你": {
+"en": "Games are a way to express yourself and unwind — they shouldn't drain you instead",
+"ja": "ゲームは表現と休息の手段であり、あなたを消耗させるものではありません",
+"ko": "게임은 표현과 휴식의 수단이며, 당신을 소모시키는 것이 아닙니다"
+},
+"游戏界面、图标、排版和动效。先保证能读，再保证好看": {
+"en": "Game UI, icons, typography, and motion. Readable first, then beautiful",
+"ja": "ゲームUI、アイコン、組版、モーション。まず読めること、次に見た目",
+"ko": "게임 UI, 아이콘, 타이포그래피, 모션. 먼저 읽히게, 그다음 예쁘게"
+},
+"游戏美术": {
+"en": "Game Art",
+"ja": "ゲームアート",
+"ko": "게임 아트"
+},
+"游戏里的基础系统、玩家状态和生存规则。数值和公式会随版本继续补": {
+"en": "Basic systems, player stats, and survival rules in the game. Numbers and formulas will keep being filled in as versions change",
+"ja": "ゲームの基本システム、プレイヤー状態、サバイバルルール。数値と計算式はバージョンごとに追記していきます",
+"ko": "게임의 기본 시스템, 플레이어 상태, 생존 규칙. 수치와 공식은 버전에 따라 계속 보강합니다"
+},
+"游戏里的音乐和音效会按区域、界面和战斗场景分配。部分环境音会随昼夜、天气和区域变化": {
+"en": "Music and sound effects are assigned by region, screen, and battle scene. Some ambience changes with day/night, weather, and region",
+"ja": "ゲーム内の音楽と効果音は地域・画面・戦闘シーンごとに割り当てられます。一部の環境音は昼夜・天候・地域で変化します",
+"ko": "게임 음악과 효과음은 지역, 화면, 전투 장면별로 배치됩니다. 일부 환경음은 낮과 밤, 날씨, 지역에 따라 변합니다"
+},
+"滚轮缩放，按住拖动。右侧可以直接跳到区域页面": {
+"en": "Scroll to zoom, drag to pan. Use the right side to jump straight to a region page",
+"ja": "ホイールで拡大縮小、ドラッグで移動。右側から地域ページへ直接ジャンプできます",
+"ko": "휠로 확대·축소, 드래그로 이동. 오른쪽에서 지역 페이지로 바로 이동할 수 있습니다"
+},
+"漫画翻页": {
+"en": "Comic Pagination",
+"ja": "漫画のページ送り",
+"ko": "만화 페이지 넘김"
+},
+"潮汐守望者": {
+"en": "Tide Warden",
+"ja": "潮汐の守護者",
+"ko": "조수의 파수꾼"
+},
+"潮鸣水刃": {
+"en": "Tidecall Water Blade",
+"ja": "潮鳴の水刃",
+"ko": "조명의 수인"
+},
+"火光": {
+"en": "Firelight",
+"ja": "火の光",
+"ko": "불빛"
+},
+"火山": {
+"en": "Volcano",
+"ja": "火山",
+"ko": "화산"
+},
+"火核": {
+"en": "Fire Core",
+"ja": "火の核",
+"ko": "화염 핵"
+},
+"火车站": {
+"en": "Train Station",
+"ja": "駅",
+"ko": "기차역"
+},
+"灼心炎刃": {
+"en": "Searing Heart Flame Blade",
+"ja": "灼心の炎刃",
+"ko": "작심의 염인"
+},
+"炎虫·熔岩皇后": {
+"en": "Flame Bug · Lava Queen",
+"ja": "炎虫・溶岩の女王",
+"ko": "염충 · 용암의 여왕"
+},
+"炎魔之角": {
+"en": "Horn of the Flame Demon",
+"ja": "炎魔の角",
+"ko": "염마의 뿔"
+},
+"点击图片放大": {
+"en": "Click the image to enlarge",
+"ja": "画像をクリックで拡大",
+"ko": "이미지를 클릭하면 확대됩니다"
+},
+"点击图片查看单件": {
+"en": "Click an image to view that single piece",
+"ja": "画像をクリックで単品表示",
+"ko": "이미지를 클릭하면 개별 항목을 볼 수 있습니다"
+},
+"点击封面播放": {
+"en": "Click the cover to play",
+"ja": "カバーをクリックで再生",
+"ko": "커버를 클릭하면 재생됩니다"
+},
+"点小头像直接进角色页。默认只展开两排，想找其他人点下面的按钮展开全部": {
+"en": "Click a small portrait to open its character page. Only two rows show by default — use the button below to expand everyone",
+"ja": "小さいアイコンをクリックでキャラクターページへ。初期表示は2段のみ、下のボタンで全員を表示できます",
+"ko": "작은 초상화를 클릭하면 캐릭터 페이지로 이동합니다. 기본으로 두 줄만 표시되며, 아래 버튼으로 전체를 펼칠 수 있습니다"
+},
+"点开看项目详情": {
+"en": "Open to see project details",
+"ja": "クリックでプロジェクト詳細",
+"ko": "클릭하면 프로젝트 상세를 볼 수 있습니다"
+},
+"焦油": {
+"en": "Tar",
+"ja": "タール",
+"ko": "타르"
+},
+"熔岩之心": {
+"en": "Heart of Lava",
+"ja": "溶岩の心臓",
+"ko": "용암의 심장"
+},
+"爱莎": {
+"en": "Aisha",
+"ja": "アイシャ",
+"ko": "아이샤"
+},
+"版权授权、商业合作、侵权投诉或其他事项，请联系": {
+"en": "For copyright licensing, business partnerships, infringement complaints, or anything else, please contact",
+"ja": "著作権許諾、商業提携、権利侵害の通報、その他のお問い合わせはこちらまでご連絡ください",
+"ko": "저작권 라이선스, 사업 제휴, 침해 신고 또는 기타 사항은 다음으로 연락해 주세요"
+},
+"牛娘": {
+"en": "Cow Girl",
+"ja": "牛娘",
+"ko": "카우걸"
+},
+"物品 ID": {
+"en": "Item ID",
+"ja": "アイテムID",
+"ko": "아이템 ID"
+},
+"物品信息": {
+"en": "Item Info",
+"ja": "アイテム情報",
+"ko": "아이템 정보"
+},
+"特殊与异常武器": {
+"en": "Special & Anomalous Weapons",
+"ja": "特殊・異常武器",
+"ko": "특수·이상 무기"
+},
+"特殊神兵": {
+"en": "Special Divine Armament",
+"ja": "特殊神兵",
+"ko": "특수 신병"
+},
+"状态": {
+"en": "Status",
+"ja": "状態",
+"ko": "상태"
+},
+"状态一": {
+"en": "State I",
+"ja": "状態1",
+"ko": "상태 1"
+},
+"状态二": {
+"en": "State II",
+"ja": "状態2",
+"ko": "상태 2"
+},
+"狐妖": {
+"en": "Fox Spirit",
+"ja": "狐妖",
+"ko": "여우 요괴"
+},
+"狗娘": {
+"en": "Dog Girl",
+"ja": "犬娘",
+"ko": "강아지 소녀"
+},
+"独立游戏开发者 · 插画 · 世界构建": {
+"en": "Indie Game Developer · Illustration · Worldbuilding",
+"ja": "インディーゲーム開発者 · イラスト · 世界構築",
+"ko": "인디 게임 개발자 · 일러스트 · 세계관 구축"
+},
+"狼娘": {
+"en": "Wolf Girl",
+"ja": "狼娘",
+"ko": "늑대 소녀"
+},
+"猛猛限流，魔物娘绘画过程": {
+"en": "Heavily Throttled — Monster Girl Painting Process",
+"ja": "激しく制限されまくり：魔物娘の作画過程",
+"ko": "노출 제한을 심하게 받은 몬스터걸 작화 과정"
+},
+"猪王爱维达": {
+"en": "Pig King Evida",
+"ja": "豚王エヴィダ",
+"ko": "돼지왕 에비다"
+},
+"猫娘": {
+"en": "Cat Girl",
+"ja": "猫娘",
+"ko": "고양이 소녀"
+},
+"猫娘向导，真是拿你没办法~": {
+"en": "Cat Girl Guide — Honestly, What Do I Do With You~",
+"ja": "猫娘ガイド、ほんと手を焼くんだから~",
+"ko": "고양이 소녀 가이드, 정말 어쩔 수 없네요~"
+},
+"王君 / EXPLODINGTNT": {
+"en": "Wang Jun / EXPLODINGTNT",
+"ja": "王君 / EXPLODINGTNT",
+"ko": "왕쥔 / EXPLODINGTNT"
+},
+"王君（EXPLODINGTNT）": {
+"en": "Wang Jun (EXPLODINGTNT)",
+"ja": "王君（EXPLODINGTNT）",
+"ko": "왕쥔(EXPLODINGTNT)"
+},
+"王城 NPC": {
+"en": "Royal Capital NPC",
+"ja": "王城のNPC",
+"ko": "왕성 NPC"
+},
+"玛尔塔": {
+"en": "Marta",
+"ja": "マルタ",
+"ko": "마르타"
+},
+"玩家状态": {
+"en": "Player Stats",
+"ja": "プレイヤー状態",
+"ko": "플레이어 상태"
+},
+"环境、UI、战斗和横版模式的音乐，以及场景与战斗音效。音频试听和曲目表会继续补": {
+"en": "Music for environments, UI, battle, and side-scrolling mode, plus scene and battle sound effects. Audio previews and the track list will keep being added",
+"ja": "環境・UI・戦闘・横スクロールモードの音楽、そして場景と戦闘の効果音。試聴と曲目リストは追って追加します",
+"ko": "환경, UI, 전투, 횡스크롤 모드의 음악과 장면 및 전투 효과음. 오디오 미리듣기와 곡 목록은 계속 추가됩니다"
+},
+"生命/魔力/耐力": {
+"en": "Health / Mana / Stamina",
+"ja": "生命／魔力／耐力",
+"ko": "생명 / 마력 / 기력"
+},
+"生存与成长": {
+"en": "Survival & Growth",
+"ja": "生存と成長",
+"ko": "생존과 성장"
+},
+"生锈的刀": {
+"en": "Rusty Knife",
+"ja": "錆びた刀",
+"ko": "녹슨 칼"
+},
+"用 GitHub 账号登录后即可评论": {
+"en": "Log in with your GitHub account to comment",
+"ja": "GitHub アカウントでログインするとコメントできます",
+"ko": "GitHub 계정으로 로그인하면 댓글을 남길 수 있습니다"
+},
+"用于合成": {
+"en": "Used for Synthesis",
+"ja": "合成に使用",
+"ko": "합성에 사용"
+},
+"用户。未满 18 岁的未成年人不应访问本站的成人向页面": {
+"en": "users. Minors under 18 should not access the adult pages of this site",
+"ja": "ユーザー。18歳未満の未成年者は、当サイトの成人向けページにアクセスしないでください",
+"ko": "사용자. 만 18세 미만 미성년자는 본 사이트의 성인용 페이지에 접근해서는 안 됩니다"
+},
+"用户协议": {
+"en": "Terms of Service",
+"ja": "利用規約",
+"ko": "이용약관"
+},
+"由 Astro 构建": {
+"en": "Built with Astro",
+"ja": "Astro で構築",
+"ko": "Astro로 제작"
+},
+"电影院": {
+"en": "Cinema",
+"ja": "映画館",
+"ko": "영화관"
+},
+"留言 / COMMENTS": {
+"en": "Messages / COMMENTS",
+"ja": "メッセージ / COMMENTS",
+"ko": "메시지 / COMMENTS"
+},
+"瘟疫之种": {
+"en": "Seed of Plague",
+"ja": "疫病の種",
+"ko": "역병의 씨앗"
+},
+"瘟神雷恩特": {
+"en": "Plague God Rent",
+"ja": "疫病神レント",
+"ko": "역병신 렌트"
+},
+"白天和夜晚会改变怪物种类、刷新和部分事件。部分区域还有沙尘暴、暴风雪、涨潮等环境事件，触发时间和影响范围以实际版本为准": {
+"en": "Day and night change monster types, spawns, and some events. Some regions also have environmental events such as sandstorms, blizzards, and high tide; trigger timing and range follow the current build",
+"ja": "昼夜でモンスターの種類・出現・一部イベントが変化します。一部地域では砂嵐、吹雪、満潮などの環境イベントも発生し、発動時間と影響範囲は実際のバージョンに準じます",
+"ko": "낮과 밤에 따라 몬스터 종류, 리스폰, 일부 이벤트가 바뀝니다. 일부 지역에는 모래폭풍, 폭설, 만조 같은 환경 이벤트도 있으며, 발동 시각과 영향 범위는 실제 버전을 기준으로 합니다"
+},
+"皇子": {
+"en": "Prince",
+"ja": "皇子",
+"ko": "황자"
+},
+"皇家信风号船长": {
+"en": "Captain of the Royal Tradewind",
+"ja": "王室貿易風号の船長",
+"ko": "왕실 무역풍호 선장"
+},
+"监狱": {
+"en": "Prison",
+"ja": "監獄",
+"ko": "감옥"
+},
+"盔甲装": {
+"en": "Armor Outfit",
+"ja": "鎧姿",
+"ko": "갑옷 차림"
+},
+"盖亚": {
+"en": "Gaia",
+"ja": "ガイア",
+"ko": "가이아"
+},
+"盖尔": {
+"en": "Gale",
+"ja": "ゲイル",
+"ko": "게일"
+},
+"相关怪物": {
+"en": "Related Monsters",
+"ja": "関連モンスター",
+"ko": "관련 몬스터"
+},
+"相关角色": {
+"en": "Related Characters",
+"ja": "関連キャラクター",
+"ko": "관련 캐릭터"
+},
+"相册": {
+"en": "Gallery",
+"ja": "アルバム",
+"ko": "앨범"
+},
+"短片": {
+"en": "Short Film",
+"ja": "短編",
+"ko": "단편 영상"
+},
+"石块": {
+"en": "Stone Chunk",
+"ja": "石くれ",
+"ko": "돌덩이"
+},
+"破布": {
+"en": "Rag",
+"ja": "ぼろ布",
+"ko": "헝겊"
+},
+"破旧古堡": {
+"en": "Ruined Old Castle",
+"ja": "朽ちた古城",
+"ko": "낡은 고성"
+},
+"破旧船只": {
+"en": "Ruined Ship",
+"ja": "朽ちた船",
+"ko": "낡은 배"
+},
+"破晓之辉": {
+"en": "Radiance of Dawn",
+"ja": "暁の輝き",
+"ko": "새벽의 빛"
+},
+"社交账号": {
+"en": "Social Account",
+"ja": "SNSアカウント",
+"ko": "소셜 계정"
+},
+"移动端导航": {
+"en": "Mobile Navigation",
+"ja": "モバイルナビ",
+"ko": "모바일 내비게이션"
+},
+"稀有度": {
+"en": "Rarity",
+"ja": "レアリティ",
+"ko": "희귀도"
+},
+"穿上安全裤再出来一次吧，小精灵": {
+"en": "Put on some safety shorts and come back out, little sprite",
+"ja": "安全パンツを履いてから出直してきなさいよ、小妖精",
+"ko": "안전바지를 입고 다시 나오렴, 꼬마 요정아"
+},
+"立绘": {
+"en": "Character Art",
+"ja": "立ち絵",
+"ko": "일러스트"
+},
+"立绘1": {
+"en": "Character Art 1",
+"ja": "立ち絵1",
+"ko": "일러스트 1"
+},
+"立绘2": {
+"en": "Character Art 2",
+"ja": "立ち絵2",
+"ko": "일러스트 2"
+},
+"立绘3": {
+"en": "Character Art 3",
+"ja": "立ち絵3",
+"ko": "일러스트 3"
+},
+"立绘待补": {
+"en": "Character Art Coming Soon",
+"ja": "立ち絵追加予定",
+"ko": "일러스트 준비 중"
+},
+"站内": {
+"en": "On This Site",
+"ja": "当サイト",
+"ko": "사이트 내"
+},
+"站内作品版权归王君（EXPLODINGTNT）所有。需要转载、商用、二创授权或 AI 相关使用，请先通过邮箱取得书面许可": {
+"en": "Copyright of all works on this site belongs to Wang Jun (EXPLODINGTNT). To repost, use commercially, obtain derivative-work licensing, or use in AI-related ways, please get written permission by email first",
+"ja": "当サイトの作品の著作権は王君（EXPLODINGTNT）に帰属します。転載・商用利用・二次創作の許諾・AI 関連利用を希望される場合は、まずメールで書面による許可を得てください",
+"ko": "본 사이트의 모든 작품 저작권은 왕쥔(EXPLODINGTNT)에게 있습니다. 재게시, 상업적 이용, 2차 창작 허가, AI 관련 사용을 원하시면 먼저 이메일로 서면 허가를 받아 주세요"
+},
+"站内的 B 站、YouTube 播放器由第三方平台提供，可能按其平台政策处理数据。未成年人应在监护人指导下使用这些平台": {
+"en": "The Bilibili and YouTube players on this site are provided by third-party platforms and may process data under their own platform policies. Minors should use these platforms under a guardian's guidance",
+"ja": "当サイトの Bilibili・YouTube プレイヤーは第三者プラットフォームが提供しており、各プラットフォームのポリシーに従ってデータを処理する場合があります。未成年者は保護者の指導のもとでご利用ください",
+"ko": "본 사이트의 빌리빌리와 YouTube 플레이어는 제3자 플랫폼이 제공하며, 해당 플랫폼 정책에 따라 데이터를 처리할 수 있습니다. 미성년자는 보호자의 지도 아래 이용해야 합니다"
+},
+"竞技场裁判": {
+"en": "Arena Referee",
+"ja": "闘技場の審判",
+"ko": "투기장 심판"
+},
+"章节": {
+"en": "Chapter",
+"ja": "章",
+"ko": "장"
+},
+"章节导航": {
+"en": "Chapter Navigation",
+"ja": "章ナビ",
+"ko": "장 네비게이션"
+},
+"第 1 页": {
+"en": "Page 1",
+"ja": "1ページ",
+"ko": "1페이지"
+},
+"第三方嵌入": {
+"en": "Third-party Embed",
+"ja": "外部埋め込み",
+"ko": "제3자 임베드"
+},
+"第三阶段": {
+"en": "Phase 3",
+"ja": "第三段階",
+"ko": "3단계"
+},
+"第二形态": {
+"en": "Second Form",
+"ja": "第二形態",
+"ko": "제2형태"
+},
+"第四阶段人形化": {
+"en": "Phase 4: Humanoid Form",
+"ja": "第四段階・人型化",
+"ko": "4단계 인간형"
+},
+"筛选": {
+"en": "Filter",
+"ja": "絞り込み",
+"ko": "필터"
+},
+"简介 / PROFILE": {
+"en": "Profile / PROFILE",
+"ja": "プロフィール / PROFILE",
+"ko": "프로필 / PROFILE"
+},
+"简历": {
+"en": "Resume",
+"ja": "履歴書",
+"ko": "이력서"
+},
+"简而言之：尊重原创、遵守法律、18+ 内容分级；侵权或违规内容请发邮件举报，我会处理": {
+"en": "In short: respect original work, follow the law, and keep 18+ content age-gated; if you find infringing or violating content, report it by email and I will handle it",
+"ja": "要するに、オリジナルを尊重し、法を守り、18+ コンテンツは年齢で区分すること。権利侵害や規約違反の内容を見つけたらメールで通報してください。対応します",
+"ko": "간단히 말해: 창작물을 존중하고, 법을 지키고, 18+ 콘텐츠는 연령 구분을 합니다. 침해나 위반 콘텐츠를 발견하면 이메일로 신고해 주세요. 제가 처리하겠습니다"
+},
+"简而言之：本站是 18+ 个人作品站，不注册、不主动收集未成年人信息；年龄确认只存在浏览器本地": {
+"en": "In short: this is an 18+ personal works site. There is no registration and no active collection of minors' information; age verification stays in your browser only",
+"ja": "要するに、当サイトは 18+ の個人作品サイトです。登録はなく、未成年者の情報を積極的に収集することもありません。年齢確認はブラウザ内にのみ保存されます",
+"ko": "간단히 말해: 본 사이트는 18+ 개인 작품 사이트입니다. 회원가입이 없고 미성년자 정보를 수집하지 않으며, 연령 확인은 브라우저에만 저장됩니다"
+},
+"管理": {
+"en": "Manage",
+"ja": "管理",
+"ko": "관리"
+},
+"管理后台 / EDIT": {
+"en": "Admin Panel / EDIT",
+"ja": "管理画面 / EDIT",
+"ko": "관리자 페이지 / EDIT"
+},
+"类别": {
+"en": "Category",
+"ja": "カテゴリ",
+"ko": "분류"
+},
+"精灵": {
+"en": "Elf",
+"ja": "エルフ",
+"ko": "엘프"
+},
+"精灵银币": {
+"en": "Elven Silver Coin",
+"ja": "エルフの銀貨",
+"ko": "엘프 은화"
+},
+"精炼金锭": {
+"en": "Refined Gold Ingot",
+"ja": "精錬金塊",
+"ko": "정제 금괴"
+},
+"精炼铁锭": {
+"en": "Refined Iron Ingot",
+"ja": "精錬鉄塊",
+"ko": "정제 철괴"
+},
+"精选作品": {
+"en": "Selected Works",
+"ja": "選りすぐりの作品",
+"ko": "엄선 작품"
+},
+"系统": {
+"en": "Systems",
+"ja": "システム",
+"ko": "시스템"
+},
+"系统总览": {
+"en": "System Overview",
+"ja": "システム概要",
+"ko": "시스템 개요"
+},
+"红车": {
+"en": "Red Train Car",
+"ja": "赤い車両",
+"ko": "빨간 차량"
+},
+"约稿、合作、授权、侵权投诉或只是想聊聊游戏，都可以直接联系": {
+"en": "Commissions, partnerships, licensing, infringement complaints, or just chatting about games — feel free to contact me directly",
+"ja": "依頼、提携、許諾、権利侵害の通報、ゲームの雑談まで、お気軽に直接ご連絡ください",
+"ko": "외주, 협업, 라이선스, 침해 신고, 게임 이야기까지 편하게 직접 연락 주세요"
+},
+"经历 / EXPERIENCE": {
+"en": "Experience / EXPERIENCE",
+"ja": "経歴 / EXPERIENCE",
+"ko": "경력 / EXPERIENCE"
+},
+"经营循环": {
+"en": "Business Loop",
+"ja": "経営ループ",
+"ko": "경영 루프"
+},
+"经营模式": {
+"en": "Business Mode",
+"ja": "経営モード",
+"ko": "경영 모드"
+},
+"经营模式是主世界的一条独立玩法线。玩家可以购买房产、开店、招聘员工、进货、定价、维护，并处理侦探社的委托": {
+"en": "Business Mode is a separate gameplay line in the Main World. Players can buy property, open shops, hire staff, stock goods, set prices, do upkeep, and handle requests from the detective agency",
+"ja": "経営モードは主世界の独立したプレイラインです。プレイヤーは不動産を購入し、店を開き、従業員を雇い、仕入れ、価格設定、維持管理を行い、探偵社の依頼を処理できます",
+"ko": "경영 모드는 메인 월드의 독립된 플레이 라인입니다. 플레이어는 부동산을 사고, 가게를 열고, 직원을 고용하고, 물건을 들여오고, 가격을 정하고, 유지 관리를 하며, 탐정 사무소의 의뢰를 처리할 수 있습니다"
+},
+"给玩家的建议": {
+"en": "Advice for Players",
+"ja": "プレイヤーへの助言",
+"ko": "플레이어에게 하는 조언"
+},
+"统计访问情况时仅使用平台提供的聚合数据，不用于识别个人": {
+"en": "Traffic statistics use only aggregated data provided by the platform and are never used to identify individuals",
+"ja": "アクセス解析ではプラットフォームが提供する集計データのみを使用し、個人の特定には使用しません",
+"ko": "방문 통계에는 플랫폼이 제공하는 집계 데이터만 사용하며, 개인 식별에는 사용하지 않습니다"
+},
+"维持网站正常运行与安全": {
+"en": "Keeping the site running and secure",
+"ja": "サイトの安定運用と安全の維持",
+"ko": "사이트의 정상 운영과 보안 유지"
+},
+"维纳嘉": {
+"en": "Vinaga",
+"ja": "ヴィナガ",
+"ko": "비나가"
+},
+"综合饰品图鉴": {
+"en": "Accessory Codex",
+"ja": "総合装飾品図鑑",
+"ko": "종합 장신구 도감"
+},
+"编号": {
+"en": "No.",
+"ja": "番号",
+"ko": "번호"
+},
+"缩小": {
+"en": "Zoom Out",
+"ja": "縮小",
+"ko": "축소"
+},
+"网站法律信息": {
+"en": "Site Legal Information",
+"ja": "サイトの法的情報",
+"ko": "사이트 법적 정보"
+},
+"罗德": {
+"en": "Rod",
+"ja": "ロッド",
+"ko": "로드"
+},
+"罗拉斯": {
+"en": "Roras",
+"ja": "ロラス",
+"ko": "로라스"
+},
+"置顶": {
+"en": "Pinned",
+"ja": "固定",
+"ko": "고정"
+},
+"老国王": {
+"en": "The Old King",
+"ja": "老王",
+"ko": "늙은 왕"
+},
+"老尖牙": {
+"en": "Old Fang",
+"ja": "老牙",
+"ko": "늙은 송곳니"
+},
+"老巴尔": {
+"en": "Old Bal",
+"ja": "老バル",
+"ko": "늙은 발"
+},
+"老渔民": {
+"en": "Old Fisherman",
+"ja": "老漁師",
+"ko": "늙은 어부"
+},
+"老鹞": {
+"en": "Old Harrier",
+"ja": "老鳶",
+"ko": "늙은 송골매"
+},
+"职责": {
+"en": "Role",
+"ja": "役割",
+"ko": "역할"
+},
+"联系": {
+"en": "Contact",
+"ja": "お問い合わせ",
+"ko": "연락"
+},
+"联系 /": {
+"en": "Contact /",
+"ja": "お問い合わせ /",
+"ko": "연락 /"
+},
+"联系 / CONTACT": {
+"en": "Contact / CONTACT",
+"ja": "お問い合わせ / CONTACT",
+"ko": "연락 / CONTACT"
+},
+"联系我们": {
+"en": "Contact Us",
+"ja": "お問い合わせ",
+"ko": "문의하기"
+},
+"联系邮箱": {
+"en": "Contact Email",
+"ja": "連絡先メール",
+"ko": "연락 이메일"
+},
+"联系，并提供具体页面、权利证明与联系方式。我们会在核实后及时处理": {
+"en": "contact us with the specific page, proof of rights, and your contact details. We will handle it promptly after verification",
+"ja": "具体的なページ、権利の証明、連絡先を添えてご連絡ください。確認のうえ速やかに対応します",
+"ko": "구체적인 페이지, 권리 증명, 연락처를 함께 보내 주세요. 확인 후 신속히 처리하겠습니다"
+},
+"肉鸽小游戏": {
+"en": "Roguelike Mini Game",
+"ja": "ローグライク小ゲーム",
+"ko": "로그라이크 미니 게임"
+},
+"背包": {
+"en": "Inventory",
+"ja": "バッグ",
+"ko": "가방"
+},
+"背景音乐开关": {
+"en": "BGM Toggle",
+"ja": "BGM オン/オフ",
+"ko": "배경음악 켜기/끄기"
+},
+"腐蚀之矛": {
+"en": "Corrosive Spear",
+"ja": "腐食の槍",
+"ko": "부식의 창"
+},
+"自动售卖机": {
+"en": "Vending Machine",
+"ja": "自動販売機",
+"ko": "자판기"
+},
+"自律公约": {
+"en": "Code of Conduct",
+"ja": "自主規約",
+"ko": "자율 규약"
+},
+"艾莉": {
+"en": "Aili",
+"ja": "アイリ",
+"ko": "아이리"
+},
+"荣誉 / AWARDS": {
+"en": "Awards / AWARDS",
+"ja": "受賞歴 / AWARDS",
+"ko": "수상 / AWARDS"
+},
+"荼毒十字弩": {
+"en": "Bane Crossbow",
+"ja": "荼毒の十字弓",
+"ko": "맹독 석궁"
+},
+"莉娜": {
+"en": "Lina",
+"ja": "リナ",
+"ko": "리나"
+},
+"获取": {
+"en": "Obtain",
+"ja": "入手",
+"ko": "획득"
+},
+"获取方式": {
+"en": "How to Obtain",
+"ja": "入手方法",
+"ko": "획득 방법"
+},
+"获取途径": {
+"en": "Where to Obtain",
+"ja": "入手経路",
+"ko": "획득 경로"
+},
+"营地": {
+"en": "Camp",
+"ja": "野営地",
+"ko": "야영지"
+},
+"蓝线稿": {
+"en": "Blue Lineart",
+"ja": "青線画",
+"ko": "청색 선화"
+},
+"虫娘": {
+"en": "Bug Girl",
+"ja": "虫娘",
+"ko": "벌레 소녀"
+},
+"蚀毒": {
+"en": "Corrosive Venom",
+"ja": "蝕毒",
+"ko": "부식독"
+},
+"蜈蚣娘": {
+"en": "Centipede Girl",
+"ja": "ムカデ娘",
+"ko": "지네 소녀"
+},
+"蜘蛛精": {
+"en": "Spider Spirit",
+"ja": "蜘蛛精",
+"ko": "거미 요괴"
+},
+"融合森林巫妖怪": {
+"en": "Fusion Forest Witch Beast",
+"ja": "融合森の妖",
+"ko": "융합 숲의 요괴"
+},
+"融合蛇娘": {
+"en": "Fusion Snake Girl",
+"ja": "融合蛇娘",
+"ko": "융합 뱀 소녀"
+},
+"融合螳螂娘": {
+"en": "Fusion Mantis Girl",
+"ja": "融合蟷螂娘",
+"ko": "융합 사마귀 소녀"
+},
+"融合豹娘": {
+"en": "Fusion Leopard Girl",
+"ja": "融合豹娘",
+"ko": "융합 표범 소녀"
+},
+"螳螂昆虫娘": {
+"en": "Mantis Insect Girl",
+"ja": "蟷螂昆虫娘",
+"ko": "사마귀 곤충 소녀"
+},
+"被同化哥布林": {
+"en": "Assimilated Goblin",
+"ja": "同化されたゴブリン",
+"ko": "동화된 고블린"
+},
+"被破坏教堂": {
+"en": "Ruined Church",
+"ja": "破壊された教会",
+"ko": "파괴된 교회"
+},
+"被破坏的桥": {
+"en": "Ruined Bridge",
+"ja": "破壊された橋",
+"ko": "파괴된 다리"
+},
+"被破坏的皇室建筑": {
+"en": "Ruined Royal Building",
+"ja": "破壊された王室建築",
+"ko": "파괴된 왕실 건물"
+},
+"装备/消耗品/材料": {
+"en": "Equipment / Consumables / Materials",
+"ja": "装備／消耗品／素材",
+"ko": "장비 / 소모품 / 재료"
+},
+"要是有一天我突然消失了，这个世界还会记得我吗": {
+"en": "If I suddenly vanished one day, would this world still remember me",
+"ja": "もしある日、私が突然消えてしまったら、この世界は私を覚えていてくれるのだろうか",
+"ko": "만약 어느 날 내가 갑자기 사라진다면, 이 세계는 나를 기억해 줄까"
+},
+"规模": {
+"en": "Scale",
+"ja": "規模",
+"ko": "규모"
+},
+"视觉传达艺术设计。主修插画设计、动画设计、游戏原画、游戏模型设计、UI 设计、角色制作与角色建模": {
+"en": "Visual Communication Art & Design. Majored in illustration design, animation design, game concept art, game model design, UI design, and character production and modeling",
+"ja": "ビジュアルコミュニケーション芸術デザイン専攻。イラストデザイン、アニメーションデザイン、ゲーム原画、ゲームモデルデザイン、UI デザイン、キャラクター制作とキャラクターモデリングを専攻",
+"ko": "시각전달예술디자인. 일러스트 디자인, 애니메이션 디자인, 게임 원화, 게임 모델 디자인, UI 디자인, 캐릭터 제작과 캐릭터 모델링을 전공했습니다"
+},
+"视频待接入": {
+"en": "Video Coming Soon",
+"ja": "動画は準備中",
+"ko": "영상 준비 중"
+},
+"角色 / 怪物": {
+"en": "Characters / Monsters",
+"ja": "キャラクター／モンスター",
+"ko": "캐릭터 / 몬스터"
+},
+"角色半身像": {
+"en": "Character Bust",
+"ja": "キャラクター半身像",
+"ko": "캐릭터 반신상"
+},
+"角色故事": {
+"en": "Character Story",
+"ja": "キャラクターストーリー",
+"ko": "캐릭터 스토리"
+},
+"触发方式": {
+"en": "Trigger",
+"ja": "発動条件",
+"ko": "발동 방식"
+},
+"记住你的年龄确认状态，避免重复弹窗": {
+"en": "Remembers your age-verification state so the popup doesn't repeat",
+"ja": "年齢確認の状態を記憶し、ポップアップの繰り返しを防ぎます",
+"ko": "연령 확인 상태를 기억해 팝업이 반복되지 않습니다"
+},
+"设定是母亲，我给她安排了非常悲惨的故事": {
+"en": "Her setting is a mother — I gave her a very tragic story",
+"ja": "設定は母親で、とても悲惨な物語を用意しました",
+"ko": "설정은 어머니입니다. 아주 비참한 이야기를 만들어 주었습니다"
+},
+"访问本站前，请阅读以下条款。继续使用本站即表示你同意本协议": {
+"en": "Please read the following terms before visiting this site. Continuing to use the site means you agree to this agreement",
+"ja": "当サイトをご利用の前に、以下の条項をお読みください。利用を続けることは、本規約に同意したものとみなされます",
+"ko": "본 사이트를 방문하기 전에 아래 약관을 읽어 주세요. 계속 이용하면 본 약관에 동의한 것으로 간주됩니다"
+},
+"详细配方 / 获取途径": {
+"en": "Full Synthesis / Where to Obtain",
+"ja": "詳細合成／入手経路",
+"ko": "상세 합성 / 획득 경로"
+},
+"说明与特效": {
+"en": "Description & Effects",
+"ja": "説明と効果",
+"ko": "설명 및 효과"
+},
+"说说": {
+"en": "Moments",
+"ja": "つぶやき",
+"ko": "소식"
+},
+"豹娘": {
+"en": "Leopard Girl",
+"ja": "豹娘",
+"ko": "표범 소녀"
+},
+"贵族对手": {
+"en": "Noble Rival",
+"ja": "貴族のライバル",
+"ko": "귀족 라이벌"
+},
+"资料": {
+"en": "Data",
+"ja": "データ",
+"ko": "데이터"
+},
+"资金": {
+"en": "Funds",
+"ja": "資金",
+"ko": "자금"
+},
+"赣州职业技术学院": {
+"en": "Ganzhou Vocational and Technical College",
+"ja": "贛州職業技術学院",
+"ko": "간저우 직업기술학원"
+},
+"赤鬼": {
+"en": "Red Oni",
+"ja": "赤鬼",
+"ko": "붉은 오니"
+},
+"赫克托": {
+"en": "Hector",
+"ja": "ヘクター",
+"ko": "헥터"
+},
+"走丢了": {
+"en": "Lost",
+"ja": "はぐれた",
+"ko": "길을 잃음"
+},
+"走廊": {
+"en": "Corridor",
+"ja": "廊下",
+"ko": "복도"
+},
+"走的话好累啊，太多动画了，太多骨骼了": {
+"en": "Walking is exhausting — too many animations, too many bones",
+"ja": "歩くのは大変です。アニメーションが多すぎて、ボーンも多すぎます",
+"ko": "걷는 건 너무 힘들어요. 애니메이션이 너무 많고 뼈대도 너무 많아요"
+},
+"身份": {
+"en": "Identity",
+"ja": "身分",
+"ko": "신분"
+},
+"车厢": {
+"en": "Train Car",
+"ja": "車両",
+"ko": "객차"
+},
+"软黏块(凝胶)": {
+"en": "Soft Goo Lump (Gel)",
+"ja": "軟粘塊（ゲル）",
+"ko": "무른 점액 덩어리(젤)"
+},
+"输入关键词，搜索区域、角色、怪物、物品和剧情": {
+"en": "Enter keywords to search regions, characters, monsters, items, and story",
+"ja": "キーワードを入力して地域・キャラクター・モンスター・アイテム・ストーリーを検索",
+"ko": "키워드를 입력해 지역, 캐릭터, 몬스터, 아이템, 스토리를 검색하세요"
+},
+"输入区域、角色、怪物、物品或剧情标题，结果会实时出现": {
+"en": "Type a region, character, monster, item, or story title and results appear in real time",
+"ja": "地域やキャラクター、モンスター、アイテム、ストーリー名を入力すると、結果がその場で表示されます",
+"ko": "지역, 캐릭터, 몬스터, 아이템 또는 스토리 제목을 입력하면 결과가 실시간으로 나타납니다"
+},
+"过程": {
+"en": "Process",
+"ja": "過程",
+"ko": "과정"
+},
+"返回首页": {
+"en": "Back to Home",
+"ja": "ホームに戻る",
+"ko": "홈으로"
+},
+"还没有内容。登录": {
+"en": "No content yet. Log in",
+"ja": "まだ内容がありません。ログイン",
+"ko": "아직 내용이 없습니다. 로그인"
+},
+"这个角色的故事还没有导入。你可以在飞书/本地数文件里补充后，我再更新这一页": {
+"en": "This character's story hasn't been imported yet. Add it in Feishu or your local data files and I'll update this page",
+"ja": "このキャラクターのストーリーはまだ取り込まれていません。Feishu やローカルのデータファイルに追記していただければ、このページを更新します",
+"ko": "이 캐릭터의 스토리는 아직 가져오지 않았습니다. 페이수나 로컬 데이터 파일에 보충하면 제가 이 페이지를 업데이트합니다"
+},
+"进入项目": {
+"en": "Open Project",
+"ja": "プロジェクトを見る",
+"ko": "프로젝트 열기"
+},
+"进去拖动 / 滚轮缩放 →": {
+"en": "Drag inside / scroll to zoom →",
+"ja": "中でドラッグ／ホイールで拡大縮小 →",
+"ko": "안에서 드래그 / 휠로 확대·축소 →"
+},
+"进度": {
+"en": "Progress",
+"ja": "進捗",
+"ko": "진행도"
+},
+"连续游戏 1 小时左右，起身活动、看看远处，让眼睛和身体休息": {
+"en": "Every hour or so of continuous play, stand up, move around, look into the distance, and rest your eyes and body",
+"ja": "1時間ほど続けて遊んだら、立ち上がって体を動かし、遠くを見て、目と体を休めましょう",
+"ko": "1시간 정도 연속으로 게임하면 일어나서 움직이고 먼 곳을 보며 눈과 몸을 쉬게 하세요"
+},
+"逐日之弓": {
+"en": "Sun-Chasing Bow",
+"ja": "逐日の弓",
+"ko": "축일의 활"
+},
+"通常 1–3 个工作日内回复；白天有全职工作，晚上和周末处理合作与开发事务，回复可能稍慢，请见谅": {
+"en": "Replies usually within 1–3 business days. I have a full-time job during the day and handle partnerships and development in the evenings and on weekends, so replies may be a little slow — thank you for understanding",
+"ja": "通常 1〜3 営業日以内に返信します。平日の昼は本業があり、夜と週末に提携や開発の対応をしているため、返信が遅れることがあります。ご了承ください",
+"ko": "보통 1~3 영업일 내에 답장합니다. 낮에는 본업이 있어 협업과 개발 업무는 저녁과 주말에 처리하므로 답장이 다소 늦을 수 있습니다. 양해해 주세요"
+},
+"遇到让你不舒服的内容，随时离开，不必勉强自己": {
+"en": "If something makes you uncomfortable, leave any time — no need to force yourself",
+"ja": "不快に感じる内容に出会ったら、いつでも離れてください。無理をする必要はありません",
+"ko": "불편한 내용을 만나면 언제든 떠나세요. 억지로 참을 필요 없습니다"
+},
+"避雷针": {
+"en": "Lightning Rod",
+"ja": "避雷針",
+"ko": "피뢰침"
+},
+"那，那个冒险家。现在可以付小费了吗？！": {
+"en": "Um, um, adventurer. Can I get my tip now?!",
+"ja": "あ、あの、冒険者さん。そろそろチップをもらってもいいですか？！",
+"ko": "저, 저기 모험가님. 이제 팁 주실 수 있나요?!"
+},
+"邮箱": {
+"en": "Email",
+"ja": "メール",
+"ko": "이메일"
+},
+"部": {
+"en": "Part",
+"ja": "部",
+"ko": "부"
+},
+"配方": {
+"en": "Synthesis",
+"ja": "合成",
+"ko": "합성"
+},
+"配方材料待补充": {
+"en": "Synthesis Materials TBD",
+"ja": "合成素材は追記予定",
+"ko": "합성 재료 보강 예정"
+},
+"酒家": {
+"en": "Tavern",
+"ja": "酒場",
+"ko": "주점"
+},
+"酸液": {
+"en": "Acid",
+"ja": "酸液",
+"ko": "산액"
+},
+"金发探险家": {
+"en": "Blonde Explorer",
+"ja": "金髪の探検家",
+"ko": "금발 탐험가"
+},
+"金字塔": {
+"en": "Pyramid",
+"ja": "ピラミッド",
+"ko": "피라미드"
+},
+"金锭": {
+"en": "Gold Ingot",
+"ja": "金塊",
+"ko": "금괴"
+},
+"针对个人或群体的歧视、仇恨与骚扰": {
+"en": "Discrimination, hate, and harassment against individuals or groups",
+"ja": "個人や集団に対する差別・憎悪・嫌がらせ",
+"ko": "개인이나 집단에 대한 차별, 증오, 괴롭힘"
+},
+"钓鱼佬": {
+"en": "Angler",
+"ja": "釣り人",
+"ko": "낚시꾼"
+},
+"钓鱼佬小破屋": {
+"en": "Angler's Shack",
+"ja": "釣り人のあばら家",
+"ko": "낚시꾼의 허름한 오두막"
+},
+"铁锭": {
+"en": "Iron Ingot",
+"ja": "鉄塊",
+"ko": "철괴"
+},
+"铜锭": {
+"en": "Copper Ingot",
+"ja": "銅塊",
+"ko": "구리괴"
+},
+"银锭": {
+"en": "Silver Ingot",
+"ja": "銀塊",
+"ko": "은괴"
+},
+"锯木厂": {
+"en": "Sawmill",
+"ja": "製材所",
+"ko": "제재소"
+},
+"闪光": {
+"en": "Sparkle",
+"ja": "閃光",
+"ko": "섬광"
+},
+"阿吉": {
+"en": "Aji",
+"ja": "アジ",
+"ko": "아지"
+},
+"阿夏": {
+"en": "Axia",
+"ja": "アシア",
+"ko": "아시아"
+},
+"阿康温泉": {
+"en": "A-Kang Hot Spring",
+"ja": "アカン温泉",
+"ko": "아캉 온천"
+},
+"阿康温泉推荐人": {
+"en": "A-Kang Hot Spring Recommender",
+"ja": "アカン温泉の推薦者",
+"ko": "아캉 온천 추천인"
+},
+"阿杰": {
+"en": "Ajie",
+"ja": "アジェ",
+"ko": "아지에"
+},
+"阿琳": {
+"en": "Alin",
+"ja": "アリン",
+"ko": "아린"
+},
+"阿葵": {
+"en": "Akui",
+"ja": "アクイ",
+"ko": "아쿠이"
+},
+"阿薇": {
+"en": "Awei",
+"ja": "アウェイ",
+"ko": "아웨이"
+},
+"陷阱与机关": {
+"en": "Traps & Mechanisms",
+"ja": "罠と仕掛け",
+"ko": "함정과 장치"
+},
+"隐私政策": {
+"en": "Privacy Policy",
+"ja": "プライバシーポリシー",
+"ko": "개인정보 처리방침"
+},
+"隐私相关问题请联系": {
+"en": "For privacy-related questions, please contact",
+"ja": "プライバシーに関するお問い合わせはこちらまで",
+"ko": "개인정보 관련 문의는 다음으로 연락해 주세요"
+},
+"雪兔阿婆": {
+"en": "Snow Hare Granny",
+"ja": "雪兎のおばあさん",
+"ko": "눈토끼 할머니"
+},
+"雷击": {
+"en": "Lightning Strike",
+"ja": "雷撃",
+"ko": "낙뢰"
+},
+"雷电法杖": {
+"en": "Lightning Staff",
+"ja": "雷電の杖",
+"ko": "뇌전 지팡이"
+},
+"雷电锤": {
+"en": "Lightning Hammer",
+"ja": "雷電の槌",
+"ko": "뇌전 망치"
+},
+"雷神之骨": {
+"en": "Bone of the Thunder God",
+"ja": "雷神の骨",
+"ko": "뇌신의 뼈"
+},
+"雷霆之心": {
+"en": "Heart of Thunder",
+"ja": "雷霆の心",
+"ko": "뇌정의 심장"
+},
+"霍克爷爷": {
+"en": "Grandpa Hawk",
+"ja": "ホークじいさん",
+"ko": "호크 할아버지"
+},
+"霓虹街区": {
+"en": "Neon District",
+"ja": "ネオン街",
+"ko": "네온 거리"
+},
+"霜纹石": {
+"en": "Froststone",
+"ja": "霜紋石",
+"ko": "상문석"
+},
+"霜脉族长老": {
+"en": "Frostvein Clan Elder",
+"ja": "霜脈族の長老",
+"ko": "상맥족 장로"
+},
+"面包屑": {
+"en": "Breadcrumb",
+"ja": "パンくず",
+"ko": "브레드크럼"
+},
+"音乐": {
+"en": "Music",
+"ja": "音楽",
+"ko": "음악"
+},
+"音乐 开": {
+"en": "Music On",
+"ja": "音楽 オン",
+"ko": "음악 켜짐"
+},
+"音乐与音效": {
+"en": "Music & SFX",
+"ja": "音楽と効果音",
+"ko": "음악과 효과음"
+},
+"音频分区": {
+"en": "Audio Sections",
+"ja": "オーディオ区分",
+"ko": "오디오 구역"
+},
+"页": {
+"en": "Page",
+"ja": "ページ",
+"ko": "페이지"
+},
+"页码": {
+"en": "Page Number",
+"ja": "ページ番号",
+"ko": "페이지 번호"
+},
+"页脚导航": {
+"en": "Footer Navigation",
+"ja": "フッターナビ",
+"ko": "푸터 내비게이션"
+},
+"项目": {
+"en": "Projects",
+"ja": "プロジェクト",
+"ko": "프로젝트"
+},
+"项目 / PROJECTS": {
+"en": "Projects / PROJECTS",
+"ja": "プロジェクト / PROJECTS",
+"ko": "프로젝트 / PROJECTS"
+},
+"项目翻页": {
+"en": "Project Pagination",
+"ja": "プロジェクトのページ送り",
+"ko": "프로젝트 페이지 넘김"
+},
+"风之羽": {
+"en": "Feather of Wind",
+"ja": "風の羽",
+"ko": "바람의 깃털"
+},
+"风车废弃小屋": {
+"en": "Abandoned Windmill Hut",
+"ja": "風車の廃小屋",
+"ko": "풍차 폐가"
+},
+"餐厅": {
+"en": "Restaurant",
+"ja": "レストラン",
+"ko": "식당"
+},
+"饰品与护符": {
+"en": "Accessories & Charms",
+"ja": "装飾品と護符",
+"ko": "장신구와 부적"
+},
+"马娘": {
+"en": "Horse Girl",
+"ja": "馬娘",
+"ko": "호스걸"
+},
+"魅魔艾夏": {
+"en": "Succubus Aisha",
+"ja": "サキュバス・アイシア",
+"ko": "서큐버스 아이시아"
+},
+"魔物娘合成乐园 · 立绘与 CG": {
+"en": "MONSTER GIRL: SYNTHESIS PARK · Character Art & CG",
+"ja": "魔物娘合成楽園 · 立ち絵とCG",
+"ko": "모물랑 합성 낙원 · 일러스트 & CG"
+},
+"魔王（一阶段）": {
+"en": "Demon Lord (Phase 1)",
+"ja": "魔王（第一段階）",
+"ko": "마왕(1단계)"
+},
+"鸟娘": {
+"en": "Bird Girl",
+"ja": "鳥娘",
+"ko": "새 소녀"
+},
+"鹤娅": {
+"en": "Heya",
+"ja": "ヘヤ",
+"ko": "헤야"
+},
+"鹭鹭（地牢里蠕动的女孩）": {
+"en": "Lulu (The Girl Squirming in the Dungeon)",
+"ja": "ルル（ダンジョンで蠢く少女）",
+"ko": "루루(던전에서 꿈틀대는 소녀)"
+},
+"鹰之眼委员会会长": {
+"en": "Chairman of the Eagle Eye Committee",
+"ja": "鷹の目委員会の会長",
+"ko": "매의 눈 위원회 회장"
+},
+"黑暗森林": {
+"en": "Dark Forest",
+"ja": "暗黒の森",
+"ko": "어둠의 숲"
+},
+"黑森林": {
+"en": "Black Forest",
+"ja": "黒い森",
+"ko": "검은 숲"
+},
+"黑犬娘": {
+"en": "Black Dog Girl",
+"ja": "黒犬娘",
+"ko": "검은 개 소녀"
+},
+"黑狼娘": {
+"en": "Black Wolf Girl",
+"ja": "黒狼娘",
+"ko": "검은 늑대 소녀"
+},
+"默认从新到旧": {
+"en": "Newest first by default",
+"ja": "既定は新しい順",
+"ko": "기본은 최신순"
+},
+"默认立绘": {
+"en": "Default Art",
+"ja": "デフォルト立ち絵",
+"ko": "기본 일러스트"
+},
+"黛阴烦（校霸）": {
+"en": "Dai Yinfan (School Bully)",
+"ja": "ダイ・インファン（番長）",
+"ko": "다이 인판(일진)"
+},
+"龙之神": {
+"en": "Dragon God",
+"ja": "龍の神",
+"ko": "용의 신"
+},
+"龙娘": {
+"en": "Dragon Girl",
+"ja": "竜娘",
+"ko": "드래곤 소녀"
+},
+"龙族": {
+"en": "Dragonkin",
+"ja": "竜族",
+"ko": "용족"
+},
+"龙神之子巴哈姆特": {
+"en": "Bahamut, Son of the Dragon God",
+"ja": "龍神の子バハムート",
+"ko": "용신의 아들 바하무트"
+},
+"（莹亚）小精灵": {
+"en": "(Yingya) Sprite",
+"ja": "（インア）小妖精",
+"ko": "(잉야) 작은 요정"
+},
+"魔物娘合成乐园": {
+"en": "MONSTER GIRL: SYNTHESIS PARK",
+"ja": "魔物娘合成楽園",
+"ko": "모물랑 합성 낙원"
+},
+"魔物娘合成楽園": {
+"en": "MONSTER GIRL: SYNTHESIS PARK",
+"ja": "魔物娘合成楽園",
+"ko": "모물랑 합성 낙원"
+}
+}

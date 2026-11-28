@@ -1,6 +1,7 @@
 /**
- * 多语言切换：中文 / 英文 / 日文 / 韩文
- * 通过匹配导航链接与常见按钮的原始中文文本来替换，切换后记在 localStorage。
+ * 多语言切换：中文 / English / 日本語 / 한국어
+ * - 默认中文，右下角浮层切换，选择记在 localStorage
+ * - 通过 /i18n.json（中文 → 三语映射）按文本节点精确替换，切回中文即还原
  */
 (() => {
   if (window.__tntLang) return;
@@ -13,87 +14,133 @@
     { code: 'ko', label: '한국어' },
   ];
 
-  // 导航（按 href 精确匹配）
-  const NAV = {
-    '/works/': { en: 'Works', ja: '作品', ko: '작품' },
-    '/works/all/': { en: 'Archive', ja: '全作品', ko: '전체 작품' },
-    '/comics/': { en: 'Comics', ja: '漫画', ko: '만화' },
-    '/projects/': { en: 'Projects', ja: 'プロジェクト', ko: '프로젝트' },
-    '/videos/': { en: 'Videos', ja: '動画', ko: '영상' },
-    '/wiki/': { en: 'Game Wiki', ja: 'ゲーム Wiki', ko: '게임 위키' },
-    '/about/': { en: 'About', ja: 'プロフィール', ko: '소개' },
-    '/journal/': { en: 'Journal', ja: '日記', ko: '일지' },
-    '/resume/': { en: 'Resume', ja: '履歴書', ko: '이력서' },
-  };
+  const SKIP_TAGS = new Set(['SCRIPT', 'STYLE', 'NOSCRIPT', 'TEXTAREA', 'CODE', 'PRE']);
+  const SKIP_ATTR = 'data-i18n-skip';
 
-  // 正文短语（按原始中文精确匹配）
-  const TEXT = {
-    查看作品: { en: 'View Works', ja: '作品を見る', ko: '작품 보기' },
-    关于我: { en: 'About Me', ja: '私について', ko: '소개' },
-    显示更多全部作品: { en: 'More works', ja: 'もっと見る', ko: '더 보기' },
-    在做的东西: { en: 'In Development', ja: '制作中のもの', ko: '개발 중' },
-    图鉴与设定: { en: 'Codex', ja: '図鑑と設定', ko: '도감과 설정' },
-    视频: { en: 'Videos', ja: '動画', ko: '영상' },
-    关于: { en: 'About', ja: 'プロフィール', ko: '소개' },
-    作品: { en: 'Works', ja: '作品', ko: '작품' },
-    全部作品: { en: 'Archive', ja: '全作品', ko: '전체 작품' },
-    日记: { en: 'Journal', ja: '日記', ko: '일지' },
-    个人动态: { en: 'Journal', ja: '日記', ko: '일지' },
-    还在做的东西: { en: 'In Development', ja: '制作中', ko: '개발 중' },
-    回到顶部: { en: 'Back to top', ja: 'トップへ', ko: '맨 위로' },
-    跳到正文: { en: 'Skip to content', ja: '本文へ', ko: '본문으로' },
-  };
-
-  const BASE = { en: 'EN', ja: 'JA', ko: 'KO' };
+  let dict = null;
+  let loading = null;
+  let current = 'zh';
+  const original = new WeakMap();   // textNode -> 原文
+  const originalAttr = new WeakMap(); // element -> {attr: 原文}
 
   const store = {
     get() {
-      try {
-        return localStorage.getItem('tnt-lang') || 'zh';
-      } catch (e) {
-        return 'zh';
-      }
+      try { return localStorage.getItem('tnt-lang') || 'zh'; } catch (e) { return 'zh'; }
     },
     set(v) {
-      try {
-        localStorage.setItem('tnt-lang', v);
-      } catch (e) {
-        /* ignore */
-      }
+      try { localStorage.setItem('tnt-lang', v); } catch (e) { /* ignore */ }
     },
   };
 
-  const original = new WeakMap();
-
-  function remember(el) {
-    if (!original.has(el)) original.set(el, el.textContent);
-    return original.get(el);
+  // 按页面类型决定要加载哪些词表（避免每页都背整站词典）
+  function chunkUrls() {
+    const path = location.pathname;
+    const urls = ['/i18n.json'];
+    const map = [
+      [/^\/wiki\/characters\//, '/i18n/characters.json'],
+      [/^\/wiki\/monsters\//, '/i18n/monsters.json'],
+      [/^\/wiki\/items\//, '/i18n/items.json'],
+      [/^\/wiki\/weapons\//, '/i18n/weapons.json'],
+      [/^\/wiki\/regions\//, '/i18n/regions.json'],
+      [/^\/wiki\/recipes\//, '/i18n/recipes.json'],
+      [/^\/wiki\/story\//, '/i18n/story.json'],
+    ];
+    for (const [re, u] of map) {
+      if (re.test(path)) { urls.push(u); break; }
+    }
+    return urls;
   }
 
-  function apply(lang) {
-    document.documentElement.setAttribute('lang', lang === 'zh' ? 'zh-CN' : lang);
-
-    document.querySelectorAll('a[href]').forEach((a) => {
-      const href = a.getAttribute('href');
-      if (!href || !NAV[href]) return;
-      const zh = remember(a);
-      a.textContent = lang === 'zh' ? zh : NAV[href][lang] || zh;
+  function loadDict() {
+    if (dict) return Promise.resolve(dict);
+    if (loading) return loading;
+    loading = Promise.all(
+      chunkUrls().map((u) =>
+        fetch(u, { cache: 'force-cache' })
+          .then((r) => (r.ok ? r.json() : null))
+          .catch(() => null)
+      )
+    ).then((parts) => {
+      dict = {};
+      for (const part of parts) {
+        if (part && typeof part === 'object') Object.assign(dict, part);
+      }
+      return dict;
     });
+    return loading;
+  }
 
-    document.querySelectorAll('a, button, span, p, h3, li').forEach((el) => {
-      if (el.children.length > 0) return;
-      const zh = (original.get(el) || el.textContent || '').trim();
-      if (!TEXT[zh]) return;
-      if (!original.has(el)) original.set(el, el.textContent);
-      const src = original.get(el);
-      const lead = src.match(/^\s*/)[0];
-      const tail = src.match(/\s*$/)[0];
-      el.textContent = lang === 'zh' ? src : lead + (TEXT[zh][lang] || zh) + tail;
+  function skipped(node) {
+    let el = node.nodeType === 1 ? node : node.parentElement;
+    while (el && el !== document.body) {
+      if (el.hasAttribute && el.hasAttribute(SKIP_ATTR)) return true;
+      if (SKIP_TAGS.has(el.tagName)) return true;
+      if (el.classList && (el.classList.contains('tnt-cur') || el.classList.contains('lang-switch'))) return true;
+      el = el.parentElement;
+    }
+    return false;
+  }
+
+  function translateText(lang) {
+    const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, null);
+    const nodes = [];
+    while (walker.nextNode()) nodes.push(walker.currentNode);
+
+    for (const node of nodes) {
+      const raw = node.nodeValue;
+      if (!raw) continue;
+
+      // 始终用「原文」查表，否则 en→ja 时会拿英文去查，永远查不到
+      if (!original.has(node)) original.set(node, raw);
+      const base = original.get(node);
+      const key = base.trim();
+      if (!key || key.length > 80) continue;
+
+      if (lang === 'zh') {
+        if (node.nodeValue !== base) node.nodeValue = base;
+        continue;
+      }
+
+      const hit = dict && dict[key];
+      if (!hit || !hit[lang]) {
+        if (node.nodeValue !== base) node.nodeValue = base;
+        continue;
+      }
+      const lead = base.match(/^\s*/)[0];
+      const tail = base.match(/\s*$/)[0];
+      node.nodeValue = lead + hit[lang] + tail;
+    }
+  }
+
+  function translateAttrs(lang) {
+    document.querySelectorAll('[placeholder],[alt],[aria-label],[title]').forEach((el) => {
+      if (skipped(el)) return;
+      let saved = originalAttr.get(el);
+      if (!saved) { saved = {}; originalAttr.set(el, saved); }
+      ['placeholder', 'alt', 'aria-label', 'title'].forEach((attr) => {
+        const v = el.getAttribute(attr);
+        if (v == null) return;
+        if (!(attr in saved)) saved[attr] = v;
+        if (lang === 'zh') { el.setAttribute(attr, saved[attr]); return; }
+        const hit = dict && dict[saved[attr].trim()];
+        if (hit && hit[lang]) el.setAttribute(attr, hit[lang]);
+      });
     });
+  }
 
+  function updateSwitch(lang) {
     document.querySelectorAll('[data-lang-btn]').forEach((b) => {
       b.classList.toggle('is-active', b.getAttribute('data-lang-btn') === lang);
     });
+  }
+
+  function apply(lang) {
+    current = lang;
+    document.documentElement.setAttribute('lang', lang === 'zh' ? 'zh-CN' : lang);
+    translateText(lang);
+    translateAttrs(lang);
+    updateSwitch(lang);
+    document.dispatchEvent(new CustomEvent('tnt:lang', { detail: { lang } }));
   }
 
   function buildSwitch() {
@@ -101,8 +148,9 @@
     const box = document.createElement('div');
     box.className = 'lang-switch';
     box.setAttribute('data-lang-switch', '');
+    box.setAttribute('data-i18n-skip', '');
     box.innerHTML = LANGS.map(
-      (l) => `<button type="button" data-lang-btn="${l.code}">${l.label}</button>`
+      (l) => `<button type="button" data-lang-btn="${l.code}" title="${l.label}">${l.label}</button>`
     ).join('');
     document.body.appendChild(box);
 
@@ -111,14 +159,27 @@
       if (!btn) return;
       const lang = btn.getAttribute('data-lang-btn');
       store.set(lang);
-      apply(lang);
+      loadDict().then(() => apply(lang));
     });
   }
 
   function init() {
     buildSwitch();
-    apply(store.get());
+    const lang = store.get();
+    updateSwitch(lang);
+    if (lang !== 'zh') {
+      loadDict().then(() => apply(lang));
+    } else {
+      document.documentElement.setAttribute('lang', 'zh-CN');
+    }
   }
+
+  // 全局接口，方便局部重绘后重新翻译
+  window.tntI18n = {
+    apply: (lang) => loadDict().then(() => apply(lang || current)),
+    current: () => current,
+    reload: () => { dict = null; loading = null; return loadDict().then(() => apply(current)); },
+  };
 
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', init, { once: true });
