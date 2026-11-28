@@ -147,25 +147,32 @@
         continue;
       }
 
-      let hit = dict && dict[key];
+      // 多级重试：原文 → 去结尾引号 → 去结尾标点 → 去引号+标点
+      const QUOTES = /["'”’」』）)]+$/;
+      const PUNCT = /[。！？；：，、.!?;:,]+$/;
+      const tries = [];
+      const noQ = key.replace(QUOTES, '');
+      const noP = key.replace(PUNCT, '');
+      const noQP = noQ.replace(PUNCT, '');
+      for (const cand of [key, noQ, noP, noQP]) {
+        if (cand && !tries.includes(cand)) tries.push(cand);
+      }
 
-      // 老批次词条的键被剥掉了句尾标点，这里去掉标点再查一次
-      if (!hit || !hit[lang]) {
-        const stripped = key.replace(/[。！？；：，、.!?;:,]+$/, '').trim();
-        const tailPunct = key.slice(stripped.length);
-        if (stripped && stripped !== key && dict && dict[stripped] && dict[stripped][lang]) {
-          hit = dict[stripped];
-          const lead = base.match(/^\s*/)[0];
-          const tailWs = base.match(/\s*$/)[0];
-          node.nodeValue = lead + hit[lang] + tailPunct + tailWs;
-          continue;
+      let hit = null;
+      let consumed = '';
+      for (const cand of tries) {
+        const h = dict && dict[cand];
+        if (h && h[lang]) {
+          hit = h;
+          consumed = key.slice(cand.length);   // 被去掉的尾巴，翻译后要补回去
+          break;
         }
       }
 
       if (hit && hit[lang]) {
         const lead = base.match(/^\s*/)[0];
         const tail = base.match(/\s*$/)[0];
-        node.nodeValue = lead + hit[lang] + tail;
+        node.nodeValue = lead + hit[lang] + consumed + tail;
         continue;
       }
 
