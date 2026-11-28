@@ -1345,9 +1345,9 @@
 "ko": "아키라 (때리며 외침)"
 },
 "\"你——\"": {
-"en": "\"You—",
+"en": "\"You—\"",
 "ja": "「あんた——」",
-"ko": "\"너——"
+"ko": "\"너——\""
 },
 "\"给我——\"": {
 "en": "\"Just—",
@@ -1965,8 +1965,8 @@
 "ko": "완전히 낯선 소녀의 몸."
 },
 "（等等。": {
-"en": "(Wait.)",
-"ja": "（待て。",
+"en": "(Hold on.)",
+"ja": "（待て。）",
 "ko": "(잠깐."
 },
 "（等等等等等等——）": {
@@ -2095,9 +2095,9 @@
 "ko": "(멀리서)"
 },
 "\"喂——！": {
-"en": "\"Hey—!",
+"en": "\"Hey—!\"",
 "ja": "「おい——！」",
-"ko": "\"야——!"
+"ko": "\"야——!\""
 },
 "\"那边的人！": {
 "en": "\"You over there!",
@@ -2565,7 +2565,7 @@
 "ko": "지역: 꿈"
 },
 "出场：阿葵、半神": {
-"en": "Present: Akui, Demigod",
+"en": "Cast: Akui, Demigod",
 "ja": "登場：アークイ、半神",
 "ko": "등장: 아쿠이, 반신"
 },
@@ -3665,7 +3665,7 @@
 "ko": "그리고 돌아보니, 헤야는 이미 죽어 있었다."
 },
 "她没有死。": {
-"en": "She did not die.",
+"en": "She didn't die.",
 "ja": "彼女は、死ななかった。",
 "ko": "그녀는 죽지 않았다."
 },
@@ -4675,8 +4675,8 @@
 "ko": "상황: 아쿠이가 왕도로 가기로 결심하고, 아이나가 배웅한다."
 },
 "天还没亮。": {
-"en": "It isn't light yet.",
-"ja": "まだ夜は明けていない。",
+"en": "Not light yet.",
+"ja": "まだ、夜明け前。",
 "ko": "아직 날이 밝지 않았다."
 },
 "木屋门口挂着一盏灯。": {
@@ -4695,9 +4695,9 @@
 "ko": "아이나"
 },
 "\"……你非去不可？": {
-"en": "\"…Do you really have to go?",
+"en": "\"…Do you really have to go?\"",
 "ja": "「……どうしても行くの？」",
-"ko": "\"…꼭 가야 하는 거야?"
+"ko": "\"…꼭 가야 하는 거야?\""
 },
 "阿葵": {
 "en": "Akui",
@@ -4705,19 +4705,19 @@
 "ko": "아쿠이"
 },
 "\"嗯。": {
-"en": "\"Yeah.",
+"en": "\"Yeah.\"",
 "ja": "「うん。」",
-"ko": "\"응."
+"ko": "\"응.\""
 },
 "\"我得知道这世界到底怎么回事。": {
-"en": "\"I need to know what's really going on with this world.",
+"en": "\"I need to know what's really going on with this world.\"",
 "ja": "「この世界がどうなってるのか、知らなきゃいけない。」",
-"ko": "\"이 세계가 어떻게 돌아가는지 알아야 해."
+"ko": "\"이 세계가 어떻게 돌아가는지 알아야 해.\""
 },
 "\"总不能一辈子躲在别人家里。": {
-"en": "\"I can't hide in someone else's house my whole life.",
+"en": "\"I can't hide in someone else's house my whole life.\"",
 "ja": "「いつまでも人の家に隠れてるわけにはいかない。」",
-"ko": "\"평생 남의 집에 숨어 살 수는 없잖아."
+"ko": "\"평생 남의 집에 숨어 살 수는 없잖아.\""
 },
 "爱娜（别过脸）": {
 "en": "Aina (turning her face away)",
@@ -4725,14 +4725,14 @@
 "ko": "아이나(얼굴을 돌리며)"
 },
 "\"谁的家。": {
-"en": "\"Whose house.",
+"en": "\"Whose house.\"",
 "ja": "「誰の家よ。」",
-"ko": "\"누구 집."
+"ko": "\"누구 집.\""
 },
 "\"说得好像我收留你似的。": {
-"en": "\"You make it sound like I took you in.",
+"en": "\"You make it sound like I took you in.\"",
 "ja": "「まるで私があなたを置いてやってるみたいに言う。」",
-"ko": "\"마치 내가 너를 거둬준 것처럼 말하네."
+"ko": "\"마치 내가 너를 거둬준 것처럼 말하네.\""
 },
 "她往我怀里塞了个布包。": {
 "en": "She shoved a cloth bundle into my arms.",
@@ -4750,24 +4750,24 @@
 "ko": "생각보다 무겁다."
 },
 "\"这什么？": {
-"en": "\"What's this?",
+"en": "\"What's this?\"",
 "ja": "「これ、何？」",
-"ko": "\"이게 뭐야?"
+"ko": "\"이게 뭐야?\""
 },
 "\"干粮。": {
-"en": "\"Rations.",
+"en": "\"Rations.\"",
 "ja": "「携帯食料。」",
-"ko": "\"비상식량."
+"ko": "\"비상식량.\""
 },
 "\"还有件旧披风。": {
-"en": "\"And an old cloak.",
+"en": "\"And an old cloak.\"",
 "ja": "「それと、古いマント。」",
-"ko": "\"그리고 낡은 망토 하나."
+"ko": "\"그리고 낡은 망토 하나.\""
 },
 "\"穿这样进城，人家一眼就知道你是外面来的。": {
-"en": "\"Walk into the city dressed like that and they'll know at a glance you're from outside.",
+"en": "\"Walk into the city dressed like that and they'll know at a glance you're from outside.\"",
 "ja": "「こんな格好で街に入ったら、一目で余所者だって分かるわよ。」",
-"ko": "\"그런 차림으로 성에 들어가면 한눈에 외지인인 거 알아."
+"ko": "\"그런 차림으로 성에 들어가면 한눈에 외지인인 거 알아.\""
 },
 "布包是热的。": {
 "en": "The bundle is warm.",
@@ -4795,29 +4795,29 @@
 "ko": "(등기름이 저렇게 탄 것도 당연하지."
 },
 "\"谢谢。": {
-"en": "\"Thank you.",
+"en": "\"Thank you.\"",
 "ja": "「ありがとう。」",
-"ko": "\"고마워."
+"ko": "\"고마워.\""
 },
 "\"谢什么。": {
-"en": "\"For what.",
+"en": "\"For what.\"",
 "ja": "「なに言ってんの。」",
-"ko": "\"뭘."
+"ko": "\"뭘.\""
 },
 "\"我又不是白给。": {
-"en": "\"It's not like I'm giving it away for free.",
+"en": "\"It's not like I'm giving it away for free.\"",
 "ja": "「タダであげるんじゃないんだから。」",
-"ko": "\"그냥 주는 거 아니야."
+"ko": "\"그냥 주는 거 아니야.\""
 },
 "\"回来带盐。": {
-"en": "\"Bring back salt.",
+"en": "\"Bring back salt.\"",
 "ja": "「帰ってきたら、塩を買ってきて。」",
-"ko": "\"돌아올 때 소금 사 와."
+"ko": "\"돌아올 때 소금 사 와.\""
 },
 "\"要最细的那种。": {
-"en": "\"The finest grind they have.",
+"en": "\"The finest grind they have.\"",
 "ja": "「一番細かいやつ。」",
-"ko": "\"가장 고운 걸로."
+"ko": "\"가장 고운 걸로.\""
 },
 "她转身进屋。": {
 "en": "She turns and goes inside.",
@@ -4835,19 +4835,19 @@
 "ko": "아이나(등을 돌린 채, 아주 작은 목소리로)"
 },
 "\"……有人欺负你，就跑。": {
-"en": "\"…If anyone gives you trouble, run.",
+"en": "\"…If anyone gives you trouble, run.\"",
 "ja": "「……誰かにいじめられたら、逃げなさい。」",
-"ko": "\"…누가 괴롭히면, 도망가."
+"ko": "\"…누가 괴롭히면, 도망가.\""
 },
 "\"跑回来。": {
-"en": "\"Run back here.",
+"en": "\"Run back here.\"",
 "ja": "「ここまで逃げてきなさい。」",
-"ko": "\"여기로 도망쳐 와."
+"ko": "\"여기로 도망쳐 와.\""
 },
 "\"我不会笑你。": {
-"en": "\"I won't laugh at you.",
+"en": "\"I won't laugh at you.\"",
 "ja": "「笑ったりしないから。」",
-"ko": "\"비웃지 않을게."
+"ko": "\"비웃지 않을게.\""
 },
 "（她耳朵在抖。": {
 "en": "(Her ears are trembling.",
@@ -4860,14 +4860,14 @@
 "ko": "(그렇게 매정한 말을 해 놓고, 귀는 떨고 있잖아."
 },
 "\"知道了。": {
-"en": "\"Got it.",
+"en": "\"Got it.\"",
 "ja": "「分かった。」",
-"ko": "\"알았어."
+"ko": "\"알았어.\""
 },
 "\"我会回来的。": {
-"en": "\"I'll come back.",
+"en": "\"I'll come back.\"",
 "ja": "「ちゃんと帰ってくる。」",
-"ko": "\"돌아올게."
+"ko": "\"돌아올게.\""
 },
 "门\"啪\"地关上。": {
 "en": "The door snaps shut.",
@@ -4880,9 +4880,9 @@
 "ko": "문짝 너머로 한 마디가 흘러나왔다."
 },
 "\"……早点回来。": {
-"en": "\"…Come back soon.",
+"en": "\"…Come back soon.\"",
 "ja": "「……早く帰ってきてね。」",
-"ko": "\"…일찍 돌아와."
+"ko": "\"…일찍 돌아와.\""
 },
 "场景 02｜王城主街 · 同行的人群": {
 "en": "Scene 02 | Capital Main Street · The Crowd Going the Same Way",
@@ -5010,9 +5010,9 @@
 "ko": "나도 뒤따랐다."
 },
 "\"那个，打扰一下。": {
-"en": "\"Um, excuse me.",
+"en": "\"Um, excuse me.\"",
 "ja": "「あの、すみません。」",
-"ko": "\"저기, 실례합니다."
+"ko": "\"저기, 실례합니다.\""
 },
 "路人": {
 "en": "Passerby",
@@ -5020,14 +5020,14 @@
 "ko": "행인"
 },
 "\"嗯？": {
-"en": "\"Hm?",
+"en": "\"Hm?\"",
 "ja": "「ん？」",
-"ko": "\"응?"
+"ko": "\"응?\""
 },
 "\"前面那栋楼，是做什么的？": {
-"en": "\"That building up ahead—what is it?",
+"en": "\"That building up ahead—what is it?\"",
 "ja": "「前のあの建物は、何なんですか？」",
-"ko": "\"앞에 있는 저 건물은 뭐 하는 데예요?"
+"ko": "\"앞에 있는 저 건물은 뭐 하는 데예요?\""
 },
 "路人（抬手一指）": {
 "en": "Passerby (pointing)",
@@ -5035,14 +5035,14 @@
 "ko": "행인(손을 들어 가리키며)"
 },
 "\"公会啊。": {
-"en": "\"The Guild.",
+"en": "\"The Guild.\"",
 "ja": "「ギルドだよ。」",
-"ko": "\"길드지."
+"ko": "\"길드지.\""
 },
 "\"你不是本地的吧。": {
-"en": "\"You're not from here, are you.",
+"en": "\"You're not from here, are you.\"",
 "ja": "「地元の人じゃないね。」",
-"ko": "\"여기 사람 아니지."
+"ko": "\"여기 사람 아니지.\""
 },
 "人群在尽头散开。": {
 "en": "The crowd comes apart at the end of the street.",
@@ -5150,9 +5150,9 @@
 "ko": "토끼 아가씨(고개도 들지 않고)"
 },
 "\"排后面。": {
-"en": "\"Get in the back of the line.",
+"en": "\"Get in the back of the line.\"",
 "ja": "「後ろに並んで。」",
-"ko": "\"줄 뒤에 서."
+"ko": "\"줄 뒤에 서.\""
 },
 "\"您好，我想——\"": {
 "en": "\"Hello, I'd like—\"",
@@ -5165,14 +5165,14 @@
 "ko": "토끼 아가씨(눈을 들어, 억지로 웃음을 지으며)"
 },
 "\"入会？": {
-"en": "\"Joining?",
+"en": "\"Joining?\"",
 "ja": "「入会？」",
-"ko": "\"가입?"
+"ko": "\"가입?\""
 },
 "\"是。": {
-"en": "\"Yes.",
+"en": "\"Yes.\"",
 "ja": "「はい。」",
-"ko": "\"네."
+"ko": "\"네.\""
 },
 "兔子小姐（皱眉）": {
 "en": "Miss Rabbit (frowns)",
@@ -5180,14 +5180,14 @@
 "ko": "토끼 아가씨(눈썹을 찌푸리며)"
 },
 "\"身份牌。": {
-"en": "\"Identity plate.",
+"en": "\"Identity plate.\"",
 "ja": "「身分札。」",
-"ko": "\"신분패."
+"ko": "\"신분패.\""
 },
 "\"……什么牌？": {
-"en": "\"…What plate?",
+"en": "\"…What plate?\"",
 "ja": "「……なんの札ですか？」",
-"ko": "\"…무슨 패요?"
+"ko": "\"…무슨 패요?\""
 },
 "她放下笔。": {
 "en": "She sets down her pen.",
@@ -5205,14 +5205,14 @@
 "ko": "토끼 아가씨"
 },
 "\"上面写着你的出生地区、出生世家、简历、擅长的武器、还有你选的猎人职业。": {
-"en": "\"It has the region you were born in, the house you were born to, your record, the weapon you're good with, and the hunter trade you chose.",
+"en": "\"It has the region you were born in, the house you were born to, your record, the weapon you're good with, and the hunter trade you chose.\"",
 "ja": "「生まれた地域、生まれた家系、経歴、得手な武器、それに選んだ狩人の職種が書いてあるの。」",
-"ko": "\"출생 지역, 태어난 가문, 이력, 잘 다루는 무기, 그리고 네가 고른 사냥꾼 직종이 적혀 있어."
+"ko": "\"출생 지역, 태어난 가문, 이력, 잘 다루는 무기, 그리고 네가 고른 사냥꾼 직종이 적혀 있어.\""
 },
 "\"没有这个，你没资格入会。": {
-"en": "\"Without one, you're not eligible to join.",
+"en": "\"Without one, you're not eligible to join.\"",
 "ja": "「それがなければ、入会の資格はないわ。」",
-"ko": "\"그게 없으면 가입할 자격이 없어."
+"ko": "\"그게 없으면 가입할 자격이 없어.\""
 },
 "\"可我——\"": {
 "en": "\"But I—\"",
@@ -5225,9 +5225,9 @@
 "ko": "토끼 아가씨(한숨에 쏟아내며)"
 },
 "\"没有身份牌也想接活？": {
-"en": "\"No plate and you still want work?",
+"en": "\"No plate and you still want work?\"",
 "ja": "「身分札もなしで、仕事を請けたいの？」",
-"ko": "\"신분패도 없이 일을 받겠다고?"
+"ko": "\"신분패도 없이 일을 받겠다고?\""
 },
 "行。": {
 "en": "Fine.",
@@ -5235,24 +5235,24 @@
 "ko": "뭐, 좋아."
 },
 "\"右边任务栏，自己挑。": {
-"en": "\"Job board on the right. Pick one yourself.",
+"en": "\"Job board on the right. Pick one yourself.\"",
 "ja": "「右の依頼板から、自分で選んで。」",
-"ko": "\"오른쪽 의뢰판에서 알아서 골라."
+"ko": "\"오른쪽 의뢰판에서 알아서 골라.\""
 },
 "\"完成回来换钱。": {
-"en": "\"Finish it, come back, get paid.",
+"en": "\"Finish it, come back, get paid.\"",
 "ja": "「終わったら戻ってきて、金に換える。」",
-"ko": "\"끝나면 돌아와서 돈으로 바꿔."
+"ko": "\"끝나면 돌아와서 돈으로 바꿔.\""
 },
 "\"公会不担保、不上保险、出了事不负责。": {
-"en": "\"The Guild doesn't vouch for you, doesn't insure you, takes no responsibility if something happens.",
+"en": "\"The Guild doesn't vouch for you, doesn't insure you, takes no responsibility if something happens.\"",
 "ja": "「ギルドは保証も保険も付けないし、何があっても責任は取らない。」",
-"ko": "\"길드는 보증도 보험도 안 해 주고, 무슨 일이 생겨도 책임 안 져."
+"ko": "\"길드는 보증도 보험도 안 해 주고, 무슨 일이 생겨도 책임 안 져.\""
 },
 "\"死了也不用回来报。": {
-"en": "\"Die out there, and there's no need to report back.",
+"en": "\"Die out there, and there's no need to report back.\"",
 "ja": "「死んだら、報告もいらないから。」",
-"ko": "\"죽으면 보고할 필요도 없어."
+"ko": "\"죽으면 보고할 필요도 없어.\""
 },
 "审核长（不抬头，翻纸）": {
 "en": "Review Officer (flipping papers, not looking up)",
@@ -5260,9 +5260,9 @@
 "ko": "심사관(고개도 들지 않고 종이를 넘기며)"
 },
 "\"没牌子的，别给她排号。": {
-"en": "\"No plate, no number. Don't queue her.",
+"en": "\"No plate, no number. Don't queue her.\"",
 "ja": "「札なしには番号を振るな。」",
-"ko": "\"패 없는 놈은 번호 붙여 주지 마."
+"ko": "\"패 없는 놈은 번호 붙여 주지 마.\""
 },
 "（这人说得真顺。": {
 "en": "(This one's got it down smooth.",
@@ -5275,9 +5275,9 @@
 "ko": "(하루에 서른 번은 말해 본 것처럼 매끄럽다.)"
 },
 "\"那……身份牌去哪办？": {
-"en": "\"Then…where do I get an identity plate?",
+"en": "\"Then…where do I get an identity plate?\"",
 "ja": "「じゃあ……身分札はどこで作るんですか？」",
-"ko": "\"그럼…신분패는 어디서 만들어요?"
+"ko": "\"그럼…신분패는 어디서 만들어요?\""
 },
 "兔子小姐（顿了一下）": {
 "en": "Miss Rabbit (pauses a beat)",
@@ -5285,9 +5285,9 @@
 "ko": "토끼 아가씨(잠시 멈칫하며)"
 },
 "\"办不出来的，就别问了。": {
-"en": "\"If you can't get one, don't ask.",
+"en": "\"If you can't get one, don't ask.\"",
 "ja": "「作れない人は、聞かないで。」",
-"ko": "\"못 만드는 사람은 묻지 마."
+"ko": "\"못 만드는 사람은 묻지 마.\""
 },
 "她把一张任务单推到我面前。": {
 "en": "She slides a job slip across the counter to me.",
@@ -5300,14 +5300,14 @@
 "ko": "모서리가 닳아서 보풀이 일어 있다."
 },
 "\"拿去。": {
-"en": "\"Take it.",
+"en": "\"Take it.\"",
 "ja": "「持ってって。」",
-"ko": "\"가져가."
+"ko": "\"가져가.\""
 },
 "\"别在这儿堵着。": {
-"en": "\"Don't block the counter.",
+"en": "\"Don't block the counter.\"",
 "ja": "「ここで詰まらないで。」",
-"ko": "\"여기서 막고 있지 마."
+"ko": "\"여기서 막고 있지 마.\""
 },
 "兔子小姐（压低声音，几乎听不见）": {
 "en": "Miss Rabbit (drops her voice until it's barely there)",
@@ -5315,9 +5315,9 @@
 "ko": "토끼 아가씨(거의 들리지 않을 만큼 목소리를 낮추며)"
 },
 "\"……一个人，别接B级以上的。": {
-"en": "\"…If you're alone, don't take anything B-rank or above.",
+"en": "\"…If you're alone, don't take anything B-rank or above.\"",
 "ja": "「……一人なら、B級以上は受けないで。」",
-"ko": "\"…혼자라면 B급 이상은 받지 마."
+"ko": "\"…혼자라면 B급 이상은 받지 마.\""
 },
 "（她刚才说了什么？": {
 "en": "(What did she just say?",
@@ -5435,14 +5435,14 @@
 "ko": "코코레(고개를 갸웃하며 웃는다)"
 },
 "\"哟～\"": {
-"en": "\"Well, well~",
+"en": "\"Well, well~\"",
 "ja": "「よお～」",
-"ko": "\"이야~"
+"ko": "\"이야~\""
 },
 "\"看你这副样子，刚被赶出来吧？": {
-"en": "\"Look at you. Just got thrown out, didn't you?",
+"en": "\"Look at you. Just got thrown out, didn't you?\"",
 "ja": "「その顔、たった今追い出されたんでしょ？」",
-"ko": "\"그 꼴 보니, 방금 쫓겨났지?"
+"ko": "\"그 꼴 보니, 방금 쫓겨났지?\""
 },
 "咯咯蕾": {
 "en": "Kokore",
@@ -5450,19 +5450,19 @@
 "ko": "코코레"
 },
 "\"别装了。": {
-"en": "\"Don't bother pretending.",
+"en": "\"Don't bother pretending.\"",
 "ja": "「とぼけなくていいよ。」",
-"ko": "\"모르는 척 하지 마."
+"ko": "\"모르는 척 하지 마.\""
 },
 "\"都写脸上了。": {
-"en": "\"It's written all over your face.",
+"en": "\"It's written all over your face.\"",
 "ja": "「顔に書いてあるもん。」",
-"ko": "\"얼굴에 다 써 있어."
+"ko": "\"얼굴에 다 써 있어.\""
 },
 "\"入会失败，对不对？": {
-"en": "\"Failed to join, right?",
+"en": "\"Failed to join, right?\"",
 "ja": "「入会できなかったんでしょ？」",
-"ko": "\"가입 실패했지?"
+"ko": "\"가입 실패했지?\""
 },
 "咯咯蕾（伸出手指，捻了捻）": {
 "en": "Kokore (holds out her fingers, rubs them together)",
@@ -5470,24 +5470,24 @@
 "ko": "코코레(손가락을 내밀어 비비며)"
 },
 "\"不过没关系啦～\"": {
-"en": "\"But it's fine~",
+"en": "\"But it's fine~\"",
 "ja": "「でも、大丈夫～」",
-"ko": "\"그래도 괜찮아~"
+"ko": "\"그래도 괜찮아~\""
 },
 "\"给我点学费，我带你去别的地方入会。": {
-"en": "\"Give me a little tuition and I'll take you somewhere else to sign up.",
+"en": "\"Give me a little tuition and I'll take you somewhere else to sign up.\"",
 "ja": "「授業料をちょっとくれたら、別のところで入会させてあげる。」",
-"ko": "\"수업료 좀 내면, 다른 데서 가입하게 해 줄게."
+"ko": "\"수업료 좀 내면, 다른 데서 가입하게 해 줄게.\""
 },
 "\"路子，姐姐有的是。": {
-"en": "\"I've got connections, plenty of them.",
+"en": "\"I've got connections, plenty of them.\"",
 "ja": "「コネなら、いくらでもあるんだから。」",
-"ko": "\"루트라면, 언니한테 얼마든지 있어."
+"ko": "\"루트라면, 언니한테 얼마든지 있어.\""
 },
 "\"别的地方？": {
-"en": "\"Somewhere else?",
+"en": "\"Somewhere else?\"",
 "ja": "「別のところ？」",
-"ko": "\"다른 데?"
+"ko": "\"다른 데?\""
 },
 "咯咯蕾（上下打量）": {
 "en": "Kokore (eyes me up and down)",
@@ -5495,19 +5495,19 @@
 "ko": "코코레(위아래로 훑어보며)"
 },
 "\"哎哟，看你骨骼惊奇。": {
-"en": "\"Oh my, what a remarkable frame you've got.",
+"en": "\"Oh my, what a remarkable frame you've got.\"",
 "ja": "「おやおや、その骨格、只者じゃないね。」",
-"ko": "\"어이쿠, 골격이 남다르네."
+"ko": "\"어이쿠, 골격이 남다르네.\""
 },
 "\"身材也不错嘛。": {
-"en": "\"Nice figure, too.",
+"en": "\"Nice figure, too.\"",
 "ja": "「体つきも悪くない。」",
-"ko": "\"몸매도 괜찮고."
+"ko": "\"몸매도 괜찮고.\""
 },
 "\"小妹妹，跟着姐姐走，不吃亏的～\"": {
-"en": "\"Come along with me, little sister. You won't lose out~",
+"en": "\"Come along with me, little sister. You won't lose out~\"",
 "ja": "「お嬢ちゃん、お姉さんについてきな。損はさせないから～」",
-"ko": "\"아가씨, 언니 따라와. 손해 안 볼 거야~"
+"ko": "\"아가씨, 언니 따라와. 손해 안 볼 거야~\""
 },
 "（\"骨骼惊奇\"。": {
 "en": "(\"Remarkable frame.\"",
@@ -5525,9 +5525,9 @@
 "ko": "(이 말 하는 놈 중에 좋은 놈은 없었지."
 },
 "\"我凭什么信你。": {
-"en": "\"Why should I believe you?",
+"en": "\"Why should I believe you?\"",
 "ja": "「なんであなたを信じるの。」",
-"ko": "\"내가 왜 너를 믿어야 해."
+"ko": "\"내가 왜 너를 믿어야 해.\""
 },
 "咯咯蕾（立刻垮下脸，捂住胸口）": {
 "en": "Kokore (face crumples at once, clutching her chest)",
@@ -5535,24 +5535,24 @@
 "ko": "코코레(순식간에 얼굴을 찌푸리며 가슴을 움켜쥐고)"
 },
 "\"哎——呀——\"": {
-"en": "\"Ai—yaa—",
+"en": "\"Ai—yaa—\"",
 "ja": "「あいやー、あいやー」",
-"ko": "\"아이—야—"
+"ko": "\"아이—야—\""
 },
 "\"你这话可伤人了。": {
-"en": "\"That cuts deep, you know.",
+"en": "\"That cuts deep, you know.\"",
 "ja": "「その言い方、傷つくんだから。」",
-"ko": "\"그 말은 좀 상처인데."
+"ko": "\"그 말은 좀 상처인데.\""
 },
 "\"我，无名冒险家咯咯蕾，信誉第一！": {
-"en": "\"Me—Kokore, nameless adventurer—reputation above all!",
+"en": "\"Me—Kokore, nameless adventurer—reputation above all!\"",
 "ja": "「この私、無名の冒険者ココレは、信用第一！」",
-"ko": "\"나, 무명 모험가 코코레는 신용 제일!"
+"ko": "\"나, 무명 모험가 코코레는 신용 제일!\""
 },
 "\"你就信我这一次嘛～\"": {
-"en": "\"Just trust me this once~",
+"en": "\"Just trust me this once~\"",
 "ja": "「一回だけ信じてみてよ～」",
-"ko": "\"이번 한 번만 믿어 봐~"
+"ko": "\"이번 한 번만 믿어 봐~\""
 },
 "她说\"信誉\"两个字的时候，眼睛往左上角瞟了一下。": {
 "en": "When she says \"reputation,\" her eyes flick up and to the left.",
@@ -5590,9 +5590,9 @@
 "ko": "아쿠이 (이를 악물며)"
 },
 "\"多少。": {
-"en": "\"How much.",
+"en": "\"How much.\"",
 "ja": "「いくら。」",
-"ko": "\"얼마."
+"ko": "\"얼마.\""
 },
 "咯咯蕾（眼睛一亮）": {
 "en": "Kokore (eyes light up)",
@@ -5600,9 +5600,9 @@
 "ko": "코코레(눈이 반짝이며)"
 },
 "\"一百金币～\"": {
-"en": "\"One hundred gold~",
+"en": "\"One hundred gold~\"",
 "ja": "「金貨百枚～」",
-"ko": "\"금화 백 닢~"
+"ko": "\"금화 백 닢~\""
 },
 "（一百。": {
 "en": "(A hundred.",
@@ -5625,9 +5625,9 @@
 "ko": "【선택 2: 먼저 묻는다】"
 },
 "\"先说是什么地方。": {
-"en": "\"First, tell me where it is.",
+"en": "\"First, tell me where it is.\"",
 "ja": "「まず、どこなのか言って。」",
-"ko": "\"먼저 어디인지 말해."
+"ko": "\"먼저 어디인지 말해.\""
 },
 "咯咯蕾（眨眼）": {
 "en": "Kokore (winks)",
@@ -5635,19 +5635,19 @@
 "ko": "코코레(윙크하며)"
 },
 "\"哎呀，说了你也不知道。": {
-"en": "\"Oh, I could tell you, but you wouldn't know it.",
+"en": "\"Oh, I could tell you, but you wouldn't know it.\"",
 "ja": "「あら、言ったって分かんないでしょ。」",
-"ko": "\"아이, 말해도 너 모를걸."
+"ko": "\"아이, 말해도 너 모를걸.\""
 },
 "\"到了你就懂了。": {
-"en": "\"You'll understand when we get there.",
+"en": "\"You'll understand when we get there.\"",
 "ja": "「着けば分かるって。」",
-"ko": "\"가면 알게 돼."
+"ko": "\"가면 알게 돼.\""
 },
 "\"那我不去。": {
-"en": "\"Then I'm not going.",
+"en": "\"Then I'm not going.\"",
 "ja": "「じゃあ、行かない。」",
-"ko": "\"그럼 안 갈래."
+"ko": "\"그럼 안 갈래.\""
 },
 "咯咯蕾（笑容不变，立刻改口）": {
 "en": "Kokore (smile unchanged, changes her tune at once)",
@@ -5655,24 +5655,24 @@
 "ko": "코코레(웃음은 그대로인 채, 곧바로 말을 바꾼다)"
 },
 "\"……一百二。": {
-"en": "\"…A hundred and twenty.",
+"en": "\"…A hundred and twenty.\"",
 "ja": "「……百二十枚。」",
-"ko": "\"…백 스무 닢."
+"ko": "\"…백 스무 닢.\""
 },
 "\"涨了？": {
-"en": "\"It went up?",
+"en": "\"It went up?\"",
 "ja": "「値上がりした？」",
-"ko": "\"올랐다고?"
+"ko": "\"올랐다고?\""
 },
 "\"问问题要收费的呀～\"": {
-"en": "\"Questions cost extra~",
+"en": "\"Questions cost extra~\"",
 "ja": "「質問には、料金がかかるんだよ～」",
-"ko": "\"질문하면 돈 더 받아~"
+"ko": "\"질문하면 돈 더 받아~\""
 },
 "\"这行规。": {
-"en": "\"Rule of the trade.",
+"en": "\"Rule of the trade.\"",
 "ja": "「業界のルールね。」",
-"ko": "\"업계 룰이야."
+"ko": "\"업계 룰이야.\""
 },
 "我掏了钱。": {
 "en": "I pay up.",
@@ -5695,14 +5695,14 @@
 "ko": "코코레(돈을 품에 쑤셔 넣으며)"
 },
 "\"跟紧我啦，小妹妹～\"": {
-"en": "\"Stick close to me, little sister~",
+"en": "\"Stick close to me, little sister~\"",
 "ja": "「ちゃんとついてきてね、お嬢ちゃん～」",
-"ko": "\"바짝 따라와, 아가씨~"
+"ko": "\"바짝 따라와, 아가씨~\""
 },
 "\"很快就到能入会的地方咯。": {
-"en": "\"We'll be somewhere you can sign up before long.",
+"en": "\"We'll be somewhere you can sign up before long.\"",
 "ja": "「すぐに、入会できるところに着くからね。」",
-"ko": "\"곧 가입할 수 있는 데 도착할 거야."
+"ko": "\"곧 가입할 수 있는 데 도착할 거야.\""
 },
 "场景 05｜后巷 · 废楼的门": {
 "en": "Scene 05 | Back Alley · The Door of the Derelict",
@@ -5755,14 +5755,14 @@
 "ko": "코코레(앞에서 콧노래를 부르며)"
 },
 "\"到了到了——\"": {
-"en": "\"Here we are, here we are—",
+"en": "\"Here we are, here we are—\"",
 "ja": "「着いた着いた——」",
-"ko": "\"도착했다, 도착했어——"
+"ko": "\"도착했다, 도착했어——\""
 },
 "\"就是这儿。": {
-"en": "\"Right here.",
+"en": "\"Right here.\"",
 "ja": "「ここだよ。」",
-"ko": "\"바로 여기."
+"ko": "\"바로 여기.\""
 },
 "一栋废楼。": {
 "en": "A derelict building.",
@@ -5800,9 +5800,9 @@
 "ko": "(한 번도 뒤돌아보지 않았어. 내가 따라오는지.)"
 },
 "\"等一下。": {
-"en": "\"Wait.",
+"en": "\"Wait.\"",
 "ja": "「待って。」",
-"ko": "\"잠깐."
+"ko": "\"잠깐.\""
 },
 "晚了。": {
 "en": "Too late.",
@@ -5835,14 +5835,14 @@
 "ko": "건달"
 },
 "\"跑？": {
-"en": "\"Run?",
+"en": "\"Run?\"",
 "ja": "「逃げる？」",
-"ko": "\"도망?"
+"ko": "\"도망?\""
 },
 "\"往哪儿跑。": {
-"en": "\"Run where.",
+"en": "\"Run where.\"",
 "ja": "「どこへ逃げるんだ。」",
-"ko": "\"어디로 도망쳐."
+"ko": "\"어디로 도망쳐.\""
 },
 "我的手被反剪到背后。": {
 "en": "My arms are wrenched behind my back.",
@@ -5880,19 +5880,19 @@
 "ko": "코코레(쪼그려 앉아, 내 품에서 천 보따리를 뽑아 간다)"
 },
 "\"哎哟，还有干粮。": {
-"en": "\"Oh my, there's rations in here too.",
+"en": "\"Oh my, there's rations in here too.\"",
 "ja": "「おや、携帯食料まで入ってる。」",
-"ko": "\"어이쿠, 비상식량까지 들었네."
+"ko": "\"어이쿠, 비상식량까지 들었네.\""
 },
 "\"谁给你包的呀，这么仔细。": {
-"en": "\"Who packed this for you, so carefully?",
+"en": "\"Who packed this for you, so carefully?\"",
 "ja": "「誰が包んでくれたの、こんなに丁寧に。」",
-"ko": "\"누가 이렇게 꼼꼼하게 싸 줬어?"
+"ko": "\"누가 이렇게 꼼꼼하게 싸 줬어?\""
 },
 "\"还给我。": {
-"en": "\"Give it back.",
+"en": "\"Give it back.\"",
 "ja": "「返して。」",
-"ko": "\"돌려줘."
+"ko": "\"돌려줘.\""
 },
 "咯咯蕾（随手丢给大汉，站起来）": {
 "en": "Kokore (tosses it to the thug and stands)",
@@ -5900,14 +5900,14 @@
 "ko": "코코레(건달에게 아무렇게나 던지고 일어선다)"
 },
 "\"不还。": {
-"en": "\"No.",
+"en": "\"No.\"",
 "ja": "「返さない。」",
-"ko": "\"안 돌려줘."
+"ko": "\"안 돌려줘.\""
 },
 "\"你现在是我的货了。": {
-"en": "\"You're my merchandise now.",
+"en": "\"You're my merchandise now.\"",
 "ja": "「あんたは、私の商品になったの。」",
-"ko": "\"너는 이제 내 물건이야."
+"ko": "\"너는 이제 내 물건이야.\""
 },
 "她接过一袋钱。": {
 "en": "She takes a sack of coins.",
@@ -5925,29 +5925,29 @@
 "ko": "코코레(세면서 중얼거리며)"
 },
 "\"……四十七、四十八……\"": {
-"en": "\"…Forty-seven, forty-eight…",
+"en": "\"…Forty-seven, forty-eight…\"",
 "ja": "「……四十七、四十八……」",
-"ko": "\"…마흔일곱, 마흔여덟…"
+"ko": "\"…마흔일곱, 마흔여덟…\""
 },
 "\"嘿嘿。": {
-"en": "\"Heh heh.",
+"en": "\"Heh heh.\"",
 "ja": "「へへ。」",
-"ko": "\"히히."
+"ko": "\"히히.\""
 },
 "\"这买卖真划算。": {
-"en": "\"Now that's a fine piece of business.",
+"en": "\"Now that's a fine piece of business.\"",
 "ja": "「いい商売だねえ。」",
-"ko": "\"이거 참 남는 장사네."
+"ko": "\"이거 참 남는 장사네.\""
 },
 "\"没想到这小丫头还挺值钱。": {
-"en": "\"Who'd have thought the little thing would fetch this much.",
+"en": "\"Who'd have thought the little thing would fetch this much.\"",
 "ja": "「まさか、こんな小娘がいい値で売れるなんて。」",
-"ko": "\"이 꼬맹이가 이렇게 비쌀 줄은 몰랐네."
+"ko": "\"이 꼬맹이가 이렇게 비쌀 줄은 몰랐네.\""
 },
 "\"你为什么要卖我！": {
-"en": "\"Why are you selling me!",
+"en": "\"Why are you selling me!\"",
 "ja": "「なんで私を売るの！」",
-"ko": "\"왜 나를 팔아!"
+"ko": "\"왜 나를 팔아!\""
 },
 "咯咯蕾（数钱的手没停）": {
 "en": "Kokore (her hands never stop counting)",
@@ -5955,19 +5955,19 @@
 "ko": "코코레(돈 세는 손은 멈추지 않고)"
 },
 "\"谁让你这么容易就信呢。": {
-"en": "\"Who told you to believe me so easily.",
+"en": "\"Who told you to believe me so easily.\"",
 "ja": "「だって、あんたがあっさり信じるから。」",
-"ko": "\"네가 그렇게 쉽게 믿으니까 그렇지."
+"ko": "\"네가 그렇게 쉽게 믿으니까 그렇지.\""
 },
 "\"小妹妹。": {
-"en": "\"Little sister.",
+"en": "\"Little sister.\"",
 "ja": "「お嬢ちゃん。」",
-"ko": "\"아가씨."
+"ko": "\"아가씨.\""
 },
 "\"这世上，可没有免费的午餐哟～\"": {
-"en": "\"There's no such thing as a free lunch in this world~",
+"en": "\"There's no such thing as a free lunch in this world~\"",
 "ja": "「この世に、タダの昼飯なんてないんだよ～」",
-"ko": "\"세상에 공짜 점심은 없는 법이야~"
+"ko": "\"세상에 공짜 점심은 없는 법이야~\""
 },
 "她数完，把钱袋往怀里一塞。": {
 "en": "She finishes counting and jams the pouch into her clothes.",
@@ -6092,7 +6092,7 @@
 "\"——喂！": {
 "en": "\"—Hey!\"",
 "ja": "「——おい！」",
-"ko": "\"——야!"
+"ko": "\"——야!\""
 },
 "擂台。": {
 "en": "The ring.",
@@ -6225,19 +6225,19 @@
 "ko": "황자"
 },
 "\"停一下。": {
-"en": "\"Hold.",
+"en": "\"Hold.\"",
 "ja": "「待て。」",
-"ko": "\"잠깐."
+"ko": "\"잠깐.\""
 },
 "\"那个蓝头发的。": {
-"en": "\"The one with the blue hair.",
+"en": "\"The one with the blue hair.\"",
 "ja": "「青い髪の娘だ。」",
-"ko": "\"저 파란 머리."
+"ko": "\"저 파란 머리.\""
 },
 "\"我是不是见过。": {
-"en": "\"Have I seen her before.",
+"en": "\"Have I seen her before.\"",
 "ja": "「どこかで見たか。」",
-"ko": "\"어디서 본 것 같은데."
+"ko": "\"어디서 본 것 같은데.\""
 },
 "随从": {
 "en": "Attendant",
@@ -6245,7 +6245,7 @@
 "ko": "시종"
 },
 "\"殿下，她今天才被送进来。": {
-"en": "\"Your Highness, she was only brought in today.",
+"en": "\"Your Highness, she was only brought in today.\"",
 "ja": "「殿下、あの娘は今日運び込まれたばかりです。」",
 "ko": "\"전하, 저 아이는 오늘 막 들어왔습니다.\""
 },
@@ -6255,22 +6255,22 @@
 "ko": "황자(잠시 생각하다가 웃는다)"
 },
 "\"哦。": {
-"en": "\"Ah.",
+"en": "\"Ah.\"",
 "ja": "「ふうん。」",
-"ko": "\"아."
+"ko": "\"아.\""
 },
 "\"那就是没见过。": {
-"en": "\"Then I haven't.",
+"en": "\"Then I haven't.\"",
 "ja": "「なら、見てはいないな。」",
 "ko": "\"그럼 못 본 거군.\""
 },
 "\"让她打赢。": {
-"en": "\"Let her win.",
+"en": "\"Let her win.\"",
 "ja": "「勝たせろ。」",
 "ko": "\"이기게 해라.\""
 },
 "\"我还想再看看。": {
-"en": "\"I want to watch a while longer.",
+"en": "\"I want to watch a while longer.\"",
 "ja": "「もう少し、見ていたい。」",
 "ko": "\"좀 더 보고 싶군.\""
 },
@@ -6480,9 +6480,9 @@
 "ko": "(이렇게 가는 검에 그런 힘이 나올 리가 없어.)"
 },
 "（……不对。": {
-"en": "(…No.)",
-"ja": "（……違う。）",
-"ko": "(…아니야.)"
+"en": "（...No.",
+"ja": "（……違う。",
+"ko": "（……아니지."
 },
 "（不是剑有劲。": {
 "en": "(The sword isn't what's strong.",
@@ -6530,12 +6530,12 @@
 "ko": "이시도(몸을 옆으로 돌리며 검끝을 튕겨 올린다)"
 },
 "\"哼。": {
-"en": "\"Hmph.",
+"en": "\"Hmph.\"",
 "ja": "「ふん。」",
-"ko": "\"흥."
+"ko": "\"흥.\""
 },
 "\"就这点本事？": {
-"en": "\"Is that all you've got?",
+"en": "\"Is that all you've got?\"",
 "ja": "「その程度？」",
 "ko": "\"그게 다야?\""
 },
@@ -6585,19 +6585,19 @@
 "ko": "관중"
 },
 "\"精灵——！": {
-"en": "\"An elf—!",
+"en": "\"An elf—!\"",
 "ja": "「エルフ——！」",
-"ko": "\"엘프——!"
+"ko": "\"엘프——!\""
 },
 "\"是精灵！": {
-"en": "\"It's an elf!",
+"en": "\"It's an elf!\"",
 "ja": "「エルフだ！」",
-"ko": "\"엘프야!"
+"ko": "\"엘프야!\""
 },
 "\"王城里多少年没见过精灵了！": {
-"en": "\"How many years has it been since an elf was seen in the capital!",
+"en": "\"How many years has it been since an elf was seen in the capital!\"",
 "ja": "「王都でエルフを見るのは、何年ぶりだ！」",
-"ko": "\"왕도에서 엘프를 보는 게 몇 년 만이야!"
+"ko": "\"왕도에서 엘프를 보는 게 몇 년 만이야!\""
 },
 "（精灵。": {
 "en": "(An elf.",
@@ -6620,9 +6620,9 @@
 "ko": "이시도(목소리를 아주 낮추며)"
 },
 "\"……你。": {
-"en": "\"…You.",
-"ja": "「……あんた。」",
-"ko": "\"…너."
+"en": "\"...You.",
+"ja": "\"……お前。",
+"ko": "\"……너."
 },
 "\"等等，我不是故意——\"": {
 "en": "\"Wait, I didn't mean—\"",
@@ -6630,8 +6630,8 @@
 "ko": "\"잠깐, 일부러 그런 게——\""
 },
 "她动了。": {
-"en": "She moves.",
-"ja": "彼女が動いた。",
+"en": "She moved.",
+"ja": "彼女が、動いた。",
 "ko": "그녀가 움직였다."
 },
 "剑尖在空气里划出一道白线。": {
@@ -6710,14 +6710,14 @@
 "ko": "그러고는, 사라졌다."
 },
 "\"……喂？": {
-"en": "\"…Hey?",
+"en": "\"…Hey?\"",
 "ja": "「……おい？」",
-"ko": "\"…야?"
+"ko": "\"…야?\""
 },
 "\"人呢？": {
-"en": "\"Where'd she go?",
+"en": "\"Where'd she go?\"",
 "ja": "「どこ行った？」",
-"ko": "\"어디 갔어?"
+"ko": "\"어디 갔어?\""
 },
 "大门被撞开。": {
 "en": "The main doors burst open.",
@@ -6735,9 +6735,9 @@
 "ko": "경비병"
 },
 "\"外面！": {
-"en": "\"Outside!",
+"en": "\"Outside!\"",
 "ja": "「外だ！」",
-"ko": "\"밖이야!"
+"ko": "\"밖이야!\""
 },
 "外面有东西！": {
 "en": "There's something outside!",
@@ -6745,14 +6745,14 @@
 "ko": "밖에 뭔가 있어!"
 },
 "\"所有人撤离！": {
-"en": "\"Everyone evacuate!",
+"en": "\"Everyone evacuate!\"",
 "ja": "「全員、退避しろ！」",
-"ko": "\"전원 대피해!"
+"ko": "\"전원 대피해!\""
 },
 "\"什么东西？": {
-"en": "\"What thing?",
+"en": "\"What thing?\"",
 "ja": "「何がだ？」",
-"ko": "\"뭐가?"
+"ko": "\"뭐가?\""
 },
 "守卫（回头，脸是白的）": {
 "en": "Guard (turns back, face bloodless)",
@@ -6760,14 +6760,14 @@
 "ko": "경비병(돌아본다. 얼굴이 새하얗다)"
 },
 "\"……它站起来了。": {
-"en": "\"…It stood up.",
+"en": "\"…It stood up.\"",
 "ja": "「……立ち上がった。」",
-"ko": "\"…일어났어."
+"ko": "\"…일어났어.\""
 },
 "\"它比城墙还高。": {
-"en": "\"It's taller than the city wall.",
+"en": "\"It's taller than the city wall.\"",
 "ja": "「城壁より、高い。」",
-"ko": "\"성벽보다 커."
+"ko": "\"성벽보다 커.\""
 },
 "我从石墙的缺口往外看。": {
 "en": "I look out through a gap in the stone wall.",
@@ -6885,19 +6885,19 @@
 "ko": "아쿠이(읽으면서 점점 목소리가 작아진다)"
 },
 "\"……直到击垮人们的恐惧。": {
-"en": "\"…Until it has broken the fear of the people.",
+"en": "\"…Until it has broken the fear of the people.\"",
 "ja": "「……人々の恐怖を打ち砕くまで。」",
-"ko": "\"…사람들의 공포를 부수어 버릴 때까지."
+"ko": "\"…사람들의 공포를 부수어 버릴 때까지.\""
 },
 "\"执着。": {
-"en": "\"The fixation.",
+"en": "\"The fixation.\"",
 "ja": "「執着。」",
-"ko": "\"집착."
+"ko": "\"집착.\""
 },
 "\"和意志。": {
-"en": "\"And the will.",
+"en": "\"And the will.\"",
 "ja": "「そして、意志。」",
-"ko": "\"그리고 의지."
+"ko": "\"그리고 의지.\""
 },
 "最下面还有一行小字。": {
 "en": "At the very bottom, one more line in small print.",
@@ -6910,9 +6910,9 @@
 "ko": "물에 번져, 반 문장만 읽힌다."
 },
 "\"曾承接：A 级冒险团四支……全灭。": {
-"en": "\"Past contracts: four A-rank adventurer parties…wiped out.",
+"en": "\"Past contracts: four A-rank adventurer parties…wiped out.\"",
 "ja": "「過去の受任：A級冒険者パーティ四組……全滅。」",
-"ko": "\"과거 수임: A급 모험가 파티 네 팀……전멸."
+"ko": "\"과거 수임: A급 모험가 파티 네 팀……전멸.\""
 },
 "（四支。": {
 "en": "(Four parties.",
@@ -7095,9 +7095,9 @@
 "ko": "아쿠이(병사의 소매를 붙잡고)"
 },
 "\"那、那是谁？": {
-"en": "\"Wh—who is that?",
+"en": "\"Wh—who is that?\"",
 "ja": "「あ、あれは誰？」",
-"ko": "\"저, 저건 누구예요?"
+"ko": "\"저, 저건 누구예요?\""
 },
 "士兵（挺起胸）": {
 "en": "Soldier (puffs out his chest)",
@@ -7105,22 +7105,22 @@
 "ko": "병사(가슴을 펴며)"
 },
 "\"你不认识？": {
-"en": "\"You don't know?",
+"en": "\"You don't know?\"",
 "ja": "「知らないのか？」",
-"ko": "\"모르나?"
+"ko": "\"모르나?\""
 },
 "\"那是我们的国王。": {
-"en": "\"That is our King.",
+"en": "\"That is our King.\"",
 "ja": "「あれは、我らの国王だ。」",
 "ko": "\"저분이 우리 국왕이시다.\""
 },
 "\"阿尔·爱丁堡。": {
-"en": "\"Al Edinburgh.",
+"en": "\"Al Edinburgh.\"",
 "ja": "「アル・エディンバラ。」",
 "ko": "\"알 에든버러.\""
 },
 "\"诺兰德帝国最强的男人。": {
-"en": "\"The strongest man in the Norland Empire.",
+"en": "\"The strongest man in the Norland Empire.\"",
 "ja": "「ノーランド帝国で、最も強い男。」",
 "ko": "\"노랜드 제국에서 가장 강한 남자.\""
 },
@@ -7425,9 +7425,9 @@
 "ko": "이시도(돌아보고 잠시 멈칫한다)"
 },
 "\"你？": {
-"en": "\"You?",
+"en": "\"You?\"",
 "ja": "「あんた？」",
-"ko": "\"너?"
+"ko": "\"너?\""
 },
 "后来发生的事，我记得不太清。": {
 "en": "What happened after that, I don't remember clearly.",
@@ -7455,17 +7455,17 @@
 "ko": "아쿠이(숨을 몰아쉬며 손을 턴다)"
 },
 "\"……呼。": {
-"en": "\"…Phew.",
+"en": "\"…Phew.\"",
 "ja": "「……ふう。」",
-"ko": "\"…후우."
+"ko": "\"…후우.\""
 },
 "\"搞定了。": {
-"en": "\"Done.",
+"en": "\"Done.\"",
 "ja": "「片付いた。」",
 "ko": "\"끝났어.\""
 },
 "\"你们没事吧？": {
-"en": "\"Are you two all right?",
+"en": "\"Are you two all right?\"",
 "ja": "「二人とも、大丈夫？」",
 "ko": "\"둘 다 괜찮아?\""
 },
@@ -7475,12 +7475,12 @@
 "ko": "이시도(검을 거두고, 나를 위아래로 훑어본다)"
 },
 "\"多亏你了。": {
-"en": "\"Thanks to you.",
+"en": "\"Thanks to you.\"",
 "ja": "「助かった。」",
 "ko": "\"덕분이야.\""
 },
 "\"没想到你还挺能打。": {
-"en": "\"Didn't expect you to fight like that.",
+"en": "\"Didn't expect you to fight like that.\"",
 "ja": "「まさか、そこそこ戦えるとはね。」",
 "ko": "\"네가 제법 싸울 줄은 몰랐네.\""
 },
@@ -7530,22 +7530,22 @@
 "ko": "질"
 },
 "\"谢谢你救了我们。": {
-"en": "\"Thank you for saving us.",
+"en": "\"Thank you for saving us.\"",
 "ja": "「助けてくれて、ありがとう。」",
 "ko": "\"구해 줘서 고마워요.\""
 },
 "\"没、没事。": {
-"en": "\"N—no problem.",
+"en": "\"N—no problem.\"",
 "ja": "「だ、大丈夫。」",
 "ko": "\"아, 아니에요.\""
 },
 "\"举手之劳。": {
-"en": "\"It was nothing.",
+"en": "\"It was nothing.\"",
 "ja": "「大したことじゃない。」",
 "ko": "\"별거 아니에요.\""
 },
 "\"你们怎么会被围在这儿？": {
-"en": "\"How did the two of you end up surrounded?",
+"en": "\"How did the two of you end up surrounded?\"",
 "ja": "「どうして、囲まれてたの？」",
 "ko": "\"어쩌다 포위당한 거예요?\""
 },
@@ -7555,12 +7555,12 @@
 "ko": "질(잠깐 웃다가 금세 거둔다)"
 },
 "\"我们出来办点事。": {
-"en": "\"We came out to take care of something.",
+"en": "\"We came out to take care of something.\"",
 "ja": "「少し、用があって出てきたの。」",
 "ko": "\"볼일이 있어서 나왔어요.\""
 },
 "\"走错路了。": {
-"en": "\"Took a wrong turn.",
+"en": "\"Took a wrong turn.\"",
 "ja": "「道を間違えた。」",
 "ko": "\"길을 잘못 들었어요.\""
 },
@@ -7570,7 +7570,7 @@
 "ko": "이시도(말을 자르며)"
 },
 "\"公主，别说。": {
-"en": "\"Princess. Don't.",
+"en": "\"Princess. Don't.\"",
 "ja": "「姫、言わないで。」",
 "ko": "\"공주님, 말하지 마세요.\""
 },
@@ -7590,9 +7590,9 @@
 "ko": "(방금 '공주'라고 했어.)"
 },
 "\"你们是——\"": {
-"en": "\"You're—",
+"en": "\"You're—\"",
 "ja": "「あんたら——」",
-"ko": "\"너희는——"
+"ko": "\"너희는——\""
 },
 "吉尔（很快）": {
 "en": "Gil (quickly)",
@@ -7600,17 +7600,17 @@
 "ko": "질(재빨리)"
 },
 "\"我们是逃出来的。": {
-"en": "\"We ran away.",
+"en": "\"We ran away.\"",
 "ja": "「私たち、逃げてきたの。」",
 "ko": "\"우리, 도망쳐 나왔어요.\""
 },
 "\"精灵族出了点事，我们得离开这里。": {
-"en": "\"Something happened among the elves. We had to leave.",
+"en": "\"Something happened among the elves. We had to leave.\"",
 "ja": "「エルフの里で、いろいろあって。ここを離れないといけなかった。」",
 "ko": "\"엘프 쪽에 문제가 생겨서, 여길 떠나야 했어요.\""
 },
 "\"去哪儿……还没想好。": {
-"en": "\"Where to…we haven't decided.",
+"en": "\"Where to…we haven't decided.\"",
 "ja": "「どこへ行くかは……まだ決めてない。」",
 "ko": "\"어디로 갈지…아직 못 정했어요.\""
 },
@@ -7620,17 +7620,17 @@
 "ko": "이시도(나무에 기대어, 가벼운 어조로)"
 },
 "\"想好了也不能说。": {
-"en": "\"Even if we had, we couldn't say.",
+"en": "\"Even if we had, we couldn't say.\"",
 "ja": "「決めてても、言えないけどね。」",
 "ko": "\"정했어도 말할 수는 없지.\""
 },
 "\"通缉令上，现在有我们两张脸。": {
-"en": "\"Right now there are two wanted posters with our faces on them.",
+"en": "\"Right now there are two wanted posters with our faces on them.\"",
 "ja": "「お尋ね者の手配書に、今、私たちの顔が二つ載ってる。」",
 "ko": "\"지금 수배서에 우리 얼굴 두 개가 올라 있어.\""
 },
 "\"通缉？": {
-"en": "\"Wanted?",
+"en": "\"Wanted?\"",
 "ja": "「手配？」",
 "ko": "\"수배?\""
 },
@@ -7640,27 +7640,27 @@
 "ko": "이시도(웃는다)"
 },
 "\"公主要嫁进这座城。": {
-"en": "\"The Princess was to be married into this city.",
+"en": "\"The Princess was to be married into this city.\"",
 "ja": "「姫は、この街に嫁ぐことになってた。」",
 "ko": "\"공주님은 이 성으로 시집오기로 되어 있었어.\""
 },
 "\"婚礼那天，天上来了人。": {
-"en": "\"On the wedding day, people came down from the sky.",
+"en": "\"On the wedding day, people came down from the sky.\"",
 "ja": "「婚礼の日、空から人が降りてきた。」",
 "ko": "\"혼례 날, 하늘에서 사람들이 내려왔어.\""
 },
 "\"然后两边就打起来了。": {
-"en": "\"And then the two sides started fighting.",
+"en": "\"And then the two sides started fighting.\"",
 "ja": "「それで、両方が戦い始めた。」",
 "ko": "\"그리고 양쪽이 싸우기 시작했지.\""
 },
 "\"打完，我们就成了罪人。": {
-"en": "\"When it was over, we were the criminals.",
+"en": "\"When it was over, we were the criminals.\"",
 "ja": "「終わってみれば、私たちが罪人。」",
 "ko": "\"끝나고 보니, 우리가 죄인이 됐어.\""
 },
 "\"——很合理吧？": {
-"en": "\"—Makes perfect sense, doesn't it?",
+"en": "\"—Makes perfect sense, doesn't it?\"",
 "ja": "「——筋は通ってるでしょ？」",
 "ko": "\"——아주 합리적이지?\""
 },
@@ -7690,27 +7690,27 @@
 "ko": "구리빛에 아주 낡았고, 모서리가 닳아 둥글다."
 },
 "\"这个给你。": {
-"en": "\"Here. For you.",
+"en": "\"Here. For you.\"",
 "ja": "「これ、あげる。」",
 "ko": "\"이거, 너 줄게.\""
 },
 "\"这是什么？": {
-"en": "\"What is it?",
+"en": "\"What is it?\"",
 "ja": "「これ、何？」",
 "ko": "\"이게 뭐예요?\""
 },
 "\"拿着它，你能去王城学院参加考核。": {
-"en": "\"Take it, and you can sit the examination at the Royal Academy.",
+"en": "\"Take it, and you can sit the examination at the Royal Academy.\"",
 "ja": "「これを持っていれば、王城学院の審査を受けられる。」",
 "ko": "\"이걸 가지고 있으면, 왕성 학원 심사를 받을 수 있어.\""
 },
 "\"——但千万别说，是我给的。": {
-"en": "\"—But whatever you do, don't say I gave it to you.",
+"en": "\"—But whatever you do, don't say I gave it to you.\"",
 "ja": "「——でも、私が渡したってことは、絶対に言わないで。」",
 "ko": "\"——그런데 내가 줬다는 말은 절대 하지 마.\""
 },
 "\"为什么？": {
-"en": "\"Why?",
+"en": "\"Why?\"",
 "ja": "「どうして？」",
 "ko": "\"왜요?\""
 },
@@ -7720,7 +7720,7 @@
 "ko": "질(나를 바라본다. 눈이 아주 고요하다)"
 },
 "\"因为他们会问你，从哪儿来的。": {
-"en": "\"Because they will ask you where you came from.",
+"en": "\"Because they will ask you where you came from.\"",
 "ja": "「だって、どこから来たのか聞かれるから。」",
 "ko": "\"어디서 왔느냐고 물을 테니까.\""
 },
@@ -8565,7 +8565,7 @@
 "ko": "\"우리…… 실패한 거야?"
 },
 "\"不对。": {
-"en": "\"No.",
+"en": "\"That's not right.",
 "ja": "\"違う。",
 "ko": "\"아니야."
 },
@@ -9881,8 +9881,8 @@
 },
 "很长。": {
 "en": "Very long.",
-"ja": "とても長い。",
-"ko": "아주 길다."
+"ja": "とても、長い。",
+"ko": "아주 길었다."
 },
 "她背对着我。": {
 "en": "She had her back to me.",
@@ -10605,9 +10605,9 @@
 "ko": "등장: 아쿠이, 린야, 노예 상인, 구경꾼"
 },
 "情境：第一次面对\"可以买一条命\"的场面。": {
-"en": "Situation: Facing, for the first time, a place where a life can be bought.",
+"en": "Situation: Facing, for the first time, a place where \"a life can be bought\".",
 "ja": "状況：初めて「命が買える」場面に直面する。",
-"ko": "상황: 처음으로 '목숨을 살 수 있는' 광경을 마주한다."
+"ko": "상황: 처음으로 \"목숨을 살 수 있는\" 광경을 마주한다."
 },
 "后腰被人撞了一下，然后我就摔了。": {
 "en": "Something hit my lower back, and then I was down.",
@@ -10680,7 +10680,7 @@
 "ko": "린야 (아주 작게, 겨우 들릴 정도로)"
 },
 "\"……请你，买下我。": {
-"en": "\"...Please. Buy me.",
+"en": "\"...Please. Buy me.\"",
 "ja": "\"……お願いです。私を、買ってください。",
 "ko": "\"……부탁입니다. 저를, 사 주세요."
 },
@@ -10692,7 +10692,7 @@
 "不是\"救救我\"。": {
 "en": "Not \"save me\".",
 "ja": "「助けてください」じゃない。",
-"ko": "살려 주세요\"가 아니다."
+"ko": "\"살려 주세요\"가 아니다."
 },
 "（她知道哪个词更管用。": {
 "en": "(She knows which word works better.",
@@ -11056,8 +11056,8 @@
 },
 "看向\"我\"。": {
 "en": "She looks at \"me\".",
-"ja": "私\"を見る。",
-"ko": "나\"를 본다."
+"ja": "\"私\"を見る。",
+"ko": "\"나\"를 본다."
 },
 "也看向我。": {
 "en": "And she looks at me.",
@@ -12075,14 +12075,14 @@
 "ko": "3분이면 미지근해진다."
 },
 "换一条。": {
-"en": "Change it.",
-"ja": "取り替える。",
-"ko": "갈다."
+"en": "\"Change it.",
+"ja": "\"取り替える。",
+"ko": "\"갈다."
 },
 "再三分钟。": {
-"en": "Three more minutes.",
-"ja": "また三分。",
-"ko": "또 3분."
+"en": "\"Three more minutes.",
+"ja": "\"また三分。",
+"ko": "\"또 3분."
 },
 "琳雅（迷糊）": {
 "en": "Linya (delirious)",
@@ -12565,9 +12565,9 @@
 "ko": "이 사람은 날짜를 세고 있었다."
 },
 "\"奴隶市场\"四个字一出来，爱娜整张脸都变了。": {
-"en": "\"The moment the words \"slave market\" came out, Aina's whole face changed.",
-"ja": "\"「奴隷市場」の四文字が出た途端、アイナの顔がまるごと変わった。",
-"ko": "\"'노예 시장'이라는 네 글자가 나오자, 아이나의 얼굴이 통째로 변했다."
+"en": "The moment the words \"slave market\" came out, Aina's whole face changed.",
+"ja": "「奴隷市場」の四文字が出た途端、アイナの顔がまるごと変わった。",
+"ko": "'노예 시장'이라는 네 글자가 나오자, 아이나의 얼굴이 통째로 변했다."
 },
 "不是惊讶。": {
 "en": "Not surprise.",
@@ -14183,5 +14183,6025 @@
 "en": "Ellie wants \"take me along next time\"",
 "ja": "エリーは\"次は私も連れていって\"と言う",
 "ko": "엘리는 \"다음엔 나도 데려가 줘\"라고 한다"
+},
+"第一章｜异世界初探": {
+"en": "Chapter 1 | First Steps in Another World",
+"ja": "第一章｜異世界の初探",
+"ko": "제1장｜이세계 첫 탐색"
+},
+"区域：初始森林 → 废弃教堂 → 森林深处隧道 → 看守塔 → 山下小镇": {
+"en": "Region: Initial Forest → Abandoned Church → Deep-Forest Tunnel → Watchtower → Town at the Foot of the Mountain",
+"ja": "地域：初始の森 → 廃教会 → 森の奥のトンネル → 監視塔 → 山麓の町",
+"ko": "지역: 초기 숲 → 폐허 교회 → 숲속 터널 → 감시탑 → 산기슭 마을"
+},
+"主要角色：阿葵、爱娜、埃莉、库丝（哈比）、塞米娅、伊思玛、卡奇、半神": {
+"en": "Main Characters: Akui, Aina, Ellie, Kusu (Harpy), Semia, Isma, Kachi, the Demigod",
+"ja": "主要キャラクター：アークイ、アイナ、エリー、クース（ハーピー）、セミア、イスマ、カチ、半神",
+"ko": "주요 캐릭터: 아쿠이, 아이나, 엘리, 쿠스(하피), 세미아, 이스마, 카치, 반신"
+},
+"说明：旁白 + 对话文本，可直接导入。": {
+"en": "Notes: narration + dialogue text, ready to import as is.",
+"ja": "説明：ナレーション＋台詞テキスト。そのまま取り込める。",
+"ko": "설명: 내레이션 + 대사 텍스트, 그대로 임포트 가능."
+},
+"选择分支已标注。": {
+"en": "Choice branches are marked.",
+"ja": "選択分岐には印を付けてある。",
+"ko": "선택 분기는 표시해 두었다."
+},
+"场景 01｜废墟教堂 · 醒来": {
+"en": "Scene 01 | Ruined Church · Awakening",
+"ja": "シーン01｜廃教会・目覚め",
+"ko": "장면 01｜폐허 교회 · 각성"
+},
+"区域：初始森林 · 废弃教堂石碑旁": {
+"en": "Region: Initial Forest · Beside the Stone Monument of the Abandoned Church",
+"ja": "地域：初始の森・廃教会の石碑のそば",
+"ko": "지역: 초기 숲 · 폐허 교회 석비 옆"
+},
+"出场：阿葵、史莱姆": {
+"en": "Present: Akui, Slime",
+"ja": "登場：アークイ、スライム",
+"ko": "등장: 아쿠이, 슬라임"
+},
+"情境：新游戏开场，仅可慢走。": {
+"en": "Situation: New game opening. Only slow walking is possible.",
+"ja": "状況：ニューゲーム開始。まだゆっくり歩くことしかできない。",
+"ko": "상황: 뉴게임 시작. 아직 천천히 걷기만 가능."
+},
+"冷。": {
+"en": "Cold.",
+"ja": "寒い。",
+"ko": "춥다."
+},
+"身体像浸在冰水里。": {
+"en": "My body feels like it is soaking in ice water.",
+"ja": "体が氷水に浸かっているみたいだ。",
+"ko": "몸이 얼음물에 잠긴 것 같다."
+},
+"有东西趴在我身上。": {
+"en": "Something is lying on top of me.",
+"ja": "何かが俺の上に乗っている。",
+"ko": "뭔가가 내 위에 엎드려 있다."
+},
+"黏的。": {
+"en": "It is sticky.",
+"ja": "べたつく。",
+"ko": "끈적하다."
+},
+"会动。": {
+"en": "And it moves.",
+"ja": "動いている。",
+"ko": "움직인다."
+},
+"我睁开眼。": {
+"en": "I opened my eyes.",
+"ja": "目を、開けた。",
+"ko": "눈을 떴다."
+},
+"一坨半透明的、果冻一样的东西，正贴在我的胸口。": {
+"en": "A blob of something translucent and jellylike is pressed against my chest.",
+"ja": "半透明の、ゼリーみたいな塊が胸に張りついている。",
+"ko": "반투명한 젤리 같은 덩어리가 가슴에 달라붙어 있다."
+},
+"它没有眼睛。": {
+"en": "It has no eyes.",
+"ja": "目がない。",
+"ko": "눈이 없다."
+},
+"但我知道它在看我。": {
+"en": "But I know it is looking at me.",
+"ja": "でも、こいつが俺を見ているのは分かる。",
+"ko": "그런데 이 녀석이 나를 보고 있다는 건 안다."
+},
+"我一把把它推开。": {
+"en": "I shove it off.",
+"ja": "そいつを突き飛ばした。",
+"ko": "나는 그걸 밀쳐 냈다."
+},
+"它在地上滚了两圈，\"啵\"地散开，又慢慢聚拢。": {
+"en": "It rolls twice across the ground, bursts apart with a wet bloop, and slowly gathers itself back together.",
+"ja": "そいつは床を二度転がり、ぽよんと弾けて、またゆっくり集まってくる。",
+"ko": "그건 바닥을 두 바퀴 굴러, 포옹 하고 터졌다가 다시 천천히 뭉친다."
+},
+"（这什么鬼东西。": {
+"en": "(What the hell is this thing.",
+"ja": "（なんだこれ。）",
+"ko": "(뭐야 이게."
+},
+"（这什么鬼地方。": {
+"en": "(What the hell is this place.",
+"ja": "（なんだここは。）",
+"ko": "(여긴 대체 어디야."
+},
+"我爬起来，环顾四周。": {
+"en": "I scramble up and look around.",
+"ja": "俺は起き上がって辺りを見回した。",
+"ko": "나는 몸을 일으켜 주변을 둘러봤다."
+},
+"断掉的石柱，塌了一半的穹顶，长满青苔的石碑。": {
+"en": "Broken stone pillars, a half-collapsed dome, moss-covered stone monuments.",
+"ja": "折れた石柱、半分崩れた天井、苔むした石碑。",
+"ko": "부러진 석주, 반쯤 무너진 천장, 이끼 낀 석비."
+},
+"这里曾经是一座教堂。": {
+"en": "This used to be a church.",
+"ja": "ここは昔、教会だったんだ。",
+"ko": "여긴 예전에 교회였던 모양이다."
+},
+"现在只剩下一个空壳。": {
+"en": "All that is left now is a hollow shell.",
+"ja": "今はもう、空っぽの抜け殻しか残っていない。",
+"ko": "지금은 텅 빈 껍데기만 남아 있다."
+},
+"草丛里响起了第二声\"啵\"。": {
+"en": "A second bloop rises from the grass.",
+"ja": "草むらで二度目のぽよんが鳴った。",
+"ko": "풀숲에서 두 번째 포옹 소리가 났다."
+},
+"第三声。": {
+"en": "A third.",
+"ja": "三度目。",
+"ko": "세 번째."
+},
+"第十声。": {
+"en": "A tenth.",
+"ja": "十度目。",
+"ko": "열 번째."
+},
+"整片草地都在动。": {
+"en": "The whole meadow is moving.",
+"ja": "草原全体が動いている。",
+"ko": "풀밭 전체가 움직인다."
+},
+"（不管了，跑就对了。": {
+"en": "(Forget it. Just run.",
+"ja": "（もういい、走れ。）",
+"ko": "(됐고, 그냥 뛰자."
+},
+"我转身就跑。": {
+"en": "I turn and run.",
+"ja": "俺は振り向いて走り出した。",
+"ko": "나는 돌아서서 달렸다."
+},
+"身后\"啵啵啵\"的声音追了上来。": {
+"en": "Behind me, a chorus of bloops gives chase.",
+"ja": "背中に、ぽよぽよぽよという音が追ってくる。",
+"ko": "등 뒤로 포옹포옹 소리가 따라붙었다."
+},
+"阿葵（一边跑一边喘）": {
+"en": "Akui (running and panting)",
+"ja": "アークイ（走りながら息を切らして）",
+"ko": "아쿠이(달리며 헐떡이며)"
+},
+"\"别追我啊啊啊——\"": {
+"en": "“Leave me aloooone—!”",
+"ja": "「こっち来るなあああ——！」",
+"ko": "“따라오지 마아아—!”"
+},
+"（提示：此时还不能跑，只能快步走。": {
+"en": "(Hint: You cannot run yet; only walk briskly.",
+"ja": "（ヒント：まだ走れない。速歩きのみ。）",
+"ko": "(힌트: 아직 달릴 수 없다. 빠르게 걷기만 가능."
+},
+"因为身体不适应。": {
+"en": "The body is not used to it.",
+"ja": "体が慣れていないからだ。",
+"ko": "몸이 적응하지 못해서다."
+},
+"（腿软。": {
+"en": "(My legs are jelly.",
+"ja": "（足に力が入らない。）",
+"ko": "(다리에 힘이 없어."
+},
+"（这身体太轻了，像踩在棉花上。": {
+"en": "(This body is so light it is like walking on cotton.",
+"ja": "（この体、軽すぎて綿の上を歩いてるみたいだ。）",
+"ko": "(이 몸, 너무 가벼워서 솜 위를 걷는 것 같아."
+},
+"（而且——）": {
+"en": "(And on top of that—)",
+"ja": "（それに——）",
+"ko": "(게다가—)"
+},
+"（为什么裙摆这么长啊？": {
+"en": "(Why is this skirt so long?)",
+"ja": "（なんでスカートこんなに長いんだ？）",
+"ko": "(치맛자락은 왜 이렇게 긴 거야?)"
+},
+"---— 小木屋门口 ——": {
+"en": "— At the Door of the Little Cabin —",
+"ja": "——小屋の扉の前——",
+"ko": "— 작은 오두막 문 앞 —"
+},
+"不知道走了多久。": {
+"en": "I do not know how long I walked.",
+"ja": "どれくらい歩いたのか分からない。",
+"ko": "얼마나 걸었는지 모르겠다."
+},
+"林子越来越密，光越来越少。": {
+"en": "The woods grow denser, the light thinner.",
+"ja": "森はどんどん深くなり、光はどんどん細くなる。",
+"ko": "숲은 점점 빽빽해지고 빛은 점점 줄어든다."
+},
+"前面出现了一座木屋。": {
+"en": "A wooden cabin appears ahead.",
+"ja": "前方に木の小屋が現れた。",
+"ko": "앞에 나무 오두막이 나타났다."
+},
+"树和稻草编的，很简陋，但墙很厚。": {
+"en": "Woven from branches and straw — crude, but the walls are thick.",
+"ja": "木の枝と藁を編んだ作りで、粗末だが壁は厚い。",
+"ko": "나뭇가지와 짚을 엮어 만든, 허술하지만 벽은 두껍다."
+},
+"（有房子。": {
+"en": "(A house.",
+"ja": "（家だ。）",
+"ko": "(집이다."
+},
+"（有人就有救。": {
+"en": "(Where there are people, there is hope.",
+"ja": "（人がいれば助かる。）",
+"ko": "(사람이 있으면 살 수 있어."
+},
+"（万一里面是更可怕的东西呢。": {
+"en": "(What if something even worse is inside?",
+"ja": "（中にもっと怖いものがいたらどうする。）",
+"ko": "(안에 더 무서운 게 있으면 어떡하지."
+},
+"（晕都晕到这儿了，还能更糟吗。": {
+"en": "(I already passed out and ended up here. Can it get any worse?",
+"ja": "（ここまで来ちゃったんだ。これ以上悪くなるか？）",
+"ko": "(여기까지 기절해서 온 판에 더 나빠질 게 있나."
+},
+"我推开门。": {
+"en": "I push the door open.",
+"ja": "俺は扉を押し開けた。",
+"ko": "나는 문을 밀어 열었다."
+},
+"然后，眼前一黑。": {
+"en": "And then everything goes black.",
+"ja": "そして、目の前が真っ暗になった。",
+"ko": "그리고 눈앞이 캄캄해졌다."
+},
+"场景 02｜小木屋 · 爱娜": {
+"en": "Scene 02 | The Little Cabin · Aina",
+"ja": "シーン02｜小屋・アイナ",
+"ko": "장면 02｜오두막 · 아이나"
+},
+"情境：醒来后第一次与人对话，出现第一个选择分支。": {
+"en": "Situation: The first conversation after waking. The first choice branch appears.",
+"ja": "状況：目覚めてから初めて人と話す。最初の選択分岐。",
+"ko": "상황: 깨어난 뒤 처음으로 사람과 대화. 첫 선택 분기 등장."
+},
+"阳光从木窗的缝里漏下来，一条一条，落在脸上。": {
+"en": "Sunlight leaks through the gaps in the wooden window, streak by streak, across my face.",
+"ja": "木の窓の隙間から日差しが筋になって漏れ、顔の上に落ちてくる。",
+"ko": "나무 창문 틈으로 햇살이 줄줄이 새어 나와 얼굴 위로 떨어진다."
+},
+"我抬手抹了把脸。": {
+"en": "I raise a hand and wipe my face.",
+"ja": "俺は手を上げて顔をぬぐった。",
+"ko": "나는 손을 들어 얼굴을 훔쳤다."
+},
+"全是泪痕。": {
+"en": "Nothing but tear streaks.",
+"ja": "涙の跡だらけだ。",
+"ko": "전부 눈물 자국이다."
+},
+"（我从昨天一直躺到现在？": {
+"en": "(Have I been lying here since yesterday?)",
+"ja": "（昨日からずっと寝てたのか？）",
+"ko": "(어제부터 계속 누워 있었던 건가?)"
+},
+"我想坐起来。": {
+"en": "I try to sit up.",
+"ja": "起き上がろうとする。",
+"ko": "일어나려 한다."
+},
+"脚底传来一阵钻心的疼。": {
+"en": "A stabbing pain shoots up from the soles of my feet.",
+"ja": "足の裏から、刺すような痛みが走った。",
+"ko": "발바닥에서 찌르는 듯한 통증이 올라온다."
+},
+"低头一看。": {
+"en": "I look down.",
+"ja": "足元を見る。",
+"ko": "고개를 숙여 본다."
+},
+"脚底全是血痂。": {
+"en": "My soles are caked with dried blood.",
+"ja": "足の裏は血の瘡蓋だらけだった。",
+"ko": "발바닥이 온통 핏자국 딱지투성이다."
+},
+"再看看自己的腿。": {
+"en": "Then I look at my legs.",
+"ja": "それから、自分の脚を見る。",
+"ko": "그리고 내 다리를 본다."
+},
+"细得不像话。": {
+"en": "They are absurdly thin.",
+"ja": "細すぎる。",
+"ko": "말도 안 되게 가늘다."
+},
+"裤子不见了。": {
+"en": "My trousers are gone.",
+"ja": "ズボンがない。",
+"ko": "바지가 없다."
+},
+"整个人小了一整圈。": {
+"en": "My whole body has shrunk a size.",
+"ja": "体全体が一回り小さくなっている。",
+"ko": "몸 전체가 한 사이즈 줄었다."
+},
+"我伸手摸脸。": {
+"en": "I reach up and touch my face.",
+"ja": "手を伸ばして自分の顔に触れる。",
+"ko": "손을 뻗어 내 얼굴을 만진다."
+},
+"又抓了抓头发。": {
+"en": "Then I grab at my hair.",
+"ja": "それから髪を掴んだ。",
+"ko": "그리고 머리카락을 움켜쥔다."
+},
+"长长的头发，从指缝里滑下去。": {
+"en": "Long hair slides through my fingers.",
+"ja": "長い髪が指の間から滑り落ちていく。",
+"ko": "긴 머리카락이 손가락 사이로 흘러내린다."
+},
+"阿葵（喃喃）": {
+"en": "Akui (muttering)",
+"ja": "アークイ（呟く）",
+"ko": "아쿠이(중얼거리며)"
+},
+"\"搞什么……\"": {
+"en": "“What the hell…”",
+"ja": "「なんなんだよ……」",
+"ko": "“뭐야 대체…”"
+},
+"\"我到底在哪。": {
+"en": "“Where on earth am I?",
+"ja": "「俺はどこにいるんだ。」",
+"ko": "“나는 대체 어디에 있는 거지."
+},
+"（想起来了。": {
+"en": "(It is coming back.",
+"ja": "（思い出してきた。）",
+"ko": "(기억이 나."
+},
+"（地铁。": {
+"en": "(The subway.",
+"ja": "（地下鉄。）",
+"ko": "(지하철."
+},
+"（那个拿刀的人。": {
+"en": "(The man with the knife.",
+"ja": "（包丁を持った男。）",
+"ko": "(칼을 든 남자."
+},
+"（我扑上去，然后倒在血里。": {
+"en": "(I lunged at him, and then I fell into the blood.",
+"ja": "（俺はそいつに飛びかかって、それから血の中に倒れた。）",
+"ko": "(나는 그에게 달려들었고, 그러다 피 속에 쓰러졌다."
+},
+"（周围全是人。": {
+"en": "(People everywhere.",
+"ja": "（周りは人だらけだった。）",
+"ko": "(주변은 사람투성이였어."
+},
+"（他们的脸——）": {
+"en": "(Their faces—)",
+"ja": "（そいつらの顔——）",
+"ko": "(그들의 얼굴—)"
+},
+"（我已经死了。": {
+"en": "(I died.",
+"ja": "（俺は死んだ。）",
+"ko": "(나는 죽었다."
+},
+"（那现在是什么？": {
+"en": "(So what is this, then?)",
+"ja": "（じゃあ、今のは何だ？）",
+"ko": "(그럼 이건 뭐지?)"
+},
+"（还有那个声音，那个蓝头发的女人……）": {
+"en": "(And that voice, that blue-haired woman…)",
+"ja": "（あの声、あの青い髪の女……）",
+"ko": "(그리고 그 목소리, 그 파란 머리 여자…)"
+},
+"\"吱呀\"一声。": {
+"en": "“With a creak.",
+"ja": "「ぎい、と音がした。",
+"ko": "“삐걱, 소리가 났다."
+},
+"木门被猛地推开了。": {
+"en": "The wooden door is thrown open.",
+"ja": "木の扉が勢いよく開け放たれる。",
+"ko": "나무 문이 거세게 열렸다."
+},
+"一个穿着旧衣服、长着一对毛茸茸猫耳朵的女孩闯进来。": {
+"en": "A girl in worn clothes, with a pair of fluffy cat ears, bursts in.",
+"ja": "古びた服を着て、ふわふわの猫耳を生やした少女が飛び込んできた。",
+"ko": "낡은 옷을 입고 보들보들한 고양이 귀를 가진 소녀가 뛰어들어왔다."
+},
+"她看见我醒了，眼睛一亮，蹲到我面前。": {
+"en": "She sees I am awake and her eyes light up. She crouches in front of me.",
+"ja": "俺が起きているのに気づくと、少女は目を輝かせて、俺の前にしゃがみこんだ。",
+"ko": "내가 깨어난 걸 보고 눈을 반짝이며 내 앞에 쪼그려 앉는다."
+},
+"手里那把用了很久的斧头\"哐当\"一声放在旁边。": {
+"en": "The well-worn axe in her hand clanks down beside her.",
+"ja": "手に持っていた使い込まれた斧が、がちゃんと横に置かれる。",
+"ko": "손에 든 낡은 도끼가 쩌렁 하고 옆에 놓인다."
+},
+"爱娜（皱眉，大声）": {
+"en": "Aina (frowning, loudly)",
+"ja": "アイナ（顔をしかめて、大声で）",
+"ko": "아이나(눈쌀을 찌푸리며, 큰 소리로)"
+},
+"\"哦，你醒了？": {
+"en": "“Oh. You are awake?",
+"ja": "「ああ、目が覚めたの？」",
+"ko": "“어, 깨어 있었어?"
+},
+"\"不经别人同意就跑到别人家里来——很没礼貌诶！": {
+"en": "“Barging into someone's house without a word — that is just rude, you know!",
+"ja": "「人の家に勝手に上がり込んでくるなんて——失礼だよ！」",
+"ko": "“남의 집에 허락도 없이 들어와 놓고— 실례잖아!"
+},
+"阿葵（被吓得结巴）": {
+"en": "Akui (stammering, startled)",
+"ja": "アークイ（驚いてどもりながら）",
+"ko": "아쿠이(놀라서 더듬으며)"
+},
+"\"对……对、对不起。": {
+"en": "“S-sorry. Sorry…",
+"ja": "「ご……ご、ごめんなさい。」",
+"ko": "“죄, 죄송합니다."
+},
+"爱娜（叉腰，上下打量）": {
+"en": "Aina (hands on hips, sizing me up)",
+"ja": "アイナ（腰に手を当てて、じろじろ見る）",
+"ko": "아이나(허리에 손을 얹고 위아래로 훑으며)"
+},
+"\"你在这儿睡了一整天。": {
+"en": "“You slept here a whole day.",
+"ja": "「あんた、ここで丸一日寝てたのよ。」",
+"ko": "“너 여기서 하루 종일 잤어."
+},
+"\"那你就得帮我做事。": {
+"en": "“So you are going to work for me.",
+"ja": "「だから、あたしの手伝いをしてもらうから。」",
+"ko": "“그러니까 내 일을 도와야 해."
+},
+"\"跟我去森林里采草药和食材——要不然，你现在就出去。": {
+"en": "“Come with me into the forest to gather herbs and food. Or else — get out right now.",
+"ja": "「森に薬草と食材を採りに行くから、ついてきなさい。——やだって言うなら、今すぐ出てって。」",
+"ko": "“숲에 약초랑 식재료 캐러 갈 거니까 따라와. 아니면— 지금 당장 나가."
+},
+"（采药？": {
+"en": "(Gather herbs?)",
+"ja": "（薬草採り？）",
+"ko": "(약초를 캔다고?)"
+},
+"（外面全是那种果冻一样的东西。": {
+"en": "(Outside is crawling with those jelly things.)",
+"ja": "（外はあのゼリーみたいな奴らだらけだぞ。）",
+"ko": "(밖은 그 젤리 같은 놈들투성이인데.)"
+},
+"（可要是现在出去，我身无分文，脚还这样。": {
+"en": "(But if I go out now, I have no money, and my feet are like this.)",
+"ja": "（でも今出たら、金もないし、足もこの有様だ。）",
+"ko": "(그렇다고 지금 나가면 돈도 없고 발도 이 꼴인데.)"
+},
+"\"怎么了？": {
+"en": "“What?",
+"ja": "「なによ。」",
+"ko": "“왜?"
+},
+"哑巴了？": {
+"en": "Cat got your tongue?",
+"ja": "「黙りこくっちゃって。」",
+"ko": "말문이 막혔어?"
+},
+"\"……我能问一下，这里是什么地方吗？": {
+"en": "“…May I ask where this place is?",
+"ja": "「……ここがどこなのか、聞いてもいいですか。」",
+"ko": "“…여기가 어디인지 물어봐도 될까요?"
+},
+"爱娜（皱眉）": {
+"en": "Aina (frowning)",
+"ja": "アイナ（眉をひそめて）",
+"ko": "아이나(눈쌀을 찌푸리며)"
+},
+"\"什么什么地方，这里是森林啊。": {
+"en": "“Where? This is the forest.",
+"ja": "「どこって、ここは森よ。」",
+"ko": "“어디긴 어디야, 여긴 숲이야."
+},
+"\"你连这个都不知道？": {
+"en": "“You do not even know that?",
+"ja": "「そんなことも知らないの？」",
+"ko": "“그것도 몰라?"
+},
+"（她看我的眼神，像在看一个傻子。": {
+"en": "(She is looking at me like I am an idiot.)",
+"ja": "（馬鹿を見る目で見られている。）",
+"ko": "(바보 보는 눈으로 쳐다보고 있네.)"
+},
+"（好吧。": {
+"en": "(Fine.)",
+"ja": "（まあいい。）",
+"ko": "(뭐, 됐다.)"
+},
+"（可能我确实挺傻的。": {
+"en": "(Maybe I really am one.)",
+"ja": "（実際そうかもしれないけど。）",
+"ko": "(어쩌면 진짜 그런지도.)"
+},
+"【选择一：帮忙】": {
+"en": "[Choice 1: Help Out]",
+"ja": "【選択一：手伝う】",
+"ko": "【선택 1: 돕는다】"
+},
+"阿葵（深吸一口气）": {
+"en": "Akui (takes a deep breath)",
+"ja": "アークイ（深く息を吸って）",
+"ko": "아쿠이(깊게 숨을 들이쉬며)"
+},
+"\"好。": {
+"en": "“All right.",
+"ja": "「わかりました。」",
+"ko": "“알겠습니다."
+},
+"我帮忙。": {
+"en": "I will help.",
+"ja": "「手伝います。」",
+"ko": "도와드릴게요."
+},
+"\"反正我也没别的地方能去。": {
+"en": "“It is not like I have anywhere else to go.",
+"ja": "「どうせ他に行くところもないので。」",
+"ko": "“어차피 다른 데 갈 곳도 없으니까요."
+},
+"爱娜（眼睛亮了一下，立刻板回去）": {
+"en": "Aina (her eyes brighten for an instant, then snap back to a scowl)",
+"ja": "アイナ（一瞬ぱっと目を輝かせて、すぐにしかめ面に戻る）",
+"ko": "아이나(순간 눈이 밝아졌다가 곧 다시 인상을 쓰며)"
+},
+"\"算你识相。": {
+"en": "“At least you know what is good for you.",
+"ja": "「分かってるじゃない。」",
+"ko": "“눈치는 있네."
+},
+"\"……不过你要是敢偷懒，我就把你丢出去喂史莱姆。": {
+"en": "“…But if you dare slack off, I will throw you outside to feed the slimes.",
+"ja": "「……でも、手を抜いたら外に放り出してスライムの餌にしてやるから。」",
+"ko": "“…그래도 대충 하면 밖에 내던져서 슬라임 먹이로 만들어 버릴 거야."
+},
+"（她刚才明明高兴了一下。": {
+"en": "(She was definitely pleased for a second there.)",
+"ja": "（さっき、一瞬嬉しそうだった。）",
+"ko": "(아까 분명히 잠깐 좋아했었는데.)"
+},
+"（还装。": {
+"en": "(And she still pretends.)",
+"ja": "（まだ取り繕ってる。）",
+"ko": "(아직도 아닌 척하고.)"
+},
+"【选择二：离开】": {
+"en": "[Choice 2: Leave]",
+"ja": "【選択二：出ていく】",
+"ko": "【선택 2: 떠난다】"
+},
+"阿葵（犹豫）": {
+"en": "Akui (hesitating)",
+"ja": "アークイ（躊躇して）",
+"ko": "아쿠이(망설이며)"
+},
+"\"我还是走吧。": {
+"en": "“I think I will go.",
+"ja": "「やっぱり行きます。」",
+"ko": "“역시 갈게요."
+},
+"\"不想给你添麻烦，我自己想办法。": {
+"en": "“I do not want to be a bother. I will manage on my own.",
+"ja": "「迷惑かけたくないので、自分で何とかします。」",
+"ko": "“폐 끼치고 싶지 않으니까 혼자 해 볼게요."
+},
+"爱娜（愣了一下，随即冷下来）": {
+"en": "Aina (stunned for a moment, then her face goes cold)",
+"ja": "アイナ（一瞬ぽかんとして、それから表情が冷たくなる）",
+"ko": "아이나(잠시 멍하니 있다가 곧 차갑게 굳으며)"
+},
+"\"随便你。": {
+"en": "“Suit yourself.",
+"ja": "「好きにすれば。」",
+"ko": "“마음대로 해."
+},
+"门在我背后关上。": {
+"en": "The door shuts behind me.",
+"ja": "扉が俺の背中で閉まった。",
+"ko": "문이 내 등 뒤에서 닫혔다."
+},
+"我站在门外，脚底疼得站不直。": {
+"en": "I stand outside the door, my feet hurting so badly I cannot stand straight.",
+"ja": "扉の外に立つが、足の裏が痛くてまっすぐ立てない。",
+"ko": "문밖에 서 있는데 발바닥이 아파서 똑바로 서 있을 수 없다."
+},
+"（……天黑了。": {
+"en": "(…It has gone dark.",
+"ja": "（……暗くなってきた。）",
+"ko": "(…어두워졌네."
+},
+"（怎么这么快就天黑了。": {
+"en": "(How did it get dark so fast?)",
+"ja": "（どうしてこんなに早く暗くなるんだ。）",
+"ko": "(왜 이렇게 빨리 어두워지는 거야.)"
+},
+"（那边的草丛在动。": {
+"en": "(The grass over there is moving.)",
+"ja": "（あそこの草むらが動いてる。）",
+"ko": "(저쪽 풀숲이 움직이고 있어.)"
+},
+"（不止一个。": {
+"en": "(More than one.)",
+"ja": "（一つじゃない。）",
+"ko": "(하나가 아니야.)"
+},
+"黑暗里有东西扑了上来。": {
+"en": "Something lunges out of the dark.",
+"ja": "闇の中から何かが飛びかかってきた。",
+"ko": "어둠 속에서 뭔가 덮쳐 왔다."
+},
+"【GAME OVER｜错失的机会】": {
+"en": "[GAME OVER | The Chance I Let Slip]",
+"ja": "【GAME OVER｜逃した機会】",
+"ko": "【GAME OVER｜놓쳐 버린 기회】"
+},
+"阿葵（最后的声音）": {
+"en": "Akui (her last voice)",
+"ja": "アークイ（最期の声）",
+"ko": "아쿠이(마지막 목소리)"
+},
+"（对不起，爷爷。": {
+"en": "(I am sorry, Grandpa.",
+"ja": "（ごめん、じいちゃん。）",
+"ko": "(미안해요, 할아버지."
+},
+"（我还是……什么都没做成。": {
+"en": "(In the end… I did not manage to do anything.",
+"ja": "（結局……何もできなかった。）",
+"ko": "(결국… 아무것도 못 했구나."
+},
+"场景 03｜森林采集 · 取名阿葵": {
+"en": "Scene 03 | Gathering in the Forest · The Name Akui",
+"ja": "シーン03｜森の採取・アークイと名乗る",
+"ko": "장면 03｜숲의 채집 · 아쿠이라는 이름"
+},
+"区域：初始森林 · 溪边": {
+"en": "Region: Initial Forest · By the Stream",
+"ja": "地域：初始の森・小川のほとり",
+"ko": "지역: 초기 숲 · 시냇가"
+},
+"出场：阿葵、爱娜、史莱姆": {
+"en": "Present: Akui, Aina, Slime",
+"ja": "登場：アークイ、アイナ、スライム",
+"ko": "등장: 아쿠이, 아이나, 슬라임"
+},
+"情境：教学关，学会采集与移动。": {
+"en": "Situation: Tutorial stage. Learn gathering and movement.",
+"ja": "状況：チュートリアル。採取と移動を覚える。",
+"ko": "상황: 튜토리얼. 채집과 이동을 익힌다."
+},
+"我跟着她走进森林深处。": {
+"en": "I follow her deeper into the forest.",
+"ja": "俺は彼女の後について森の奥へ入っていく。",
+"ko": "나는 그녀를 따라 숲속으로 들어간다."
+},
+"她走在前面，脚步很轻，耳朵一直在动。": {
+"en": "She walks ahead, her steps light, her ears never still.",
+"ja": "彼女は先を歩く。足音は軽く、耳はずっと動いている。",
+"ko": "그녀는 앞서 걷는다. 발소리는 가볍고 귀는 쉬지 않고 움직인다."
+},
+"像在听什么。": {
+"en": "As if listening for something.",
+"ja": "何かを聞き取ろうとしているみたいだ。",
+"ko": "뭔가를 듣고 있는 것 같다."
+},
+"爱娜（头也不回）": {
+"en": "Aina (without turning her head)",
+"ja": "アイナ（振り向きもせず）",
+"ko": "아이나(뒤도 돌아보지 않고)"
+},
+"\"跟紧点。": {
+"en": "“Stay close.",
+"ja": "「ちゃんとついてきて。」",
+"ko": "“바짝 따라와."
+},
+"\"掉队了我不会回来找你。": {
+"en": "“If you fall behind, I am not coming back for you.",
+"ja": "「はぐれたら迎えになんか来ないからね。」",
+"ko": "“뒤처지면 데리러 안 올 거야."
+},
+"\"知、知道了。": {
+"en": "“G-got it.",
+"ja": "「わ、わかりました。」",
+"ko": "“아, 알겠습니다."
+},
+"走了没多远，我在路边看见一个水滩。": {
+"en": "Not far along, I spot a puddle beside the path.",
+"ja": "少し歩くと、道端に水たまりを見つけた。",
+"ko": "얼마 안 가서 길가에 물웅덩이가 보인다."
+},
+"昨晚下过雨，水面很静。": {
+"en": "It rained last night. The water is perfectly still.",
+"ja": "昨夜は雨が降ったらしい。水面は静かだ。",
+"ko": "어젯밤 비가 왔는지 수면이 잔잔하다."
+},
+"（我得看看。": {
+"en": "(I need to see.)",
+"ja": "（見ないと。）",
+"ko": "(봐야 해."
+},
+"（我到底变成了什么样子。": {
+"en": "(What I have actually turned into.)",
+"ja": "（俺がどうなったのか。）",
+"ko": "(내가 어떻게 변했는지."
+},
+"我蹲下去，拨开水面的浮叶。": {
+"en": "I crouch and brush the floating leaves aside.",
+"ja": "しゃがみこんで、浮いた葉を払いのける。",
+"ko": "쪼그려 앉아 떠 있는 나뭇잎을 걷어 낸다."
+},
+"水里的那张脸，很陌生。": {
+"en": "The face in the water is a stranger's.",
+"ja": "水面に映る顔は、知らない顔だった。",
+"ko": "물에 비친 얼굴은 낯선 얼굴이다."
+},
+"眼睛很大，蓝色的。": {
+"en": "Big blue eyes.",
+"ja": "大きな青い目。",
+"ko": "크고 파란 눈."
+},
+"头发是深蓝色，乱糟糟的。": {
+"en": "Deep blue hair, all tousled.",
+"ja": "濃い青の髪が、ぼさぼさだ。",
+"ko": "짙은 파란 머리카락이 엉망이다."
+},
+"（这是之前梦里那个女人。": {
+"en": "(This is the woman from that dream.)",
+"ja": "（夢に出てきたあの女だ。）",
+"ko": "(꿈에 나온 그 여자다."
+},
+"（虽然那时候看不清眼睛。": {
+"en": "(I could not make out her eyes back then.)",
+"ja": "（あの時は目までは見えなかったけど。）",
+"ko": "(그때는 눈까지는 제대로 못 봤지만."
+},
+"（但轮廓一模一样。": {
+"en": "(But the outline is exactly the same.)",
+"ja": "（でも輪郭はそっくりだ。）",
+"ko": "(그래도 윤곽은 똑같다."
+},
+"（所以我真的不在原来的世界了。": {
+"en": "(So I really am not in my own world anymore.)",
+"ja": "（やっぱり、俺は元の世界にはいないんだ。）",
+"ko": "(역시 나는 원래 세계에 없는 거구나."
+},
+"（那这里是哪。": {
+"en": "(Then where is this?)",
+"ja": "（じゃあ、ここはどこだ。）",
+"ko": "(그럼 여긴 어디지.)"
+},
+"（我要怎么回去。": {
+"en": "(How do I get back?)",
+"ja": "（どうやって帰るんだ。）",
+"ko": "(어떻게 돌아가지.)"
+},
+"（爷爷的房子。": {
+"en": "(Grandpa's house.)",
+"ja": "（じいちゃんの家。）",
+"ko": "(할아버지 집."
+},
+"（他们三天后就要来拿走。": {
+"en": "(They are coming to take it in three days.)",
+"ja": "（あと三日で取りに来る。）",
+"ko": "(사흘 뒤면 가지러 온다."
+},
+"（我连最后一件东西都保不住。": {
+"en": "(I cannot even keep the last thing I have.)",
+"ja": "（最後に残ったものすら守れないんだ。）",
+"ko": "(마지막 남은 것조차 지키지 못해."
+},
+"（爷爷……对不起。": {
+"en": "(Grandpa… I am sorry.)",
+"ja": "（じいちゃん……ごめん。）",
+"ko": "(할아버지… 죄송해요."
+},
+"爱娜（在后面喊）": {
+"en": "Aina (calls from behind)",
+"ja": "アイナ（後ろから声をかけて）",
+"ko": "아이나(뒤에서 외치며)"
+},
+"\"喂，你在那儿蹲着干嘛？": {
+"en": "“Hey, what are you squatting there for?",
+"ja": "「おい、そこでしゃがみこんで何やってるの？」",
+"ko": "“야, 거기 쪼그려 앉아서 뭐 해?"
+},
+"\"水里有东西吗？": {
+"en": "“Is there something in the water?",
+"ja": "「水になんかいるの？」",
+"ko": "“물에 뭐라도 있어?"
+},
+"阿葵（赶紧站起来）": {
+"en": "Akui (stands up quickly)",
+"ja": "アークイ（慌てて立ち上がる）",
+"ko": "아쿠이(얼른 일어나며)"
+},
+"\"没、没有！": {
+"en": "“N-no! Nothing!",
+"ja": "「な、何もないです！」",
+"ko": "“아, 아무것도 아니에요!"
+},
+"她走过来，歪着头看我，然后一边走一边问。": {
+"en": "She comes over, tilts her head at me, then asks while walking on.",
+"ja": "彼女は近づいてきて、首をかしげて俺を見て、それから歩きながら聞いてきた。",
+"ko": "그녀는 다가와 고개를 갸웃하며 나를 보고는, 걸으면서 물었다."
+},
+"\"你叫什么名字？": {
+"en": "“What is your name?",
+"ja": "「名前は？」",
+"ko": "“이름이 뭐야?"
+},
+"（名字。": {
+"en": "(My name.)",
+"ja": "（名前か。）",
+"ko": "(이름.)"
+},
+"（我叫阿杰。": {
+"en": "(I am Akira.)",
+"ja": "（俺はアキラ。）",
+"ko": "(나는 아키라."
+},
+"（可是这个名字，现在已经不属于这具身体了。": {
+"en": "(But that name does not belong to this body anymore.)",
+"ja": "（でもその名前は、もうこの体のものじゃない。）",
+"ko": "(하지만 그 이름은 이제 이 몸의 것이 아니다."
+},
+"路边有一丛向日葵，黄色的，开得很盛。": {
+"en": "By the path is a clump of sunflowers, yellow, in full bloom.",
+"ja": "道端にひまわりが一叢、黄色く、盛んに咲いている。",
+"ko": "길가에 해바라기 한 무더기가 노랗게 한창 피어 있다."
+},
+"\"……阿葵。": {
+"en": "“…Akui.",
+"ja": "「……アークイ。」",
+"ko": "“…아쿠이."
+},
+"\"我叫阿葵。": {
+"en": "“My name is Akui.",
+"ja": "「アークイって言います。」",
+"ko": "“제 이름은 아쿠이예요."
+},
+"她只回了一个\"哦\"，继续往前走。": {
+"en": "She answers with nothing but an “oh,” and keeps walking.",
+"ja": "彼女は「ふうん」とだけ返して、また歩き出した。",
+"ko": "그녀는 “아” 한 마디만 하고 다시 걸어간다."
+},
+"我跟在她后面。": {
+"en": "I follow behind her.",
+"ja": "俺は彼女の後ろをついていく。",
+"ko": "나는 그녀 뒤를 따른다."
+},
+"（她好像对我很好奇。": {
+"en": "(She seems very curious about me.)",
+"ja": "（彼女、俺のことがかなり気になるみたいだ。）",
+"ko": "(그녀는 나한테 꽤 궁금한 모양이다."
+},
+"（问个不停。": {
+"en": "(She keeps asking.)",
+"ja": "（ずっと聞いてくる。）",
+"ko": "(계속 물어본다."
+},
+"（可她自己一句都不说。": {
+"en": "(But she will not say a word about herself.)",
+"ja": "（なのに自分のことは一言も言わない。）",
+"ko": "(그런데 자기 얘기는 한 마디도 안 한다."
+},
+"（像是……很久没有跟人说过话了。": {
+"en": "(As if… she has not spoken to anyone in a very long time.)",
+"ja": "（まるで……ずっと誰とも話してなかったみたいだ。）",
+"ko": "(마치… 아주 오래 사람과 말을 안 해 본 것처럼."
+},
+"草丛突然一阵沙沙响。": {
+"en": "The grass rustles all at once.",
+"ja": "草むらが突然ざわっと鳴った。",
+"ko": "풀숲이 갑자기 바스락거렸다."
+},
+"爱娜（立刻警觉，把我往身后拉）": {
+"en": "Aina (instantly alert, pulling me behind her)",
+"ja": "アイナ（とっさに警戒して、俺を背中に隠す）",
+"ko": "아이나(즉시 경계하며 나를 등 뒤로 당기며)"
+},
+"\"躲我后面。": {
+"en": "“Get behind me.",
+"ja": "「あたしの後ろに隠れて。」",
+"ko": "“내 뒤로 숨어."
+},
+"四面八方，草丛里蹦出一堆史莱姆。": {
+"en": "Slimes come bouncing out of the grass on every side.",
+"ja": "四方八方、草むらからスライムが飛び出してきた。",
+"ko": "사방 풀숲에서 슬라임이 튀어 나왔다."
+},
+"绿的、蓝的、黏糊糊的，全都朝我们这边滚过来。": {
+"en": "Green ones, blue ones, slimy ones — all rolling toward us.",
+"ja": "緑の、青の、ぬるぬるの——どれもこっちへ転がってくる。",
+"ko": "초록이, 파랑이, 끈적끈적한 것들이 전부 이쪽으로 굴러온다."
+},
+"\"快走！": {
+"en": "“Move!",
+"ja": "「早く逃げて！」",
+"ko": "“빨리 가!"
+},
+"\"要下雨了——这里下雨很危险！": {
+"en": "“It is going to rain — rain here is dangerous!",
+"ja": "「雨が来る——ここは雨が降ると危ないんだ！」",
+"ko": "“비가 온다— 여기는 비가 오면 위험해!"
+},
+"（下雨为什么危险？": {
+"en": "(Why is rain dangerous?)",
+"ja": "（雨のどこが危ないんだ？）",
+"ko": "(비가 왜 위험하지?)"
+},
+"（算了，听她的。": {
+"en": "(Whatever. Do what she says.)",
+"ja": "（まあいい、言う通りにしよう。）",
+"ko": "(됐고, 그녀 말을 따르자.)"
+},
+"第一滴雨落下来，砸在叶子上，\"啪\"的一声。": {
+"en": "The first drop falls and hits a leaf with a smack.",
+"ja": "最初の一滴が落ちて、葉っぱを叩いて、ぱちんと鳴った。",
+"ko": "첫 방울이 떨어져 잎을 때리며 탁 소리를 냈다."
+},
+"然后是天塌下来一样的雨。": {
+"en": "Then the sky comes down as rain.",
+"ja": "それから、空が落ちてくるような雨。",
+"ko": "그다음엔 하늘이 무너지는 듯한 비."
+},
+"我们一路往回跑。": {
+"en": "We run all the way back.",
+"ja": "俺たちはひたすら戻る方向へ走った。",
+"ko": "우리는 죽을 힘을 다해 되돌아 달렸다."
+},
+"场景 04｜夜晚木屋 · 醉话与真相": {
+"en": "Scene 04 | The Cabin at Night · Drunk Words and the Truth",
+"ja": "シーン04｜夜の小屋・酔った話と真実",
+"ko": "장면 04｜밤의 오두막 · 술김의 이야기와 진실"
+},
+"情境：爱娜醉酒，讲出诺兰德帝国与火石岭的事，交出碎片。": {
+"en": "Situation: Drunk, Aina tells of the Noland Empire and Firestone Ridge — and hands over the shard.",
+"ja": "状況：アイナが酔って、ノーランド帝国と火石嶺のことを話し、欠片を渡す。",
+"ko": "상황: 아이나가 술에 취해 놀랜드 제국과 화석령 이야기를 꺼내고, 파편을 건넨다."
+},
+"回到木屋，浑身湿透。": {
+"en": "Back at the cabin, soaked through.",
+"ja": "小屋に戻ると、全身びしょ濡れだった。",
+"ko": "오두막으로 돌아오니 온몸이 흠뻑 젖었다."
+},
+"她把采来的东西摊在桌上，开始做饭。": {
+"en": "She spreads what we gathered across the table and starts cooking.",
+"ja": "彼女は採ってきた物を机に広げて、料理を始めた。",
+"ko": "그녀는 캐 온 것들을 탁자에 펼쳐 놓고 요리를 시작한다."
+},
+"我蹲在墙角，抱着膝盖。": {
+"en": "I crouch in the corner, hugging my knees.",
+"ja": "俺は壁際にしゃがみこんで、膝を抱えた。",
+"ko": "나는 벽 모서리에 쪼그려 앉아 무릎을 끌어안았다."
+},
+"（这是她的房子。": {
+"en": "(This is her house.)",
+"ja": "（ここは彼女の家だ。）",
+"ko": "(여긴 그녀의 집이다."
+},
+"（她没让我做事。": {
+"en": "(She did not make me work.)",
+"ja": "（仕事はさせられなかった。）",
+"ko": "(일은 시키지 않았다."
+},
+"（我就在这儿等着吧。": {
+"en": "(I will just wait here.)",
+"ja": "（ここで待っていよう。）",
+"ko": "(여기서 기다리자."
+},
+"（等雨停。": {
+"en": "(Wait for the rain to stop.)",
+"ja": "（雨が止むのを待つ。）",
+"ko": "(비가 그치기를.)"
+},
+"（等我想清楚怎么回去。": {
+"en": "(Wait until I figure out how to get home.)",
+"ja": "（どう帰るか、考えがまとまるまで。）",
+"ko": "(어떻게 돌아갈지 생각이 정리될 때까지."
+},
+"锅里咕嘟咕嘟响。": {
+"en": "The pot bubbles away.",
+"ja": "鍋がぐつぐつと音を立てている。",
+"ko": "냄비가 보글보글 끓는다."
+},
+"香味一点点漫过来。": {
+"en": "The smell drifts over, little by little.",
+"ja": "匂いが少しずつ漂ってくる。",
+"ko": "냄새가 조금씩 번져 온다."
+},
+"（……好饿。": {
+"en": "(…I am starving.)",
+"ja": "（……腹が減った。）",
+"ko": "(…배고파."
+},
+"（我上次吃东西是什么时候。": {
+"en": "(When did I last eat anything?)",
+"ja": "（最後に何か食べたの、いつだ？）",
+"ko": "(마지막으로 뭐 먹은 게 언제였지.)"
+},
+"\"过来一起吃。": {
+"en": "“Come eat with me.",
+"ja": "「こっち来て一緒に食べなさい。」",
+"ko": "“이리 와서 같이 먹어."
+},
+"阿葵（愣住）": {
+"en": "Akui (startled)",
+"ja": "アークイ（ぽかんとして）",
+"ko": "아쿠이(멍하니)"
+},
+"\"……可以吗？": {
+"en": "“…Is that all right?",
+"ja": "「……いいんですか？」",
+"ko": "“…그래도 되나요?"
+},
+"\"我说了，过来。": {
+"en": "“I said, come here.",
+"ja": "「来なさいって言ってるでしょ。」",
+"ko": "“오라고 했잖아."
+},
+"我坐到桌边。": {
+"en": "I sit down at the table.",
+"ja": "俺は机のそばに座った。",
+"ko": "나는 탁자 곁에 앉았다."
+},
+"她把碗推到我面前。": {
+"en": "She pushes a bowl over to me.",
+"ja": "彼女は器を俺の前に押しやった。",
+"ko": "그녀는 그릇을 내 앞으로 밀어 준다."
+},
+"爱娜（突然捏住我的脸，凑近看）": {
+"en": "Aina (suddenly pinches my cheeks and leans in to look)",
+"ja": "アイナ（いきなり俺の頬をつまんで、顔を近づけてじっと見る）",
+"ko": "아이나(갑자기 내 볼을 집어서 얼굴을 들이밀고 보며)"
+},
+"\"你真的很像一个人诶。": {
+"en": "“You really do look like someone, you know.",
+"ja": "「あんた、ほんとに誰かにそっくりだよ。」",
+"ko": "“너, 진짜 누구랑 똑같이 생겼어."
+},
+"\"不过脸还挺可爱的！": {
+"en": "“Though your face is kind of cute!",
+"ja": "「でも顔はけっこうかわいいね！」",
+"ko": "“그래도 얼굴은 꽤 귀여운데!"
+},
+"阿葵（脸被捏着，含糊）": {
+"en": "Akui (cheeks squished, muffled)",
+"ja": "アークイ（頬をつままれて、声がこもる）",
+"ko": "아쿠이(볼이 잡혀 웅얼거리며)"
+},
+"\"唔——放、放开——\"": {
+"en": "“Mmph — l-let go—!”",
+"ja": "「む——は、離して——」",
+"ko": "“으— 놔, 놔 줘—”"
+},
+"（可爱？": {
+"en": "(Cute?)",
+"ja": "（かわいい？）",
+"ko": "(귀엽다고?)"
+},
+"（她在说什么。": {
+"en": "(What is she even saying?)",
+"ja": "（何言ってるんだ。）",
+"ko": "(무슨 소리를 하는 거야.)"
+},
+"（我性格孤僻到十年都交不到几个朋友。": {
+"en": "(I am so closed off that ten years went by without me making a few friends.)",
+"ja": "（俺は十年かけて友達が数人もできないくらいの根暗だ。）",
+"ko": "(나는 10년 동안 친구 몇 명도 못 사귈 만큼 폐쇄적인데.)"
+},
+"（也没人用\"可爱\"形容过我。": {
+"en": "(And nobody has ever called me “cute.”)",
+"ja": "（かわいいなんて言われたこともない。）",
+"ko": "(귀엽다는 말도 들어 본 적이 없다.)"
+},
+"（……她说的是脸吧。": {
+"en": "(…She means my face, I suppose.)",
+"ja": "（……顔のことだろうけど。）",
+"ko": "(…얼굴 얘기겠지.)"
+},
+"我们对着看了一会儿。": {
+"en": "We stare at each other for a while.",
+"ja": "しばらく見つめ合った。",
+"ko": "우리는 한참 서로를 바라봤다."
+},
+"她的脸忽然红了。": {
+"en": "Her face suddenly goes red.",
+"ja": "彼女の顔が、急に赤くなった。",
+"ko": "그녀의 얼굴이 갑자기 빨개진다."
+},
+"爱娜（猛地松手后退）": {
+"en": "Aina (lets go and jerks back)",
+"ja": "アイナ（はっと手を離して後ずさる）",
+"ko": "아이나(화들짝 손을 놓고 뒤로 물러나며)"
+},
+"\"你你你——你好像是天使大人！": {
+"en": "“Y-you-you — you look like the Angel!",
+"ja": "「あ、あ、あんた——天使様に似てる！」",
+"ko": "“너, 너, 너— 천사님 같아!"
+},
+"\"不……不对。": {
+"en": "“No… wait, no.",
+"ja": "「ちが……ちがう。」",
+"ko": "“아니… 아닌데."
+},
+"\"看你这个性格，一看就不是。": {
+"en": "“With that personality, obviously not.",
+"ja": "「その性格見たら、違うって分かる。」",
+"ko": "“그 성격 보면 딱 아니야."
+},
+"天使大人可没有你这么狼狈。": {
+"en": "The Angel would never be this much of a mess.",
+"ja": "「天使様がそんなみっともない格好してるわけないし。」",
+"ko": "천사님이 이렇게 꾀죄죄할 리 없고."
+},
+"阿葵（抓住她的手）": {
+"en": "Akui (grabs her hand)",
+"ja": "アークイ（彼女の手を掴んで）",
+"ko": "아쿠이(그녀의 손을 붙잡으며)"
+},
+"\"你说的天使大人，是谁？": {
+"en": "“Who is this Angel you are talking about?",
+"ja": "「その天使様って、誰なんですか？」",
+"ko": "“그 천사님이라는 분, 누구예요?"
+},
+"爱娜（甩开）": {
+"en": "Aina (shakes me off)",
+"ja": "アイナ（手を振りほどいて）",
+"ko": "아이나(손을 뿌리치며)"
+},
+"\"哼！": {
+"en": "“Hmph!",
+"ja": "「ふん！」",
+"ko": "“흥!"
+},
+"不关你的事。": {
+"en": "None of your business.",
+"ja": "「あんたには関係ないでしょ。」",
+"ko": "너한테 상관없는 일이야."
+},
+"\"赶紧吃。": {
+"en": "“Hurry up and eat.",
+"ja": "「さっさと食べなさい。」",
+"ko": "“어서 먹어."
+},
+"\"这顿算我请你的——你下午陪我采食材的报酬。": {
+"en": "“This one is on me — your pay for keeping me company gathering food this afternoon.",
+"ja": "「この一食はおごりよ。——午後、食材採りに付き合ってくれた分の報酬。」",
+"ko": "“이건 내가 사는 거야— 오후에 식재료 캐는 거 같이 해 준 삯으로."
+},
+"那天晚上，她一直在喝酒。": {
+"en": "That night she keeps drinking.",
+"ja": "その夜、彼女はずっと酒を飲んでいた。",
+"ko": "그날 밤, 그녀는 계속 술을 마셨다."
+},
+"一杯一杯，喝得脸通红。": {
+"en": "Cup after cup, until her face is burning red.",
+"ja": "一杯、また一杯と、顔が真っ赤になるまで。",
+"ko": "한 잔, 또 한 잔, 얼굴이 새빨개지도록."
+},
+"\"聊了这么久。": {
+"en": "“We have talked this long.",
+"ja": "「こんなに長く話して。」",
+"ko": "“이렇게 오래 이야기했는데."
+},
+"\"我好像还没问过她名字。": {
+"en": "“And I still have not asked her name.",
+"ja": "「まだ彼女の名前、聞いてなかったな。」",
+"ko": "“아직 그녀 이름을 못 물어봤네."
+},
+"爱娜（打了个酒嗝）": {
+"en": "Aina (hiccups)",
+"ja": "アイナ（げっぷをする）",
+"ko": "아이나(딸꾹질하며)"
+},
+"\"我叫爱娜。": {
+"en": "“My name is Aina.",
+"ja": "「あたしはアイナ。」",
+"ko": "“내 이름은 아이나야."
+},
+"然后她开始说。": {
+"en": "Then she begins to talk.",
+"ja": "それから、彼女は話し始めた。",
+"ko": "그러더니 그녀가 말을 시작했다."
+},
+"说了很多。": {
+"en": "A great deal.",
+"ja": "たくさん、話した。",
+"ko": "아주 많이."
+},
+"爱娜（摇摇晃晃地坐下，指着阿葵）": {
+"en": "Aina (swaying as she sits down, pointing at Akui)",
+"ja": "アイナ（ふらつきながら座って、アークイを指さす）",
+"ko": "아이나(비틀거리며 앉아 아쿠이를 가리키며)"
+},
+"\"阿葵……你、你今天跟我跑了一天，虽然咱俩还不熟……\"": {
+"en": "“Akui… you, you ran around with me all day today, and even though we are not close yet…”",
+"ja": "「アークイ……あんた、今日一日あたしと走り回ってくれたけど、まだそんなに仲良くもないし……」",
+"ko": "“아쿠이… 너, 오늘 하루 나랑 같이 뛰어다녔잖아, 아직 우리 별로 안 친한데…”"
+},
+"\"但我觉得你不像坏人。": {
+"en": "“But I do not think you are a bad person.",
+"ja": "「でも、悪い人には見えない。」",
+"ko": "“그래도 너는 나쁜 사람 같지 않아."
+},
+"爱娜（突然趴到桌上，又猛地抬头）": {
+"en": "Aina (suddenly flops onto the table, then jerks her head up)",
+"ja": "アイナ（急に机に突っ伏して、また勢いよく顔を上げる）",
+"ko": "아이나(갑자기 탁자에 엎드렸다가 다시 고개를 확 들며)"
+},
+"\"哼，算你有眼光！": {
+"en": "“Hmph, so you do have an eye for it!",
+"ja": "「ふん、見る目はあるじゃない！」",
+"ko": "“흥, 눈은 있네!"
+},
+"\"我告诉你一个秘密哦——不过你得先答应我，不能告诉别人！": {
+"en": "“I will tell you a secret — but you have to promise first that you will not tell anyone!",
+"ja": "「秘密を教えてあげる——でも先に約束して、誰にも言わないって！」",
+"ko": "“비밀 하나 알려 줄게— 근데 먼저 약속해, 아무한테도 말 안 한다고!"
+},
+"\"好，我答应你。": {
+"en": "“All right. I promise.",
+"ja": "「はい、約束します。」",
+"ko": "“좋아요. 약속할게요."
+},
+"爱娜（又灌一口）": {
+"en": "Aina (takes another gulp)",
+"ja": "アイナ（また一口あおる）",
+"ko": "아이나(또 한 모금 들이키며)"
+},
+"\"诺兰德帝国那个现任国王——就是个超级大坏蛋。": {
+"en": "“The current king of the Noland Empire — he is a huge, huge villain.",
+"ja": "「ノーランド帝国の今の国王——あれは超のつく悪党よ。」",
+"ko": "“놀랜드 제국의 현 국왕— 그건 엄청난 악당이야."
+},
+"\"他一直在偷偷用魔王的力量，去打别的国家。": {
+"en": "“He has been secretly using the Demon King's power to attack other countries.",
+"ja": "「あいつ、ずっと魔王の力を使って、他の国を攻めてるの。」",
+"ko": "“그자는 계속 몰래 마왕의 힘을 써서 다른 나라를 공격하고 있어."
+},
+"\"就为了满足他那点膨胀到快炸掉的野心。": {
+"en": "“Just to feed that ambition of his, swollen until it is about to burst.",
+"ja": "「もう破裂しそうなくらい膨らんだ野心を満たすためにね。」",
+"ko": "“터질 것만큼 부풀어 오른 야심을 채우려고."
+},
+"\"用魔王的力量……那不是很危险吗？": {
+"en": "“Using the Demon King's power… is that not extremely dangerous?",
+"ja": "「魔王の力を使うって……それ、すごく危ないんじゃないですか？」",
+"ko": "“마왕의 힘을 쓴다니… 그거 굉장히 위험한 거 아닌가요?"
+},
+"爱娜（拍桌子，酒溅出来）": {
+"en": "Aina (slams the table, splashing her drink)",
+"ja": "アイナ（机を叩く。酒が飛び散る）",
+"ko": "아이나(탁자를 탁 치며, 술이 튀며)"
+},
+"\"危险？": {
+"en": "“Dangerous?",
+"ja": "「危ない？」",
+"ko": "“위험해?"
+},
+"当然危险啊！": {
+"en": "Of course it is dangerous!",
+"ja": "「危ないに決まってんでしょ！」",
+"ko": "당연히 위험하지!"
+},
+"\"可他根本不管！": {
+"en": "“But he does not care at all!",
+"ja": "「でもあいつ、気にもしてない！」",
+"ko": "“그런데 그자는 전혀 신경 안 써!"
+},
+"\"有一次，他从炎沙国一个商人嘴里听说——火石岭有他要的东西。": {
+"en": "“Once, he heard from a merchant from the Flame Sand Kingdom — there is something he wants in Firestone Ridge.",
+"ja": "「ある時、炎砂国の商人の口から聞き出したのよ——火石嶺に、あいつの欲しがるものがあるって。」",
+"ko": "“한번은 염사국 상인의 입에서 들어냈어— 화석령에 그자가 원하는 게 있다고."
+},
+"\"火石岭？": {
+"en": "“Firestone Ridge?",
+"ja": "「火石嶺？」",
+"ko": "“화석령?"
+},
+"\"那地方可偏了。": {
+"en": "“That place is way out in the wilds.",
+"ja": "「あそこ、すっごく辺鄙なんだから。」",
+"ko": "“거기 엄청 외진 곳인데."
+},
+"没开发的野地，到处都是危险。": {
+"en": "Untamed land, danger everywhere.",
+"ja": "「開発もされてない荒れ地で、危ないものだらけ。」",
+"ko": "개발도 안 된 황야라 위험투성이야."
+},
+"\"还聚着一堆不知道从哪儿来的力量。": {
+"en": "“And it is crawling with powers nobody can trace.",
+"ja": "「しかも、どこから来たのか分からない力がうじゃうじゃ溜まってる。」",
+"ko": "“게다가 어디서 왔는지 모르는 힘이 잔뜩 몰려 있고."
+},
+"\"那他派谁去了？": {
+"en": "“So who did he send?",
+"ja": "「じゃあ、誰を送ったんですか？」",
+"ko": "“그럼 누구를 보냈어요?"
+},
+"爱娜（得意地晃脑袋）": {
+"en": "Aina (swinging her head proudly)",
+"ja": "アイナ（得意げに頭を振る）",
+"ko": "아이나(의기양양하게 머리를 흔들며)"
+},
+"\"派了他们国家最强的骑士军团——0 号骑士军。": {
+"en": "“The strongest knight corps in the country — the 0th Knight Corps.",
+"ja": "「その国で一番強い騎士団——第0騎士軍よ。」",
+"ko": "“그 나라에서 제일 강한 기사단— 0번 기사군."
+},
+"\"领头的是艾伦特上将。": {
+"en": "“Led by General Alente.",
+"ja": "「率いてるのはアレント将軍。」",
+"ko": "“이끄는 건 알렌트 상장."
+},
+"\"就是一肚子坏水那个家伙。": {
+"en": "“The one with nothing but poison in his gut.",
+"ja": "「腹の中が悪巧みでいっぱいの、あの男。」",
+"ko": "“속이 온통 못된 생각투성이인 그 녀석."
+},
+"\"整个事儿都是他策划的。": {
+"en": "“The whole thing was his doing.",
+"ja": "「この一件、全部あいつの差し金なんだから。」",
+"ko": "“이 일 전부 그자가 꾸민 거야."
+},
+"\"可中间不是有座大雪山吗？": {
+"en": "“But is there not a huge snow mountain in the way?",
+"ja": "「でも途中に大きな雪山があるんじゃ？」",
+"ko": "“그런데 중간에 큰 설산이 있잖아요?"
+},
+"那么难翻。": {
+"en": "Terribly hard to cross.",
+"ja": "「あんなに越えるの大変なのに。」",
+"ko": "그렇게 넘기 힘든데."
+},
+"爱娜（摆手）": {
+"en": "Aina (waves it off)",
+"ja": "アイナ（手をひらひら振る）",
+"ko": "아이나(손을 저으며)"
+},
+"\"在艾伦特和魔王军眼里，雪山算个啥。": {
+"en": "“To Alente and the Demon King's army, a snow mountain is nothing.",
+"ja": "「アレントと魔王軍にしてみりゃ、雪山なんてなんでもないわよ。」",
+"ko": "“알렌트랑 마왕군 눈에는 설산쯤 아무것도 아니야."
+},
+"\"那些魔王军像被附了魔一样，一点都不怕冷。": {
+"en": "“Those Demon King soldiers are like men possessed — not the least bit afraid of the cold.",
+"ja": "「あの魔王軍ときたら、憑りつかれたみたいに寒さなんて平気なの。」",
+"ko": "“그 마왕군 녀석들은 뭐에 홀린 것처럼 추위를 전혀 안 타."
+},
+"\"在雪山里走得跟在自家后院散步似的。": {
+"en": "“They walk through that snow mountain like they are strolling in their own backyard.",
+"ja": "「雪山の中を、自分の裏庭を散歩するみたいに歩いてくのよ。」",
+"ko": "“설산 속을 자기 뒷마당 산책하듯 걸어 다녀."
+},
+"阿葵（握紧拳头）": {
+"en": "Akui (clenches a fist)",
+"ja": "アークイ（拳を握りしめて）",
+"ko": "아쿠이(주먹을 쥐며)"
+},
+"\"他们就那么不管别人死活，直接闯进去？": {
+"en": "“So they just force their way in, not caring who dies?",
+"ja": "「そんな、人の生死も気にせず踏み込んだんですか？」",
+"ko": "“그렇게 남의 목숨은 아랑곳없이 그냥 들어간 거예요?"
+},
+"\"火石岭的原住民怎么办？": {
+"en": "“What about the people who lived in Firestone Ridge?",
+"ja": "「火石嶺に住んでた人たちは？」",
+"ko": "“화석령 원주민들은요?"
+},
+"爱娜（眼神暗下来，声音低了）": {
+"en": "Aina (her eyes darken, her voice drops)",
+"ja": "アイナ（目が曇り、声が低くなる）",
+"ko": "아이나(눈빛이 어두워지고 목소리가 낮아지며)"
+},
+"\"原住民……\"": {
+"en": "“The natives…”",
+"ja": "「原住民……」",
+"ko": "“원주민…”"
+},
+"\"火石岭有一群土生土长的魔物。": {
+"en": "“Firestone Ridge is home to a tribe of monsters born and raised there.",
+"ja": "「火石嶺には、そこで生まれ育った魔物たちがいるの。」",
+"ko": "“화석령에는 거기서 나고 자란 마물들이 있었어."
+},
+"\"他们本来很和睦，安安静静过日子。": {
+"en": "“They used to live peacefully, quietly.",
+"ja": "「もともとは仲良く、静かに暮らしてた。」",
+"ko": "“원래는 화목하게 조용히 살고 있었어."
+},
+"\"可这一切，都被那个军团毁了。": {
+"en": "“And that corps destroyed all of it.",
+"ja": "「それを、あの騎士団が全部壊したの。」",
+"ko": "“그 모든 걸 그 기사단이 다 부숴 버렸어."
+},
+"\"魔物们都知道，军团是为了火石岭里的碎片来的。": {
+"en": "“The monsters all knew the corps had come for the shard in Firestone Ridge.",
+"ja": "「魔物たちはみんな分かってた。騎士団は火石嶺の欠片を狙って来たんだって。」",
+"ko": "“마물들은 다 알고 있었어. 기사단이 화석령의 파편을 노리고 왔다는 걸."
+},
+"\"那些家伙就开始屠杀平民，抢东西。": {
+"en": "“Then those bastards started slaughtering civilians and looting.",
+"ja": "「そいつらは民間人を殺しまくって、物を奪い始めた。」",
+"ko": "“그 녀석들은 민간인을 학살하고 물건을 빼앗기 시작했어."
+},
+"\"好多魔物被迫往南跑。": {
+"en": "“Many monsters were forced to flee south.",
+"ja": "「たくさんの魔物が、南へ逃げるしかなかった。」",
+"ko": "“많은 마물이 남쪽으로 도망칠 수밖에 없었어."
+},
+"\"火石岭里，三分之二的魔物都被杀光了。": {
+"en": "“Two-thirds of the monsters in Firestone Ridge were wiped out.",
+"ja": "「火石嶺の魔物は、三分の二が殺された。」",
+"ko": "“화석령의 마물은 3분의 2가 죽임을 당했어."
+},
+"阿葵（眼眶发红）": {
+"en": "Akui (eyes reddening)",
+"ja": "アークイ（目を赤くして）",
+"ko": "아쿠이(눈시울이 붉어지며)"
+},
+"\"太残忍了……\"": {
+"en": "“That is monstrous…”",
+"ja": "「ひどすぎる……」",
+"ko": "“너무 잔인해요…”"
+},
+"\"那他们拿到碎片了吗？": {
+"en": "“Did they get the shard?",
+"ja": "「で、欠片は手に入れたんですか？」",
+"ko": "“그래서 파편은 손에 넣었어요?"
+},
+"爱娜（点头，又摇头，脑袋晃得厉害）": {
+"en": "Aina (nods, then shakes her head, wobbling badly)",
+"ja": "アイナ（うなずいて、それから首を振る。頭がぐらぐら揺れる）",
+"ko": "아이나(끄덕였다가 고개를 젓는다, 머리가 크게 흔들리며)"
+},
+"\"拿到了。": {
+"en": "“They got it.",
+"ja": "「手に入れた。」",
+"ko": "“손에 넣었어."
+},
+"\"可他们还不满足。": {
+"en": "“But it was not enough.",
+"ja": "「でも、それじゃ足りなかった。」",
+"ko": "“그런데 그것만으론 부족했어."
+},
+"\"拿到碎片以后还在继续杀。": {
+"en": "“After they had the shard, they kept killing.",
+"ja": "「欠片を手に入れたあとも、殺し続けた。」",
+"ko": "“파편을 손에 넣고도 계속 죽였어."
+},
+"\"魔王军团想把所有原住民杀光，把尸体扔进火山，销毁证据。": {
+"en": "“The Demon King's army wanted to wipe out every last native, throw the bodies into the volcano, and burn away the evidence.",
+"ja": "「魔王軍は、原住民を一人残らず殺して、死体を火山に投げて、証拠を消そうとした。」",
+"ko": "“마왕군은 원주민을 남김없이 죽여서 시체를 화산에 던져 증거를 없애려 했어."
+},
+"\"他们还想用瘟疫把整个部落都毁掉——\"": {
+"en": "“They even wanted to wipe out the whole tribe with plague—”",
+"ja": "「それどころか、疫病で部落ごと滅ぼそうとした——」",
+"ko": "“심지어 역병으로 부족 전체를 멸망시키려고 했어—”"
+},
+"\"就怕卡卡德西联邦同盟国知道他们干的这些事，联合其他国家来打他们。": {
+"en": "“All so the Kakkadesi Federation would not learn what they had done and rally the other nations against them.",
+"ja": "「カカデシ連邦の同盟国にこのことを知られて、他の国と組んで攻め込まれるのが怖かったから。」",
+"ko": "“카카데시 연방 동맹국이 이 일을 알게 되고 다른 나라와 힘을 합쳐 쳐들어올까 봐 두려웠던 거야."
+},
+"阿葵（站起来）": {
+"en": "Akui (stands up)",
+"ja": "アークイ（立ち上がって）",
+"ko": "아쿠이(일어서며)"
+},
+"\"他们怎么能这样！": {
+"en": "“How can they do such a thing!",
+"ja": "「そんなの、あんまりです！」",
+"ko": "“어떻게 그럴 수가 있어요!"
+},
+"\"那后来呢？": {
+"en": "“And then?",
+"ja": "「それで、その後は？」",
+"ko": "“그래서 그다음은요?"
+},
+"你们怎么逃出来的？": {
+"en": "How did you get out?",
+"ja": "「あなたたちは、どうやって逃げたんですか？」",
+"ko": "당신들은 어떻게 빠져나온 거예요?"
+},
+"爱娜（忽然傻笑，指着自己）": {
+"en": "Aina (suddenly giggles, pointing at herself)",
+"ja": "アイナ（急にへらっと笑って、自分を指さす）",
+"ko": "아이나(갑자기 헤벌쭉 웃으며 자신을 가리키며)"
+},
+"\"嘿嘿……当时我们也是遇难者啊。": {
+"en": "“Hehe… we were victims too, back then.",
+"ja": "「へへ……あの時のあたしたちも、遭難者だったんだよ。」",
+"ko": "“헤헤… 그때 우리도 피해자였어."
+},
+"\"就在大家都绝望的时候——\"": {
+"en": "“And just when everyone had given up—”",
+"ja": "「みんなが絶望しかけた、その時——」",
+"ko": "“모두가 절망하던 그 순간—”"
+},
+"\"那碎片突然发出非常亮的光。": {
+"en": "“The shard suddenly blazed with a fierce light.",
+"ja": "「欠片が、急にすごく強い光を放ったの。」",
+"ko": "“파편이 갑자기 아주 밝은 빛을 뿜었어."
+},
+"\"原来碎片里还留着半神的残骸。": {
+"en": "“Turns out the Demigod's remains were still inside it.",
+"ja": "「どうやら、欠片の中に半神の残骸が残ってたらしいの。」",
+"ko": "“알고 보니 파편 속에 반신의 잔해가 남아 있었던 거야."
+},
+"\"那力量强得不得了，把整个军团都吓跑了。": {
+"en": "“That power was overwhelming — it sent the whole corps running.",
+"ja": "「その力がすごすぎて、騎士団ごと尻尾を巻いて逃げたの。」",
+"ko": "“그 힘이 어마어마해서 기사단 전체가 도망쳤어."
+},
+"\"他们往东南方向跑，死伤惨重。": {
+"en": "“They fled southeast, with heavy losses.",
+"ja": "「南東の方向へ逃げて、死傷者がすごかったって。」",
+"ko": "“남동쪽으로 달아났는데 사상자가 엄청났대."
+},
+"\"太好了……那碎片现在呢？": {
+"en": "“Thank goodness… So where is the shard now?",
+"ja": "「よかった……で、その欠片は今どこに？」",
+"ko": "“다행이네요… 그 파편은 지금 어디 있어요?"
+},
+"爱娜（从怀里慢慢掏出碎片）": {
+"en": "Aina (slowly draws the shard from inside her clothes)",
+"ja": "アイナ（懐からゆっくり欠片を取り出す）",
+"ko": "아이나(품에서 천천히 파편을 꺼내며)"
+},
+"\"最后到我手里了。": {
+"en": "“In the end it came to me.",
+"ja": "「最後はあたしのところに来たの。」",
+"ko": "“결국엔 내 손에 들어왔어."
+},
+"碎片在她掌心，发出柔和的光。": {
+"en": "The shard lies in her palm, giving off a soft glow.",
+"ja": "欠片は彼女の手のひらで、柔らかく光っている。",
+"ko": "파편은 그녀의 손바닥에서 부드러운 빛을 내고 있다."
+},
+"那光很轻，像呼吸。": {
+"en": "The light is faint, like breathing.",
+"ja": "その光は淡くて、息をするみたいだ。",
+"ko": "그 빛은 가볍고 옅다, 마치 숨을 쉬는 것처럼."
+},
+"爱娜（低着头）": {
+"en": "Aina (head lowered)",
+"ja": "アイナ（うつむいて）",
+"ko": "아이나(고개를 숙이고)"
+},
+"\"不过……\"": {
+"en": "“But…”",
+"ja": "「でも……」",
+"ko": "“그런데…”"
+},
+"\"这一切的代价太大了。": {
+"en": "“The price of all this was far too high.",
+"ja": "「代償が、大きすぎた。」",
+"ko": "“대가가 너무 컸어."
+},
+"\"那么多无辜的生命都没了。": {
+"en": "“So many innocent lives were lost.",
+"ja": "「罪のない命が、あんなにたくさん消えた。」",
+"ko": "“죄 없는 목숨이 그렇게 많이 사라졌는데."
+},
+"\"阿葵，我们……我们一定要带着这力量，让那些坏人付出代价。": {
+"en": "“Akui, we… we have to carry this power and make those villains pay.",
+"ja": "「アークイ、あたしたち……この力を持って、悪い奴らに報いを受けさせなきゃ。」",
+"ko": "“아쿠이, 우리… 이 힘을 가지고 그 나쁜 놈들이 대가를 치르게 해야 해."
+},
+"\"给死去的人讨回公道。": {
+"en": "“To get justice for the dead.",
+"ja": "「死んだ人たちの無念を晴らすために。」",
+"ko": "“죽은 이들에게 정의를 돌려주자."
+},
+"爱娜（趴在桌上，忽然又撑起来，直直盯着阿葵）": {
+"en": "Aina (sprawled on the table, then abruptly props herself up and stares hard at Akui)",
+"ja": "アイナ（机に突っ伏して、急に起き上がって、アークイをじっと見据える）",
+"ko": "아이나(탁자에 엎드렸다가 갑자기 몸을 일으켜 아쿠이를 똑바로 바라보며)"
+},
+"\"我跟你说——今天这一路，我心里一直藏着个事儿。": {
+"en": "“Listen — all the way today, I have been keeping something hidden inside.",
+"ja": "「ねえ、聞いて——今日ずっと、あたしの胸の中に隠してたことがあるの。」",
+"ko": "“있잖아, 들어 봐— 오늘 하루 종일 내 안에 숨겨 둔 게 있어."
+},
+"\"我……我其实觉得，你特别像那个半神。": {
+"en": "“I… actually think you look a great deal like that Demigod.",
+"ja": "「あたし……あんたって、あの半神にそっくりだと思うの。」",
+"ko": "“나… 너가 그 반신이랑 엄청 닮았다고 생각해."
+},
+"\"……半神？": {
+"en": "“…The Demigod?",
+"ja": "「……半神？」",
+"ko": "“…반신이요?"
+},
+"\"我像半神？": {
+"en": "“I look like the Demigod?",
+"ja": "「俺が、半神に？」",
+"ko": "“제가 반신이랑 닮았다고요?"
+},
+"\"怎么可能，我就是个普通人。": {
+"en": "“That cannot be. I am just an ordinary person.",
+"ja": "「まさか、俺はただの普通の人間ですよ。」",
+"ko": "“그럴 리가, 저는 그냥 평범한 사람인데."
+},
+"爱娜（用力摇头，把碎片双手捧到阿葵面前）": {
+"en": "Aina (shakes her head hard, holding the shard out to Akui in both hands)",
+"ja": "アイナ（強く首を振り、欠片を両手でアークイの前に差し出す）",
+"ko": "아이나(고개를 세차게 젓고, 파편을 두 손으로 아쿠이 앞에 내밀며)"
+},
+"\"真的！": {
+"en": "“It is true!",
+"ja": "「本当よ！」",
+"ko": "“진짜야!"
+},
+"\"那个半神之前跟我说，要把这个碎片交给未来长得很像她的人。": {
+"en": "“Before, the Demigod told me to give this shard to the one who would one day look just like her.",
+"ja": "「あの半神、前もってあたしに言ってたの。この欠片を、いつか自分にそっくりな人に渡してほしいって。」",
+"ko": "“그 반신이 전에 나한테 말했어. 이 파편을 언젠가 자기랑 똑같이 생긴 사람에게 주라고."
+},
+"\"她说，那个人会带着这力量，改变很多事。": {
+"en": "“She said that person would carry this power and change many things.",
+"ja": "「その人はこの力を持って、いろんなことを変えるって。」",
+"ko": "“그 사람이 이 힘을 가지고 많은 걸 바꿀 거라고."
+},
+"\"我知道，碎片只是暂时交给我保管的。": {
+"en": "“I always knew the shard was only mine to keep for a while.",
+"ja": "「あたしだって分かってた。この欠片は、ただ時期が来るまで預かってるだけだって。」",
+"ko": "“나도 알고 있었어. 이 파편은 잠시 맡아 두는 것뿐이라는 걸."
+},
+"\"可今天我见到你，我就知道——\"": {
+"en": "“But today, when I saw you, I just knew—”",
+"ja": "「でも今日あんたを見て、分かったの——」",
+"ko": "“그런데 오늘 너를 보고 알았어—”"
+},
+"\"你就是那个人。": {
+"en": "“You are that person.",
+"ja": "「あんたが、その人だって。」",
+"ko": "“너가 그 사람이란 걸."
+},
+"阿葵（慌乱摆手）": {
+"en": "Akui (waves both hands in a fluster)",
+"ja": "アークイ（慌てて手を振って）",
+"ko": "아쿠이(당황해 손을 저으며)"
+},
+"\"爱娜，你喝醉了。": {
+"en": "“Aina, you are drunk.",
+"ja": "「アイナ、酔ってますよ。」",
+"ko": "“아이나, 당신 술 취했어요."
+},
+"\"这肯定是你醉后的胡话，我怎么可能是——\"": {
+"en": "“This is definitely drunk talk. How could I possibly be—”",
+"ja": "「酔っ払いの戯言ですよ、俺がそんなはずが——」",
+"ko": "“이건 분명 술김에 하는 헛소리예요, 제가 그럴 리가—”"
+},
+"爱娜（突然提高音量）": {
+"en": "Aina (suddenly raises her voice)",
+"ja": "アイナ（急に声を張り上げて）",
+"ko": "아이나(갑자기 목소리를 높이며)"
+},
+"\"不！": {
+"en": "“No!",
+"ja": "「違う！」",
+"ko": "“아니야!"
+},
+"我很认真！": {
+"en": "I am dead serious!",
+"ja": "「あたしは大真面目なんだから！」",
+"ko": "나는 진지해!"
+},
+"她的眼神一下子清醒得可怕。": {
+"en": "Her eyes are suddenly frighteningly clear.",
+"ja": "彼女の目が、急に怖いくらいに澄んだ。",
+"ko": "그녀의 눈빛이 갑자기 무서울 만큼 맑아졌다."
+},
+"\"我刚见到你的时候，就觉得你和她长得一模一样。": {
+"en": "“The moment I saw you, I thought you looked exactly like her.",
+"ja": "「あんたを見た瞬間、彼女とそっくりだって思ったの。」",
+"ko": "“너를 처음 봤을 때, 그녀와 똑같이 생겼다고 생각했어."
+},
+"\"虽然性格完全不一样。": {
+"en": "“Even though your personalities are nothing alike.",
+"ja": "「性格は、まるで違うけどね。」",
+"ko": "“성격은 완전히 다르지만."
+},
+"\"她呀，总是笑嘻嘻的。": {
+"en": "“She was always smiling, you know.",
+"ja": "「彼女はね、いつもにこにこしてた。」",
+"ko": "“그녀는 말이야, 항상 웃고 있었어."
+},
+"\"可你——总是那么安静，那么闷。": {
+"en": "“But you — you are always so quiet, so closed up.",
+"ja": "「でもあんたは——いつも静かで、黙りこくってる。」",
+"ko": "“그런데 너는— 항상 조용하고, 답답할 만큼 말이 없어."
+},
+"\"但我还是认定，你就是她要找的那个人。": {
+"en": "“Still, I am certain you are the one she was waiting for.",
+"ja": "「それでも、あんたが彼女の探してた人だって、あたしは確信してる。」",
+"ko": "“그래도 나는 확신해, 네가 그녀가 찾던 사람이야."
+},
+"阿葵（看着碎片，手在抖）": {
+"en": "Akui (staring at the shard, hands trembling)",
+"ja": "アークイ（欠片を見つめて、手が震えている）",
+"ko": "아쿠이(파편을 바라보며, 손이 떨리며)"
+},
+"\"这……真的可以吗？": {
+"en": "“This… is this really all right?",
+"ja": "「これ……本当に、いいんですか？」",
+"ko": "“이걸… 정말 받아도 되나요?"
+},
+"爱娜（把碎片塞进她手里，笑了）": {
+"en": "Aina (presses the shard into her hands and smiles)",
+"ja": "アイナ（欠片を彼女の手に押し込んで、笑った）",
+"ko": "아이나(파편을 그녀의 손에 쥐여 주고 웃으며)"
+},
+"\"当然可以。": {
+"en": "“Of course it is.",
+"ja": "「もちろん。」",
+"ko": "“당연하지."
+},
+"\"你收下它。": {
+"en": "“Take it.",
+"ja": "「受け取りなさいよ。」",
+"ko": "“받아."
+},
+"\"以后带着它，去做很多有意义的事。": {
+"en": "“From now on, carry it and do a great many things that matter.",
+"ja": "「これからはそれを身につけて、いっぱい意味のあることをしなさい。」",
+"ko": "“앞으로 그걸 가지고 다니면서 의미 있는 일을 많이 해."
+},
+"\"还有啊——\"": {
+"en": "“Oh, and one more thing—”",
+"ja": "「それとね——」",
+"ko": "“그리고—”"
+},
+"\"吃完东西记得把碗洗了。": {
+"en": "“Remember to wash the bowls when you are done eating.",
+"ja": "「食べ終わったら、お皿洗っときなさいよ。」",
+"ko": "“다 먹으면 그릇 빨아 놓고."
+},
+"说完，她趴回桌上，睡着了。": {
+"en": "With that, she flops back onto the table and falls asleep.",
+"ja": "そう言い終わると、彼女はまた机に突っ伏して、眠ってしまった。",
+"ko": "그 말을 끝으로 그녀는 다시 탁자에 엎드려 잠들어 버렸다."
+},
+"嘴角还挂着一点笑。": {
+"en": "A faint smile still on her lips.",
+"ja": "口元には、まだ少し笑みが残っている。",
+"ko": "입가엔 아직 옅은 미소가 남아 있다."
+},
+"我低头看着手里的碎片。": {
+"en": "I look down at the shard in my hands.",
+"ja": "俺は手の中の欠片を見下ろした。",
+"ko": "나는 손안의 파편을 내려다봤다."
+},
+"光从指缝里漏出来，照在脸上。": {
+"en": "Light leaks between my fingers and falls on my face.",
+"ja": "光が指の隙間から漏れて、顔を照らす。",
+"ko": "빛이 손가락 사이로 새어 나와 얼굴을 비춘다."
+},
+"（半神。": {
+"en": "(The Demigod.)",
+"ja": "（半神。）",
+"ko": "(반신."
+},
+"（长得像她。": {
+"en": "(I look like her.)",
+"ja": "（彼女に似ている。）",
+"ko": "(그녀를 닮았다."
+},
+"（所以这具身体……）": {
+"en": "(So this body…)",
+"ja": "（じゃあ、この体は……）",
+"ko": "(그럼 이 몸은…)"
+},
+"\"……我到底，是被卷进了什么事里啊。": {
+"en": "“…What on earth have I been dragged into?",
+"ja": "「……俺は一体、何に巻き込まれたんだ。」",
+"ko": "“…나는 대체 무슨 일에 휘말린 거야."
+},
+"---— 玩家选择：睡觉 ---": {
+"en": "— Player Choice: Sleep —",
+"ja": "——プレイヤーの選択：眠る——",
+"ko": "— 플레이어 선택: 잠든다 —"
+},
+"场景 05｜森林深处 · 埃莉": {
+"en": "Scene 05 | Deep in the Forest · Ellie",
+"ja": "シーン05｜森の奥・エリー",
+"ko": "장면 05｜숲 깊은 곳 · 엘리"
+},
+"区域：初始森林 · 森林深处隧道": {
+"en": "Region: Initial Forest · Deep-Forest Tunnel",
+"ja": "地域：初始の森・森の奥のトンネル",
+"ko": "지역: 초기 숲 · 숲속 터널"
+},
+"出场：阿葵、爱娜、埃莉": {
+"en": "Present: Akui, Aina, Ellie",
+"ja": "登場：アークイ、アイナ、エリー",
+"ko": "등장: 아쿠이, 아이나, 엘리"
+},
+"情境：爱娜带阿葵去见\"朋友\"。": {
+"en": "Situation: Aina takes Akui to meet a friend.",
+"ja": "状況：アイナがアークイを「友達」に会わせに行く。",
+"ko": "상황: 아이나가 아쿠이를 “친구”에게 데려간다."
+},
+"第二天醒来，屋子里只有我一个人。": {
+"en": "When I wake the next day, I am alone in the cabin.",
+"ja": "翌朝目を覚ますと、小屋には俺一人しかいなかった。",
+"ko": "다음 날 깨어나 보니 오두막엔 나 혼자뿐이었다."
+},
+"门开着，她在外面收拾东西。": {
+"en": "The door is open. She is outside, tidying things.",
+"ja": "扉は開いていて、彼女は外で荷物をまとめていた。",
+"ko": "문은 열려 있고, 그녀는 밖에서 짐을 정리하고 있었다."
+},
+"爱娜（背对着）": {
+"en": "Aina (her back to me)",
+"ja": "アイナ（背を向けたまま）",
+"ko": "아이나(등을 돌린 채)"
+},
+"\"今天带你去见一个人。": {
+"en": "“Today I am taking you to see someone.",
+"ja": "「今日は、あんたをある人に会わせる。」",
+"ko": "“오늘 너를 한 사람에게 데려갈 거야."
+},
+"\"很久没见的。": {
+"en": "“Someone I have not seen in a long time.",
+"ja": "「ずいぶん長いこと会ってない人。」",
+"ko": "“아주 오래 못 본 사람."
+},
+"\"见谁？": {
+"en": "“Who?",
+"ja": "「誰に？」",
+"ko": "“누구요?"
+},
+"爱娜（顿了顿）": {
+"en": "Aina (pauses)",
+"ja": "アイナ（言葉に詰まって）",
+"ko": "아이나(잠시 말을 멈추며)"
+},
+"\"……因为你让我想起她。": {
+"en": "“…Because you remind me of her.",
+"ja": "「……あんたを見てると、あの子を思い出すから。」",
+"ko": "“…네가 그녀를 떠올리게 하니까."
+},
+"（她的语气变了。": {
+"en": "(Her tone has changed.)",
+"ja": "（声の調子が変わった。）",
+"ko": "(말투가 달라졌다."
+},
+"（昨天是嫌弃，今天是……紧张？": {
+"en": "(Yesterday it was disgust. Today it is… nerves?)",
+"ja": "（昨日はうんざりした感じだった。今日は……緊張？）",
+"ko": "(어제는 귀찮다는 투였는데, 오늘은… 긴장?)"
+},
+"路上她一直不说话。": {
+"en": "She does not say a word the whole way.",
+"ja": "道中、彼女はずっと無言だった。",
+"ko": "가는 길 내내 그녀는 말이 없었다."
+},
+"我试着搭话，她不接。": {
+"en": "I try to start a conversation. She does not take it.",
+"ja": "話しかけてみるけど、返ってこない。",
+"ko": "말을 걸어 봤지만 받아 주지 않는다."
+},
+"\"你怎么了？": {
+"en": "“What is wrong?",
+"ja": "「どうしたんですか？」",
+"ko": "“왜 그래요?"
+},
+"没回。": {
+"en": "No reply.",
+"ja": "返事はない。",
+"ko": "대답이 없다."
+},
+"爱娜（半天，憋出一句）": {
+"en": "Aina (after a long pause, squeezes out)",
+"ja": "アイナ（しばらくして、ようやく絞り出す）",
+"ko": "아이나(한참 만에 겨우 짜내며)"
+},
+"\"我昨天晚上给你的碎片，你现在收好了没有？": {
+"en": "“That shard I gave you last night — do you have it put away safely?",
+"ja": "「昨夜渡した欠片、ちゃんとしまってある？」",
+"ko": "“어젯밤 준 파편, 지금 잘 챙겨 뒀어?"
+},
+"\"千万不要弄丢了哦。": {
+"en": "“Whatever you do, do not lose it.",
+"ja": "「絶対になくしちゃだめだよ。」",
+"ko": "“절대 잃어버리면 안 돼."
+},
+"\"收好了。": {
+"en": "“It is safe.",
+"ja": "「しまってあります。」",
+"ko": "“잘 챙겨 뒀어요."
+},
+"爱娜（声音更小）": {
+"en": "Aina (voice even smaller)",
+"ja": "アイナ（さらに声を小さくして）",
+"ko": "아이나(목소리가 더 작아지며)"
+},
+"\"我昨天晚上……喝醉的样子，被你看到了？": {
+"en": "“Last night… did you see me drunk?",
+"ja": "「昨夜……あたしが酔っ払ってるとこ、見ちゃった？」",
+"ko": "“어젯밤… 내가 취한 모습, 봤어?"
+},
+"\"啊，非常可爱呢。": {
+"en": "“Ah. Very cute, actually.",
+"ja": "「ええ、すごく可愛かったですよ。」",
+"ko": "“아, 아주 귀여웠어요."
+},
+"爱娜（耳朵\"唰\"地红透）": {
+"en": "Aina (her ears flush scarlet in an instant)",
+"ja": "アイナ（耳が一瞬で真っ赤になる）",
+"ko": "아이나(귀가 단번에 새빨개지며)"
+},
+"\"不许提！": {
+"en": "“Don’t you dare mention it!",
+"ja": "「言っちゃだめ！",
+"ko": "“말하지 마!"
+},
+"她走在前面，耳朵红得像烧起来。": {
+"en": "She walks ahead, her ears so red they look like they are on fire.",
+"ja": "彼女は先を歩く。耳が燃えるみたいに赤い。",
+"ko": "그녀는 앞서 걷는다. 귀가 불타듯 새빨갛다."
+},
+"头也不回，步子却慢了一点。": {
+"en": "She does not look back, but her steps slow a little.",
+"ja": "振り返りはしないけれど、歩幅は少しだけゆっくりになった。",
+"ko": "뒤돌아보지는 않지만 걸음은 조금 느려졌다."
+},
+"（好奇怪的人。": {
+"en": "(What a strange person.)",
+"ja": "（変な人だ。）",
+"ko": "(이상한 사람이야."
+},
+"（明明这么凶，却这么容易害羞。": {
+"en": "(So harsh, and yet so easily embarrassed.)",
+"ja": "（あんなに強気なのに、こんなに照れやすいなんて。）",
+"ko": "(그렇게 사나운데 이렇게 잘 부끄러워하다니."
+},
+"（我第一次见到这样的人。": {
+"en": "(I have never met anyone like her.)",
+"ja": "（こんな人、初めてだ。）",
+"ko": "(이런 사람은 처음이야."
+},
+"（……有点高兴。": {
+"en": "(…I am a little glad.)",
+"ja": "（……ちょっと嬉しい。）",
+"ko": "(…조금 기쁘다."
+},
+"\"爱娜，你的朋友是谁啊？": {
+"en": "“Aina, who is this friend of yours?",
+"ja": "「アイナ、その友達って誰なんですか？」",
+"ko": "“아이나, 그 친구가 누구예요?"
+},
+"为什么早上不想说？": {
+"en": "Why did you not want to say this morning?",
+"ja": "「なんで朝は言いたくなかったんですか？」",
+"ko": "아침엔 왜 말하고 싶지 않았어요?"
+},
+"她又不说话了。": {
+"en": "She falls silent again.",
+"ja": "また彼女は黙り込んだ。",
+"ko": "그녀는 또 입을 다물었다."
+},
+"但这一次，不是害羞。": {
+"en": "But this time it is not shyness.",
+"ja": "でも今度は、照れではない。",
+"ko": "그런데 이번엔 부끄러움 때문이 아니다."
+},
+"爱娜（很久之后）": {
+"en": "Aina (a long while later)",
+"ja": "アイナ（ずいぶん経ってから）",
+"ko": "아이나(한참 뒤에)"
+},
+"\"我已经很久很久没见过她了。": {
+"en": "“I have not seen her in a very, very long time.",
+"ja": "「あの子には、もうずいぶん長いこと会ってない。」",
+"ko": "“그녀는 아주 아주 오래 못 봤어."
+},
+"\"自从见到那个半神之后，我就来了这片森林。": {
+"en": "“Ever since I met that Demigod, I have been in this forest.",
+"ja": "「あの半神に会ってから、あたしはずっとこの森にいる。」",
+"ko": "“그 반신을 만난 뒤로 나는 계속 이 숲에 있었어."
+},
+"\"那天起，她就离开了。": {
+"en": "“From that day on, she was gone.",
+"ja": "「その日から、あの子はいなくなった。」",
+"ko": "“그날부터 그녀는 떠나 버렸어."
+},
+"\"再也没见过我。": {
+"en": "“She never came to see me again.",
+"ja": "「二度と、あたしの前に現れなかった。」",
+"ko": "“다시는 나를 찾아오지 않았어."
+},
+"\"但我还记得她。": {
+"en": "“But I still remember her.",
+"ja": "「でも、あたしは覚えてる。」",
+"ko": "“그래도 나는 기억해."
+},
+"\"可她大概……\"": {
+"en": "“But she probably…”",
+"ja": "「でも、あの子はきっと……」",
+"ko": "“하지만 그녀는 아마…”"
+},
+"\"算了。": {
+"en": "“Never mind.",
+"ja": "「もういい。」",
+"ko": "“됐어."
+},
+"不说了。": {
+"en": "Let us drop it.",
+"ja": "「話すの、やめとく。」",
+"ko": "말 안 할래."
+},
+"森林越来越深。": {
+"en": "The forest deepens.",
+"ja": "森はどんどん深くなる。",
+"ko": "숲은 점점 깊어진다."
+},
+"地面凹凸不平，到处是巨石。": {
+"en": "The ground is uneven, strewn with huge boulders.",
+"ja": "地面はでこぼこで、あちこちに巨石が転がっている。",
+"ko": "땅은 울퉁불퉁하고 여기저기 거대한 바위가 굴러다닌다."
+},
+"（这些石头不对劲。": {
+"en": "(These rocks are wrong.)",
+"ja": "（この石、おかしい。）",
+"ko": "(이 돌들, 뭔가 이상해."
+},
+"（摆放得太乱了。": {
+"en": "(They are scattered far too widely.)",
+"ja": "（散らばり方が異常だ。）",
+"ko": "(흩어진 모양이 너무 엉망이야."
+},
+"（像是从山上滚下来的。": {
+"en": "(As if they rolled down from the mountain.)",
+"ja": "（山から転がり落ちてきたみたいだ。）",
+"ko": "(산에서 굴러 내려온 것 같아."
+},
+"（什么东西有这么大的力气？": {
+"en": "(What could have that kind of strength?)",
+"ja": "（どんな奴ならこんな力が出るんだ？）",
+"ko": "(대체 뭐가 이만한 힘을 냈지?)"
+},
+"爱娜（在前方停下）": {
+"en": "Aina (stops ahead)",
+"ja": "アイナ（前方で立ち止まる）",
+"ko": "아이나(앞에서 멈춰 서며)"
+},
+"\"应该是这里。": {
+"en": "“This should be the place.",
+"ja": "「たぶん、ここ。」",
+"ko": "“아마 여기야."
+},
+"\"这里？": {
+"en": "“Here?",
+"ja": "「ここ？」",
+"ko": "“여기요?"
+},
+"\"可这周围一栋房子都没有啊。": {
+"en": "“But there is not a single house around here.",
+"ja": "「でも、この辺に家なんて一軒もないですよ。」",
+"ko": "“그런데 여기 주변엔 집이 하나도 없는데요."
+},
+"爱娜（捂住我的嘴，挪开一块石头）": {
+"en": "Aina (covers my mouth and shifts a rock aside)",
+"ja": "アイナ（俺の口を塞いで、石を一つどかす）",
+"ko": "아이나(내 입을 막고 돌 하나를 옆으로 치우며)"
+},
+"\"嘘。": {
+"en": "“Shh.",
+"ja": "「しっ。」",
+"ko": "“쉿."
+},
+"石头后面有一个洞。": {
+"en": "Behind the rock is a hole.",
+"ja": "石の後ろに、穴があった。",
+"ko": "돌 뒤에 구멍이 있다."
+},
+"窄窄的，刚好够一个人钻进去。": {
+"en": "Narrow — just wide enough for one person to squeeze through.",
+"ja": "細くて、やっと一人が通れるくらい。",
+"ko": "좁아서 겨우 한 사람이 지나갈 정도다."
+},
+"钻过去，洞忽然宽了。": {
+"en": "We squeeze through, and the passage suddenly opens up.",
+"ja": "くぐり抜けると、穴は急に広くなった。",
+"ko": "기어 들어가니 구멍이 갑자기 넓어졌다."
+},
+"再往里走，是一条很长的小道。": {
+"en": "Farther in, a long narrow path.",
+"ja": "さらに奥へ進むと、長い小道が続いている。",
+"ko": "더 안으로 들어가니 긴 좁은 길이 이어진다."
+},
+"然后，是一扇石门。": {
+"en": "And then, a stone door.",
+"ja": "そして、石の扉。",
+"ko": "그리고 돌문."
+},
+"我们一起推。": {
+"en": "We push together.",
+"ja": "二人で一緒に押す。",
+"ko": "우리는 함께 밀었다."
+},
+"门开了。": {
+"en": "The door opens.",
+"ja": "扉が開いた。",
+"ko": "문이 열렸다."
+},
+"里面堆满了储物箱。": {
+"en": "Inside, the place is packed with storage chests.",
+"ja": "中は、収納箱でいっぱいだった。",
+"ko": "안은 수납 상자로 가득하다."
+},
+"一箱一箱，整齐地码着。": {
+"en": "Box after box, stacked in neat rows.",
+"ja": "箱が一つまた一つと、きちんと積み上げられている。",
+"ko": "상자가 하나하나 가지런히 쌓여 있다."
+},
+"最里面，有个短发少女。": {
+"en": "At the very back, a girl with short hair.",
+"ja": "一番奥に、ショートヘアの少女がいた。",
+"ko": "맨 안쪽에 단발머리 소녀가 있다."
+},
+"她双手按在地上，一个魔法阵亮着。": {
+"en": "Both hands pressed to the ground, a magic circle glowing.",
+"ja": "両手を地面に押し当てて、魔法陣が光っている。",
+"ko": "두 손을 땅에 짚고, 마법진이 빛나고 있다."
+},
+"但是声音太响了。": {
+"en": "But the noise is far too loud.",
+"ja": "でも、音が大きすぎる。",
+"ko": "하지만 소리가 너무 크다."
+},
+"魔法阵发出刺耳的轰鸣，我们根本靠近不了。": {
+"en": "The magic circle screeches, and we cannot get anywhere near it.",
+"ja": "魔法陣が耳障りな轟音を立てて、とても近づけない。",
+"ko": "마법진이 귀를 찢는 듯한 굉음을 내서 도저히 다가갈 수 없다."
+},
+"爱娜（喊）": {
+"en": "Aina (shouts)",
+"ja": "アイナ（叫んで）",
+"ko": "아이나(외치며)"
+},
+"\"埃莉——！": {
+"en": "“Ellie—!”",
+"ja": "「エリー——！」",
+"ko": "“엘리—!”"
+},
+"她没有反应。": {
+"en": "No reaction.",
+"ja": "反応がない。",
+"ko": "반응이 없다."
+},
+"像是听不见。": {
+"en": "As if she cannot hear.",
+"ja": "聞こえていないみたいだ。",
+"ko": "들리지 않는 모양이다."
+},
+"\"她听不到吧。": {
+"en": "“She cannot hear us, can she?",
+"ja": "「聞こえてないみたいだね。」",
+"ko": "“안 들리는 모양이네요."
+},
+"\"……先等等。": {
+"en": "“…Let us wait a bit.",
+"ja": "「……ちょっと待とう。」",
+"ko": "“…일단 기다려 보자."
+},
+"我本来打算去门口等。": {
+"en": "I was going to wait over by the entrance.",
+"ja": "俺は入口のほうで待とうと思っていた。",
+"ko": "나는 입구 쪽에서 기다리려고 했었다."
+},
+"然后，魔法阵的声音，突然停了。": {
+"en": "Then the sound of the magic circle abruptly stops.",
+"ja": "その時、魔法陣の音が急に止んだ。",
+"ko": "그때 마법진 소리가 갑자기 멈췄다."
+},
+"我转过头。": {
+"en": "I turn my head.",
+"ja": "振り向く。",
+"ko": "고개를 돌린다."
+},
+"她就在我面前。": {
+"en": "She is right in front of me.",
+"ja": "彼女は、すぐ目の前にいた。",
+"ko": "그녀가 바로 눈앞에 있었다."
+},
+"一句话都没说。": {
+"en": "Not a single word.",
+"ja": "何も言わない。",
+"ko": "아무 말도 하지 않는다."
+},
+"只是很好奇地看着我。": {
+"en": "Only staring at me, full of curiosity.",
+"ja": "ただ、ものすごく興味深そうに俺を見ている。",
+"ko": "그저 아주 신기한 듯 나를 바라볼 뿐."
+},
+"个头很小，比我矮一个头。": {
+"en": "She is tiny — a full head shorter than me.",
+"ja": "背が低くて、俺より頭一つ分小さい。",
+"ko": "키가 작아서 나보다 머리 하나만큼 작다."
+},
+"她上上下下打量我。": {
+"en": "She looks me up and down.",
+"ja": "彼女は俺を上から下までじろじろ見る。",
+"ko": "그녀가 나를 위아래로 훑어본다."
+},
+"抓住我的衣服。": {
+"en": "Grabs my clothes.",
+"ja": "俺の服を掴んだ。",
+"ko": "내 옷을 붙잡는다."
+},
+"抱住我。": {
+"en": "Hugs me.",
+"ja": "抱きついてきた。",
+"ko": "나를 끌어안는다."
+},
+"把脸埋进我身上，使劲地闻。": {
+"en": "Buries her face in me and sniffs hard.",
+"ja": "顔を俺に埋めて、思いきり匂いを嗅いでくる。",
+"ko": "얼굴을 내 몸에 파묻고 세게 냄새를 맡는다."
+},
+"（等等等等——）": {
+"en": "(Wait, wait, wait—)",
+"ja": "（ちょっと待って待って——）",
+"ko": "(잠깐만 잠깐만—)"
+},
+"（我、我是男的啊！": {
+"en": "(I— I am a guy!)",
+"ja": "（お、俺は男だぞ！）",
+"ko": "(나, 나는 남자라고!)"
+},
+"（我现在好像不是男的了。": {
+"en": "(I do not think I am a guy anymore.)",
+"ja": "（今の俺、男じゃないっぽい。）",
+"ko": "(지금 나, 남자가 아닌 것 같아."
+},
+"（我从昨天晚上到现在，一次厕所都没上过。": {
+"en": "(Since last night, I have not gone to the toilet once.)",
+"ja": "（昨夜から今まで、一度もトイレに行ってない。）",
+"ko": "(어젯밤부터 지금까지 화장실을 한 번도 안 갔어."
+},
+"（我也一次都没有——）": {
+"en": "(I have not, not even once—)",
+"ja": "（っていうか一度も——）",
+"ko": "(그것도 한 번도—)"
+},
+"（完了。": {
+"en": "(I am finished.)",
+"ja": "（やばい。）",
+"ko": "(망했다."
+},
+"（好尴尬。": {
+"en": "(This is so awkward.)",
+"ja": "（恥ずかしすぎる。）",
+"ko": "(너무 민망해."
+},
+"她的头在往下移。": {
+"en": "Her head is moving lower.",
+"ja": "彼女の頭が、下へ下へと動いていく。",
+"ko": "그녀의 머리가 아래로 내려간다."
+},
+"从肩膀，到胸口，到腰——": {
+"en": "From my shoulder, to my chest, to my waist—",
+"ja": "肩から、胸へ、腰へ——",
+"ko": "어깨에서, 가슴으로, 허리로—"
+},
+"停在了我的腹部。": {
+"en": "And stops at my belly.",
+"ja": "そして、俺の腹部で止まった。",
+"ko": "그리고 내 배에서 멈췄다."
+},
+"（停！": {
+"en": "(Stop!)",
+"ja": "（止まれ！）",
+"ko": "(멈춰!)"
+},
+"停！": {
+"en": "Stop!",
+"ja": "「やめて！」",
+"ko": "그만해!"
+},
+"别闻了！": {
+"en": "Stop sniffing me!",
+"ja": "「匂いを嗅ぐのやめて！」",
+"ko": "냄새 맡지 마!"
+},
+"埃莉（抬头）": {
+"en": "Ellie (looks up)",
+"ja": "エリー（顔を上げて）",
+"ko": "엘리(고개를 들며)"
+},
+"\"你这个人很眼熟啊！": {
+"en": "“You look really familiar!",
+"ja": "「あんた、すごく見覚えある！」",
+"ko": "“너, 엄청 낯익어!"
+},
+"\"虽然我不知道你是谁——\"": {
+"en": "“I do not know who you are, but—”",
+"ja": "「誰だかは分かんないけど——」",
+"ko": "“누군지는 모르겠는데—”"
+},
+"\"但你怎么会在我这儿？": {
+"en": "“How did you end up here at my place?",
+"ja": "「なんであたしのところにいるの？」",
+"ko": "“근데 왜 내 집에 있는 거야?"
+},
+"还进了我的地盘。": {
+"en": "And you got into my turf, too.",
+"ja": "「しかも、あたしの縄張りに入り込んで。」",
+"ko": "게다가 내 영역에 들어와 있고."
+},
+"\"还有你后面那个人，又是谁？": {
+"en": "“And that person behind you — who is that?",
+"ja": "「それに、あんたの後ろにいる人、誰？」",
+"ko": "“그리고 네 뒤에 있는 사람은 또 누구야?"
+},
+"爱娜（这时才出现，尴尬地笑）": {
+"en": "Aina (only now appearing, laughing awkwardly)",
+"ja": "アイナ（ここでようやく姿を見せて、気まずそうに笑う）",
+"ko": "아이나(이제야 모습을 드러내며 어색하게 웃으며)"
+},
+"\"好久不见了，埃莉。": {
+"en": "“It has been a while, Ellie.",
+"ja": "「久しぶりね、エリー。」",
+"ko": "“오랜만이야, 엘리."
+},
+"埃莉看见了她。": {
+"en": "Ellie sees her.",
+"ja": "エリーは彼女に気づいた。",
+"ko": "엘리가 그녀를 봤다."
+},
+"然后，移开了视线。": {
+"en": "And then looks away.",
+"ja": "それから、目を逸らした。",
+"ko": "그러고는 시선을 피했다."
+},
+"一个字都没有回。": {
+"en": "Not one word in reply.",
+"ja": "一言も返さない。",
+"ko": "한마디도 하지 않는다."
+},
+"她抓起我的手。": {
+"en": "She grabs my hand.",
+"ja": "彼女は俺の手を掴んだ。",
+"ko": "그녀가 내 손을 붙잡았다."
+},
+"\"好吧。": {
+"en": "“All right.",
+"ja": "「いいよ。」",
+"ko": "“좋아."
+},
+"\"既然来了，你就是我的客人了。": {
+"en": "“Since you are here, you are my guest.",
+"ja": "「来ちゃったからには、あんたはあたしのお客さん。」",
+"ko": "“이왕 왔으니까, 넌 내 손님이야."
+},
+"\"来吧，里面坐。": {
+"en": "“Come on in, have a seat.",
+"ja": "「さあ、中に入って座って。」",
+"ko": "“자, 들어와서 앉아."
+},
+"\"不用了，真的不用——\"": {
+"en": "“No, really, that is not necessary—”",
+"ja": "「いえ、本当にいいですから——」",
+"ko": "“아뇨, 정말 괜찮아요—”"
+},
+"她的力气大得吓人。": {
+"en": "Her strength is terrifying.",
+"ja": "彼女の力は、恐ろしいほど強い。",
+"ko": "그녀의 힘은 무서울 정도로 세다."
+},
+"我被她一把拽了进去。": {
+"en": "She yanks me inside in one pull.",
+"ja": "俺は一気に引っ張り込まれた。",
+"ko": "나는 단번에 끌려 들어갔다."
+},
+"门在我身后关上。": {
+"en": "The door shuts behind me.",
+"ja": "扉が俺の背中で閉まった。",
+"ko": "문이 내 등 뒤에서 닫혔다."
+},
+"爱娜被挡在门外。": {
+"en": "Aina is left outside.",
+"ja": "アイナは外に締め出された。",
+"ko": "아이나는 문밖에 남겨졌다."
+},
+"（爱娜？": {
+"en": "(Aina?)",
+"ja": "（アイナ？）",
+"ko": "(아이나?)"
+},
+"（等一下，她还在外面——）": {
+"en": "(Wait, she is still outside—)",
+"ja": "（待って、彼女まだ外に——）",
+"ko": "(잠깐, 그녀 아직 밖에—)"
+},
+"埃莉把我按在椅子上，直直地盯着我。": {
+"en": "Ellie presses me into a chair and stares straight at me.",
+"ja": "エリーは俺を椅子に押し込んで、じっと見つめてくる。",
+"ko": "엘리는 나를 의자에 눌러앉히고 똑바로 노려본다."
+},
+"\"你就是爱娜的朋友吗？": {
+"en": "“So you are Aina's friend?",
+"ja": "「あんたがアイナの友達？」",
+"ko": "“네가 아이나의 친구야?"
+},
+"\"可是你为什么不让爱娜进来？": {
+"en": "“But why will you not let Aina in?",
+"ja": "「でも、なんでアイナを入れないんですか？」",
+"ko": "“그런데 왜 아이나를 안 들여보내요?"
+},
+"\"我根本就没有那样的朋友。": {
+"en": "“I do not have any friend like that.",
+"ja": "「あたし、そんな友達なんていないもん。」",
+"ko": "“나, 그런 친구 없어."
+},
+"\"不过你来了——\"": {
+"en": "“But now that you are here—”",
+"ja": "「でも、あんたが来たから——」",
+"ko": "“그런데 네가 왔으니까—”"
+},
+"\"你不就是我最好的朋友了吗？": {
+"en": "“You are my best friend now, are you not?",
+"ja": "「あんたは、あたしの一番の友達でしょ？」",
+"ko": "“넌 내 제일 친한 친구잖아?"
+},
+"她凑近，抓住我的双手。": {
+"en": "She leans in and takes both my hands.",
+"ja": "彼女は身を寄せて、俺の両手を握った。",
+"ko": "그녀가 다가와 내 두 손을 잡았다."
+},
+"\"我们是最好的朋友对吧？": {
+"en": "“We are best friends, right?",
+"ja": "「あたしたち、一番の友達だよね？」",
+"ko": "“우리 제일 친한 친구지?"
+},
+"\"对吧？": {
+"en": "“Right?",
+"ja": "「ね？」",
+"ko": "“그치?"
+},
+"阿葵（被吓到）": {
+"en": "Akui (startled)",
+"ja": "アークイ（びくついて）",
+"ko": "아쿠이(겁먹으며)"
+},
+"\"呃……是的。": {
+"en": "“Uh… yes.",
+"ja": "「えっ……はい。」",
+"ko": "“어… 네."
+},
+"她拽着我，把我推到餐桌边。": {
+"en": "She drags me to the dining table.",
+"ja": "彼女は俺を引っ張って、食卓のそばへ連れて行った。",
+"ko": "그녀는 나를 끌어당겨 식탁 옆으로 데려갔다."
+},
+"桌上摆着一碗东西。": {
+"en": "A bowl of something sits on the table.",
+"ja": "テーブルの上に、何かの入った器が置いてある。",
+"ko": "탁자 위에 뭔가 담긴 그릇이 놓여 있다."
+},
+"（我已经吃饱了。": {
+"en": "(I am already full.)",
+"ja": "（もう腹いっぱいだ。）",
+"ko": "(이미 배불러."
+},
+"（早上爱娜给了很多食物。": {
+"en": "(Aina gave me plenty of food this morning.)",
+"ja": "（朝、アイナがたくさん食べ物をくれた。）",
+"ko": "(아침에 아이나가 먹을 걸 많이 줬어."
+},
+"（可是爱娜现在还在门外……）": {
+"en": "(But Aina is still outside the door…)",
+"ja": "（でもアイナはまだ扉の外に……）",
+"ko": "(그런데 아이나는 아직 문밖에…)"
+},
+"（她怎么了？": {
+"en": "(What happened to her?)",
+"ja": "（彼女、どうしたんだろう？）",
+"ko": "(그녀에게 무슨 일이지?)"
+},
+"（难道也被抓起来了？": {
+"en": "(Did she get caught too?)",
+"ja": "（まさか、彼女も捕まってる？）",
+"ko": "(설마 그녀도 잡힌 건가?)"
+},
+"这个屋子四处都是泥浆。": {
+"en": "The whole room is covered in mud.",
+"ja": "この部屋は、どこも泥だらけだ。",
+"ko": "이 방은 사방이 진흙투성이다."
+},
+"像是刚挖好没多久。": {
+"en": "Like it was dug out not long ago.",
+"ja": "掘られてから、まだあまり時間が経ってないみたいだ。",
+"ko": "파낸 지 얼마 안 된 것 같다."
+},
+"（埃莉为什么这么讨厌爱娜？": {
+"en": "(Why does Ellie hate Aina so much?)",
+"ja": "（なんでエリーは、こんなにアイナを嫌ってるんだ？）",
+"ko": "(엘리는 왜 이렇게 아이나를 싫어하지?)"
+},
+"（是爱娜做错了什么吗？": {
+"en": "(Did Aina do something wrong?)",
+"ja": "（アイナが何かしたのか？）",
+"ko": "(아이나가 뭔가 잘못한 건가?)"
+},
+"（心跳得好快。": {
+"en": "(My heart is pounding.)",
+"ja": "（心臓が、すごく速い。）",
+"ko": "(심장이 너무 빨리 뛴다."
+},
+"她递给我一把勺子。": {
+"en": "She hands me a spoon.",
+"ja": "彼女は俺にスプーンを渡した。",
+"ko": "그녀가 나에게 숟가락을 건넸다."
+},
+"指了指那碗。": {
+"en": "Then points at the bowl.",
+"ja": "そして、その器を指さした。",
+"ko": "그리고 그 그릇을 가리켰다."
+},
+"碗里全是虫子。": {
+"en": "The bowl is full of bugs.",
+"ja": "器の中は、虫だらけだった。",
+"ko": "그릇 안은 벌레투성이다."
+},
+"活的。": {
+"en": "Alive.",
+"ja": "生きている。",
+"ko": "살아 있다."
+},
+"在爬。": {
+"en": "Crawling.",
+"ja": "這っている。",
+"ko": "기어 다니고 있다."
+},
+"在跳。": {
+"en": "Jumping.",
+"ja": "跳ねている。",
+"ko": "튀어 오르고 있다."
+},
+"\"这个我就不吃了。": {
+"en": "“I will pass on this one.",
+"ja": "「これはちょっと、遠慮しておきます。」",
+"ko": "“이건 사양할게요."
+},
+"\"我来的时候吃了很多东西，实在吃不下，抱歉啊。": {
+"en": "“I ate a lot on the way here. I really cannot manage another bite. Sorry.”",
+"ja": "「来る途中でたくさん食べたので、本当にもう入らないんです。すみません。」",
+"ko": "“오는 길에 많이 먹어서 정말 더 못 먹겠어요. 죄송해요."
+},
+"第一眼看翅膀。": {
+"en": "First look: the wings.",
+"ja": "まず目に入るのが、翼。",
+"ko": "첫눈에 들어오는 건 날개."
+},
+"第二眼看爪子。": {
+"en": "Second look: the claws.",
+"ja": "次に目に入るのが、爪。",
+"ko": "두 번째는 발톱."
+},
+"第三眼看我。": {
+"en": "Third look: me.",
+"ja": "三度目は、あたしを見る。",
+"ko": "세 번째는 나를 본다."
+},
+"（在异世界，我是乡巴佬。": {
+"en": "（In this other world, I'm the hayseed.",
+"ja": "（異世界じゃ、あたしが田舎者だ。",
+"ko": "（이세계에서는 내가 촌놈이다."
+},
+"（在主世界，我身边这位是珍稀动物。": {
+"en": "（In the main world, the one beside me is the rare beast.",
+"ja": "（もとの世界じゃ、隣にいるこの子が珍獣だ。",
+"ko": "（원래 세계에서는 옆에 있는 이 녀석이 희귀동물이다."
+},
+"世界真公平。": {
+"en": "The world is fair after all.",
+"ja": "世界は、公平だ。",
+"ko": "세상은 참 공평하다."
+},
+"开店第一个星期，亏了。": {
+"en": "First week of the shop: a loss.",
+"ja": "店を開けて一週間、赤字。",
+"ko": "가게를 연 첫 주, 적자."
+},
+"第二个星期，勉强平。": {
+"en": "Second week: barely broke even.",
+"ja": "二週間目、ぎりぎりトントン。",
+"ko": "둘째 주, 겨우 본전."
+},
+"库丝（站在收银台上，翅膀张着）": {
+"en": "Kusu (standing on the counter, wings spread)",
+"ja": "クース（レジ台の上に立ち、翼を広げたまま）",
+"ko": "쿠스 (계산대 위에 올라가 날개를 편 채)"
+},
+"\"客人进来的时候，我飞一圈！": {
+"en": "\"When a customer comes in, I'll do a lap!",
+"ja": "\"お客さんが入ってきたら、あたし一回飛んでみせる！",
+"ko": "\"손님이 들어오면 내가 한 바퀴 날아볼게!"
+},
+"他们会高兴！": {
+"en": "They'll be happy!",
+"ja": "みんな喜ぶよ！",
+"ko": "손님들이 좋아할 거야!"
+},
+"第二天，客人真的多了。": {
+"en": "The next day, there really were more customers.",
+"ja": "翌日、本当にお客さんが増えた。",
+"ko": "다음 날, 손님이 정말 늘었다."
+},
+"（这算……异世界版网红店？": {
+"en": "（Is this... a viral shop, otherworld edition?",
+"ja": "（これって……異世界版の流行り店ってやつ？",
+"ko": "（이게…… 이세계판 핫플이라는 건가?"
+},
+"（我上辈子写文案写了十年，没想过解决方案是长翅膀。": {
+"en": "（I wrote ad copy for ten years in my last life. Never guessed the answer was wings.",
+"ja": "（前世でコピーを十年書いてきたけど、答えが翼だとは思わなかった。",
+"ko": "（전생에 카피를 십 년 썼지만, 해결책이 날개일 줄은 몰랐다."
+},
+"第四个星期，琳雅来了。": {
+"en": "The fourth week, Linya came.",
+"ja": "四週間目、リンヤが来た。",
+"ko": "넷째 주, 린야가 왔다."
+},
+"她伤好了，不肯待在森林里白吃。": {
+"en": "Her wounds had closed, and she wouldn't stay in the forest eating for free.",
+"ja": "傷は治った。森でただ飯を食うのは嫌だと、彼女は言い張った。",
+"ko": "상처가 다 나은 뒤, 그녀는 숲에서 공짜로 먹고살기를 거부했다."
+},
+"琳雅（很小声）": {
+"en": "Linya (barely a whisper)",
+"ja": "リンヤ（ほとんど聞こえない声）",
+"ko": "린야 (아주 작은 목소리)"
+},
+"\"欢迎……光临。": {
+"en": "\"Wel...come.",
+"ja": "\"いらっ……しゃいませ。",
+"ko": "\"어서…… 오세요."
+},
+"阿葵（在她身后）": {
+"en": "Akui (behind her)",
+"ja": "アークイ（彼女の後ろで）",
+"ko": "아쿠이 (그녀 뒤에서)"
+},
+"\"声音再大一点。": {
+"en": "\"A little louder.",
+"ja": "\"もう少し大きな声で。",
+"ko": "\"조금만 더 크게."
+},
+"琳雅（深吸一口气）": {
+"en": "Linya (draws a deep breath)",
+"ja": "リンヤ（大きく息を吸って）",
+"ko": "린야 (깊게 숨을 들이쉬고)"
+},
+"\"欢迎光临！": {
+"en": "\"Welcome!",
+"ja": "\"いらっしゃいませ！",
+"ko": "\"어서 오세요!"
+},
+"月底结账。": {
+"en": "End of the month. Time to settle the books.",
+"ja": "月末、帳簿を締める。",
+"ko": "월말 결산."
+},
+"我把账本翻来覆去看了三遍。": {
+"en": "I went through the ledger three times, front to back.",
+"ja": "帳簿を裏返したり戻したり、三度読み直した。",
+"ko": "나는 장부를 뒤집었다 펼쳤다 세 번이나 훑었다."
+},
+"\"库丝。": {
+"en": "\"Kusu.",
+"ja": "\"クース。",
+"ko": "\"쿠스."
+},
+"我们赚了。": {
+"en": "We turned a profit.",
+"ja": "黒字だ。",
+"ko": "우리 벌었어."
+},
+"房租有着落了。": {
+"en": "The rent is covered.",
+"ja": "家賃のめどが立った。",
+"ko": "월세 걱정은 없어졌다."
+},
+"库丝（很小声）": {
+"en": "Kusu (barely a whisper)",
+"ja": "クース（ほとんど聞こえない声）",
+"ko": "쿠스 (아주 작은 목소리)"
+},
+"我这样……可以吗。": {
+"en": "Is it... okay for me to be like this?",
+"ja": "あたし、こんなんで……いいのかな。",
+"ko": "내가 이래도…… 괜찮은 걸까."
+},
+"阿葵（没听懂）": {
+"en": "Akui (not following)",
+"ja": "アークイ（話が見えない）",
+"ko": "아쿠이 (못 알아듣고)"
+},
+"\"哪样？": {
+"en": "\"Like what?",
+"ja": "\"どんなふうに？",
+"ko": "\"어떻게?"
+},
+"库丝（低着头，爪子在柜台上划）": {
+"en": "Kusu (head down, a claw tracing the counter)",
+"ja": "クース（うつむいて、爪でカウンターを引っかいている）",
+"ko": "쿠스 (고개를 숙인 채 발톱으로 카운터를 긁으며)"
+},
+"\"我这样的人。": {
+"en": "\"Someone like me.",
+"ja": "\"あたしみたいな奴が。",
+"ko": "\"나 같은 게."
+},
+"\"站在人的店里，卖人的东西，收人的钱。": {
+"en": "\"Standing in a human's shop, selling human goods, taking human money.",
+"ja": "\"人間の店に立って、人間の品を売って、人間の金を受け取って。",
+"ko": "\"인간 가게에 서서, 인간 물건을 팔고, 인간 돈을 받으면서."
+},
+"\"……可以吗。": {
+"en": "\"...Is that allowed?",
+"ja": "\"……いいのかな。",
+"ko": "\"……괜찮은 걸까."
+},
+"\"你今天卖出去四十三瓶水。": {
+"en": "\"You sold forty-three bottles of water today.",
+"ja": "\"今日、水を四十三本売ったろう。",
+"ko": "\"오늘 물 마흔세 병이나 팔았어."
+},
+"\"你比我会卖。": {
+"en": "\"You sell better than I do.",
+"ja": "\"あたしより、売るのが上手い。",
+"ko": "\"너는 나보다 잘 팔아."
+},
+"这就够了。": {
+"en": "That's enough.",
+"ja": "それで十分だ。",
+"ko": "그거면 충분해."
+},
+"库丝（背对着）": {
+"en": "Kusu (her back to me)",
+"ja": "クース（背を向けたまま）",
+"ko": "쿠스 (등을 돌린 채)"
+},
+"\"……那我明天早点来。": {
+"en": "\"...Then I'll come in early tomorrow.",
+"ja": "\"……じゃあ、明日は早く来る。",
+"ko": "\"……그럼 내일은 일찍 올게."
+},
+"后来，我们把店买了下来，又雇了两个店员。": {
+"en": "Later we bought the shop for good, and hired two more clerks.",
+"ja": "それから店ごと買い取って、店員を二人雇った。",
+"ko": "나중에 우리는 가게를 아예 사들였고, 점원 둘을 더 들였다."
+},
+"库丝成了店长。": {
+"en": "Kusu became the shopkeeper.",
+"ja": "クースは店長になった。",
+"ko": "쿠스는 점장이 되었다."
+},
+"她管账管得比我还细。": {
+"en": "She kept the books more carefully than I did.",
+"ja": "帳簿の付け方は、あたしよりずっと細かい。",
+"ko": "그녀는 나보다 꼼꼼하게 장부를 챙겼다."
+},
+"阿葵（看着招牌，感慨）": {
+"en": "Akui (looking up at the sign, wistful)",
+"ja": "アークイ（看板を見上げ、しみじみと）",
+"ko": "아쿠이 (간판을 올려다보며 감회에 젖어)"
+},
+"要是哪天我不回来了，这店就归你。": {
+"en": "If one day I don't come back, this shop is yours.",
+"ja": "いつかあたしが戻らなくなったら、この店はお前のものだ。",
+"ko": "내가 언젠가 안 돌아오면, 이 가게는 네 거다."
+},
+"库丝（立刻）": {
+"en": "Kusu (instantly)",
+"ja": "クース（即座に）",
+"ko": "쿠스 (즉시)"
+},
+"因为你会回来。": {
+"en": "Because you'll come back.",
+"ja": "だって、お前は帰ってくるから。",
+"ko": "왜냐면 너는 돌아올 거니까."
+},
+"\"你要是不回来，我就飞去找你。": {
+"en": "\"If you don't come back, I'll fly out and find you.",
+"ja": "\"もし帰ってこなかったら、あたしが飛んで迎えに行く。",
+"ko": "\"안 돌아오면, 내가 날아가서 찾을 거야."
+},
+"\"我飞得很快的。": {
+"en": "\"I fly fast.",
+"ja": "\"あたし、飛ぶのは速いんだよ。",
+"ko": "\"나 꽤 빨리 날아."
+},
+"（我没敢告诉她，我去的地方，翅膀不一定飞得到。": {
+"en": "（I didn't dare tell her that where I'm going, wings might not be enough.",
+"ja": "（言えなかった。あたしの行く場所へは、翼では届かないかもしれないと。",
+"ko": "（차마 말하지 못했다. 내가 가는 곳에는 날개로도 닿지 못할지 모른다고."
+},
+"场景 13｜学院广场 · 数字没有跳": {
+"en": "Scene 13｜Academy Plaza · The Number Didn't Jump",
+"ja": "シーン 13｜学院広場 · 数字は跳ねなかった",
+"ko": "장면 13｜아카데미 광장 · 숫자는 뛰지 않았다"
+},
+"区域：诺兰德帝国 · 王城学院广场": {
+"en": "Region: Noland Empire · Royal Academy Plaza",
+"ja": "地域：ノーランド帝国 · 王城学院広場",
+"ko": "지역: 노란드 제국 · 왕성 아카데미 광장"
+},
+"出场：阿葵、导师、蕾雅思、学生甲、学生乙、新生群": {
+"en": "Cast: Akui, Instructor, Leiyasi, Student A, Student B, new students",
+"ja": "登場：アークイ、導師、レイヤス、学生A、学生B、新入生たち",
+"ko": "등장: 아쿠이, 지도교사, 레이야시, 학생 A, 학생 B, 신입생들"
+},
+"情境：魔力测试。": {
+"en": "Setup: The magic test.",
+"ja": "状況：魔力測定。",
+"ko": "상황: 마력 측정."
+},
+"测试那天，广场上挤满了人。": {
+"en": "On the day of the test, the plaza was packed.",
+"ja": "測定の日、広場は人で埋まっていた。",
+"ko": "측정 당일, 광장은 사람들로 빽빽했다."
+},
+"人类、耳朵尖的、有尾巴的、皮肤是石头颜色的。": {
+"en": "Humans, pointed ears, tails, skin the color of stone.",
+"ja": "人間、耳の尖った者、尻尾のある者、肌が石の色をした者。",
+"ko": "인간, 귀가 뾰족한 자, 꼬리 달린 자, 피부가 돌 색인 자."
+},
+"导师（站在台阶上，声音很稳）": {
+"en": "Instructor (on the steps, voice steady)",
+"ja": "導師（階段の上で、落ち着いた声）",
+"ko": "지도교사 (계단 위에서, 단단한 목소리로)"
+},
+"\"这座学院，是米勒皇帝一世与古神拉威尔一同建起来的。": {
+"en": "\"This academy was raised by Emperor Miller the First and the ancient god Ravell, together.",
+"ja": "\"この学院は、ミラー皇帝一世と古神ラヴェルが共に築いたものだ。",
+"ko": "\"이 아카데미는 밀러 황제 1세와 고신 라벨이 함께 세운 것이다."
+},
+"\"广场上那把剑，就是证明。": {
+"en": "\"The sword in this plaza is the proof.",
+"ja": "\"広場に立つあの剣が、その証だ。",
+"ko": "\"광장에 있는 저 검이 증거다."
+},
+"广场正中立着一把剑。": {
+"en": "A sword stood in the exact center of the plaza.",
+"ja": "広場の真ん中に、剣が一本立っていた。",
+"ko": "광장 한복판에 검 한 자루가 서 있었다."
+},
+"很大。": {
+"en": "Enormous.",
+"ja": "とにかく、大きい。",
+"ko": "무척 컸다."
+},
+"大到不像是给人用的。": {
+"en": "So big it didn't look made for human hands.",
+"ja": "人間が使うものには見えない大きさだ。",
+"ko": "사람이 쓸 물건 같지 않을 만큼 컸다."
+},
+"然后是红衣服。": {
+"en": "Then came the red clothes.",
+"ja": "次に、赤い服。",
+"ko": "그다음은 붉은 옷."
+},
+"她一上台，广场上的声音就低了一格。": {
+"en": "The moment she took the platform, the plaza's noise dropped a step.",
+"ja": "彼女が壇に上がった途端、広場のざわめきが一段下がった。",
+"ko": "그녀가 단상에 오르자 광장의 소리가 한 단 낮아졌다."
+},
+"\"第一次测试，按魔力值分班分组。": {
+"en": "\"For the first test, you are sorted into classes and squads by magic value.",
+"ja": "\"最初の測定で、魔力値によってクラスと組を分ける。",
+"ko": "\"첫 측정으로 마력 수치에 따라 반과 조를 나눈다."
+},
+"\"之后每隔一段时间，还有一次考核。": {
+"en": "\"After that, an assessment comes at fixed intervals.",
+"ja": "\"その後も、一定の期間ごとに審査がある。",
+"ko": "\"그 뒤로 일정한 간격마다 평가가 있다."
+},
+"\"考核不过——\"": {
+"en": "\"Fail the assessment—\"",
+"ja": "\"審査に落ちれば——\"",
+"ko": "\"평가를 통과하지 못하면——\""
+},
+"（她扫了一圈）": {
+"en": "（She swept the crowd once.）",
+"ja": "（彼女は、ぐるりと見回した。）",
+"ko": "（그녀가 한 바퀴 둘러보았다.）"
+},
+"\"没收学籍。": {
+"en": "\"Your enrollment is taken away.",
+"ja": "\"学籍は没収。",
+"ko": "\"학적은 몰수."
+},
+"没收证书。": {
+"en": "Your certificate is taken away.",
+"ja": "証明書も、没収。",
+"ko": "증명서도 몰수."
+},
+"从哪儿来，回哪儿去。": {
+"en": "Back to wherever you came from.",
+"ja": "来たところへ、帰れ。",
+"ko": "온 데로 돌아가라."
+},
+"广场上安静了两秒。": {
+"en": "The plaza went quiet for two seconds.",
+"ja": "広場が、二秒静まり返った。",
+"ko": "광장이 두 초간 조용해졌다."
+},
+"然后\"轰\"地炸开。": {
+"en": "Then it burst open with a \"boom\".",
+"ja": "それから、\"わっ\"と沸いた。",
+"ko": "그리고 \"웅\" 하고 터져 나왔다."
+},
+"（我这种连\"线\"在哪儿都不知道的。": {
+"en": "（Someone like me, who doesn't even know where the \"line\" is.",
+"ja": "（\"線\"がどこにあるのかも分からない、あたしみたいな奴が。",
+"ko": "（\"선\"이 어디 있는지도 모르는 나 같은 게."
+},
+"轮到我了。": {
+"en": "Then it was my turn.",
+"ja": "順番が回ってきた。",
+"ko": "내 차례가 왔다."
+},
+"我把手放上去。": {
+"en": "I put my hand on it.",
+"ja": "手を、乗せた。",
+"ko": "손을 얹었다."
+},
+"石头——没亮。": {
+"en": "The stone—didn't light.",
+"ja": "石は——光らなかった。",
+"ko": "돌은—— 빛나지 않았다."
+},
+"一秒。": {
+"en": "One second.",
+"ja": "一秒。",
+"ko": "1초."
+},
+"两秒。": {
+"en": "Two seconds.",
+"ja": "二秒。",
+"ko": "2초."
+},
+"五秒。": {
+"en": "Five seconds.",
+"ja": "五秒。",
+"ko": "5초."
+},
+"数字没有跳。": {
+"en": "The number didn't move.",
+"ja": "数字は、跳ねなかった。",
+"ko": "숫자는 움직이지 않았다."
+},
+"石头一直是黑的，像死了。": {
+"en": "The stone stayed black. Dead.",
+"ja": "石は黒いまま。死んだように。",
+"ko": "돌은 계속 검은색이었다. 죽은 것처럼."
+},
+"导师（皱眉，敲了敲仪器）": {
+"en": "Instructor (frowning, taps the device)",
+"ja": "導師（眉をひそめ、測定器を叩く）",
+"ko": "지도교사 (눈살을 찌푸리며 측정기를 두드리며)"
+},
+"\"……仪器坏了？": {
+"en": "\"...Is the device broken?",
+"ja": "\"……測定器が壊れているのか？",
+"ko": "\"……측정기가 고장 났나?"
+},
+"换一台。": {
+"en": "Swap it out.",
+"ja": "別のを、持ってこい。",
+"ko": "다른 걸로 바꿔라."
+},
+"换了一台。": {
+"en": "They swapped it.",
+"ja": "別のものに、替えた。",
+"ko": "다른 걸로 바꿨다."
+},
+"还是黑的。": {
+"en": "Still black.",
+"ja": "やはり、黒い。",
+"ko": "여전히 검었다."
+},
+"广场上开始有人笑。": {
+"en": "Laughter started somewhere in the plaza.",
+"ja": "広場のあちこちで、笑いが起きた。",
+"ko": "광장 곳곳에서 웃음이 터지기 시작했다."
+},
+"先是零星几声。": {
+"en": "First a few scattered notes.",
+"ja": "まずは、まばらな数声。",
+"ko": "처음엔 드문드문 몇 마디."
+},
+"然后是整片。": {
+"en": "Then all of it.",
+"ja": "それから、一面に。",
+"ko": "그다음엔 온통."
+},
+"学生甲（大声）": {
+"en": "Student A (loudly)",
+"ja": "学生A（大きな声で）",
+"ko": "학생 A (큰 소리로)"
+},
+"\"哟，这哪来的怪胎。": {
+"en": "\"Well, well. Where'd this freak come from?",
+"ja": "\"おや、この気味の悪いのは、どこから来たんだ。",
+"ko": "\"어이, 이 괴물은 어디서 굴러왔지."
+},
+"\"连魔力都没有，还来王城学院？": {
+"en": "\"No magic at all, and you come to the Royal Academy?",
+"ja": "\"魔力もないくせに、王城学院に来るのか？",
+"ko": "\"마력도 없으면서 왕성 아카데미에 온다고?"
+},
+"回家种地去吧！": {
+"en": "Go home and dig dirt!",
+"ja": "さっさと帰って、畑でも耕せ！",
+"ko": "집에 가서 밭이나 갈아라!"
+},
+"（……来了。": {
+"en": "（...Here it comes.",
+"ja": "（……来た。",
+"ko": "（……왔다."
+},
+"这个感觉我熟。": {
+"en": "I know this feeling.",
+"ja": "この感覚は、知っている。",
+"ko": "이 느낌은 안다."
+},
+"（十年前在教室后面，也是这样一圈人。": {
+"en": "（Ten years ago, behind the classroom—the same circle of faces.",
+"ja": "（十年前、教室の後ろでも、同じように人が囲んでいた。",
+"ko": "（십 년 전 교실 뒤에서도, 똑같이 이렇게 둘러쌌다."
+},
+"（连笑的节奏都一样。": {
+"en": "（Even the rhythm of the laughter was the same.",
+"ja": "（笑い方のリズムまで、同じだった。",
+"ko": "（웃음의 리듬까지 똑같았다."
+},
+"我的手在抖。": {
+"en": "My hand was shaking.",
+"ja": "手が、震えていた。",
+"ko": "내 손이 떨리고 있었다."
+},
+"不是怕。": {
+"en": "Not from fear.",
+"ja": "怖いからじゃない。",
+"ko": "무서워서가 아니다."
+},
+"是那种身体自己记住了的反应。": {
+"en": "It was the kind of reaction the body remembers on its own.",
+"ja": "体が勝手に覚えてしまった、あの反応だ。",
+"ko": "몸이 스스로 기억해 버린 그런 반응이다."
+},
+"（抬头。": {
+"en": "（Look up.",
+"ja": "（顔を、上げろ。",
+"ko": "（고개를 들어."
+},
+"阿杰，抬头。": {
+"en": "Ajie, look up.",
+"ja": "アジエ、顔を上げろ。",
+"ko": "아지에, 고개를 들어."
+},
+"（你要是低头，他们就赢了。": {
+"en": "（If you bow your head, they win.",
+"ja": "（うつむいたら、奴らの勝ちだ。",
+"ko": "（고개를 숙이면, 놈들이 이기는 거야."
+},
+"（你这辈子，低过太多次头了。": {
+"en": "（You've bowed your head too many times in this life.",
+"ja": "（お前はこの人生で、何度も何度もうつむいてきた。",
+"ko": "（너는 이 삶에서 너무 많이 고개를 숙여 왔다."
+},
+"阿葵（很平静）": {
+"en": "Akui (very calmly)",
+"ja": "アークイ（ごく落ち着いて）",
+"ko": "아쿠이 (아주 평온하게)"
+},
+"\"有没有魔力，不是你们说了算。": {
+"en": "\"Whether I have magic isn't yours to decide.",
+"ja": "\"魔力があるかどうかは、お前たちが決めることじゃない。",
+"ko": "\"마력이 있는지는 네들이 정할 일이 아니야."
+},
+"\"刚才热身的时候，我的剑你们也看见了。": {
+"en": "\"You all saw my sword during the warm-up.",
+"ja": "\"さっきの準備運動で、あたしの剣も見ただろう。",
+"ko": "\"아까 준비 운동 때, 내 검도 봤잖아."
+},
+"一只手按在我肩上。": {
+"en": "A hand landed on my shoulder.",
+"ja": "肩に、手が置かれた。",
+"ko": "누군가의 손이 어깨에 얹혔다."
+},
+"导师不知道什么时候过来了。": {
+"en": "The Instructor had come over without my noticing.",
+"ja": "いつの間にか、導師がそばに来ていた。",
+"ko": "어느새 지도교사가 다가와 있었다."
+},
+"导师（沉声）": {
+"en": "Instructor (low, heavy voice)",
+"ja": "導師（低い声で）",
+"ko": "지도교사 (무거운 목소리로)"
+},
+"\"都安静。": {
+"en": "\"Quiet, all of you.",
+"ja": "\"静かにしろ。",
+"ko": "\"모두 조용히 해라."
+},
+"嘲笑别人，很光荣？": {
+"en": "Is mocking others something to be proud of?",
+"ja": "人を嘲るのは、そんなに誇らしいことか？",
+"ko": "남을 비웃는 게 그렇게 영광인가?"
+},
+"\"每个人有长有短。": {
+"en": "\"Everyone is long in one thing, short in another.",
+"ja": "\"誰にでも、長所も短所もある。",
+"ko": "\"누구에게나 긴 곳과 짧은 곳이 있다."
+},
+"今天他魔力低，明天你剑术差。": {
+"en": "Today his magic is low; tomorrow your swordsmanship is poor.",
+"ja": "今日は彼の魔力が低い。明日は、お前の剣術が劣る番だ。",
+"ko": "오늘은 그의 마력이 낮고, 내일은 네 검술이 모자랄 것이다."
+},
+"广场一下子静了。": {
+"en": "The plaza went silent at once.",
+"ja": "広場が、すっと静まった。",
+"ko": "광장이 단번에 조용해졌다."
+},
+"静得能听见风吹旗子的声音。": {
+"en": "Quiet enough to hear the wind working the banners.",
+"ja": "旗を風が鳴らす音が、聞こえるほどに。",
+"ko": "깃발을 스치는 바람 소리가 들릴 만큼."
+},
+"导师（转过来，声音软下来）": {
+"en": "Instructor (turns to me, voice softening)",
+"ja": "導師（こちらを向き、声をやわらげて）",
+"ko": "지도교사 (이쪽으로 돌아서며, 목소리를 낮춰)"
+},
+"别往心里去。": {
+"en": "Don't take it to heart.",
+"ja": "気にするな。",
+"ko": "마음에 담아 두지 마라."
+},
+"你的剑，我刚才看着呢。": {
+"en": "Your sword—I was watching it earlier.",
+"ja": "お前の剣、さっき見ていたぞ。",
+"ko": "네 검은, 내가 아까 보고 있었다."
+},
+"阿葵（喉咙有点紧）": {
+"en": "Akui (throat tight)",
+"ja": "アークイ（喉が少し詰まって）",
+"ko": "아쿠이 (목이 조금 조여와서)"
+},
+"\"……谢谢老师。": {
+"en": "\"...Thank you, Teacher.",
+"ja": "\"……ありがとう、先生。",
+"ko": "\"……고맙습니다, 선생님."
+},
+"我低头，把仪器上的手印擦掉。": {
+"en": "I looked down and wiped my handprint off the device.",
+"ja": "うつむいて、測定器についた手の跡を拭った。",
+"ko": "고개를 숙이고, 측정기에 남은 손자국을 닦았다."
+},
+"擦到一半，感觉到几道视线。": {
+"en": "Halfway through, I felt a few gazes on me.",
+"ja": "拭いている途中で、いくつかの視線に気づいた。",
+"ko": "닦다 말고, 몇 갈래 시선이 느껴졌다."
+},
+"（记住了。": {
+"en": "（Noted.",
+"ja": "（覚えた。",
+"ko": "（기억해 두자."
+},
+"这三个人，以后会来找我。": {
+"en": "These three will come looking for me later.",
+"ja": "この三人は、後で必ずあたしを訪ねてくる。",
+"ko": "이 셋은 나중에 나를 찾아올 거다."
+},
+"（……希望他们别太笨。": {
+"en": "（...Hope they're not too stupid.",
+"ja": "（……あまり間抜けじゃないといいけど。",
+"ko": "（……너무 멍청하지 않길."
+},
+"场景 14｜学院图书馆 · 甩在地上的外套": {
+"en": "Scene 14｜Academy Library · The Coat Thrown on the Floor",
+"ja": "シーン 14｜学院図書館 · 床に叩きつけられた外套",
+"ko": "장면 14｜아카데미 도서관 · 바닥에 내던져진 외투"
+},
+"区域：诺兰德帝国 · 王城学院图书馆": {
+"en": "Region: Noland Empire · Royal Academy Library",
+"ja": "地域：ノーランド帝国 · 王城学院図書館",
+"ko": "지역: 노란드 제국 · 왕성 아카데미 도서관"
+},
+"出场：阿葵、贵族学员（右）、贵族学员（左）、围观学生": {
+"en": "Cast: Akui, noble student (right), noble student (left), onlookers",
+"ja": "登場：アークイ、貴族の生徒（右）、貴族の生徒（左）、見物の学生",
+"ko": "등장: 아쿠이, 귀족 학생(오른쪽), 귀족 학생(왼쪽), 구경하는 학생들"
+},
+"情境：被堵在图书馆门口。": {
+"en": "Setup: Cornered at the library entrance.",
+"ja": "状況：図書館の入口で、行く手を塞がれる。",
+"ko": "상황: 도서관 입구에서 길이 막힌다."
+},
+"学院的图书馆有三层。": {
+"en": "The academy library had three floors.",
+"ja": "学院の図書館は、三階建て。",
+"ko": "아카데미 도서관은 3층이었다."
+},
+"书架顶到天花板。": {
+"en": "The shelves went all the way to the ceiling.",
+"ja": "書架は、天井まで届いている。",
+"ko": "책장은 천장까지 닿았다."
+},
+"空气里是纸和灰的味道。": {
+"en": "The air tasted of paper and dust.",
+"ja": "空気は、紙と埃の匂いがした。",
+"ko": "공기에는 종이와 먼지 냄새가 배어 있었다."
+},
+"三个人。": {
+"en": "Three of them.",
+"ja": "三人。",
+"ko": "셋."
+},
+"中间那个走在最后，眼神一直在指挥。": {
+"en": "The middle one walked last, directing everything with her eyes.",
+"ja": "真ん中の一人は最後を歩き、目だけで指図していた。",
+"ko": "가운데의 한 명은 맨 뒤를 걸으며 눈빛으로 지시하고 있었다."
+},
+"左边那个先上来，手指点在我胸口。": {
+"en": "The one on the left stepped up first and jabbed a finger at my chest.",
+"ja": "左の一人が先に来て、指で胸をつついた。",
+"ko": "왼쪽의 한 명이 먼저 다가와 손가락으로 내 가슴을 찔렀다."
+},
+"贵族学员（左）": {
+"en": "Noble Student (Left)",
+"ja": "貴族の生徒（左）",
+"ko": "귀족 학생(왼쪽)"
+},
+"\"你别太自以为是了。": {
+"en": "\"Don't get so full of yourself.",
+"ja": "\"調子に乗るな。",
+"ko": "\"너무 재수 없게 굴지 마."
+},
+"她朝右边抬了抬下巴。": {
+"en": "She tilted her chin toward the right.",
+"ja": "彼女は、右へ顎をしゃくった。",
+"ko": "그녀가 오른쪽으로 턱을 내저었다."
+},
+"右边的女生大步上前，\"啪\"地把外套甩在我脚下。": {
+"en": "The girl on the right strode forward and slapped her coat down at my feet.",
+"ja": "右の女子生徒が大股で進み出て、\"バサッ\"と外套をあたしの足元に叩きつけた。",
+"ko": "오른쪽 여학생이 성큼 다가서더니 \"팍\" 하고 외투를 내 발밑에 던졌다."
+},
+"贵族学员（右）": {
+"en": "Noble Student (Right)",
+"ja": "貴族の生徒（右）",
+"ko": "귀족 학생(오른쪽)"
+},
+"\"新来的。": {
+"en": "\"You're the new one.",
+"ja": "\"新入りのお前か。",
+"ko": "\"새로 온 놈이구나."
+},
+"敢不敢跟我决斗。": {
+"en": "Dare to duel me?",
+"ja": "あたしと、決闘する気はある？",
+"ko": "나랑 결투할 수 있겠어?"
+},
+"\"就你这种小杂种，也有资格进这个学院？": {
+"en": "\"A little mongrel like you—qualified for this academy?",
+"ja": "\"お前みたいな雑種が、この学院に入る資格があると？",
+"ko": "\"너 같은 잡종이 이 아카데미에 들어올 자격이 있다고?"
+},
+"\"一看就是乡巴佬。": {
+"en": "\"One look says it: a hayseed.",
+"ja": "\"見るからに、田舎者だ。",
+"ko": "\"딱 봐도 촌놈이야."
+},
+"滚回去耕地吧。": {
+"en": "Get back to plowing a field.",
+"ja": "帰って、畑でも耕してろ。",
+"ko": "꺼져서 밭이나 갈아."
+},
+"\"小杂种\"三个字一出来，我脑子里\"啪\"地响了一下。": {
+"en": "\"The words \"mongrel\" landed, and something clicked in my head.",
+"ja": "\"\"雑種\"の三文字が耳に入った瞬間、頭の中で\"ピシッ\"と何かが鳴った。",
+"ko": "\"\"잡종\"이라는 말이 떨어지는 순간, 머릿속에서 \"짝\" 소리가 났다."
+},
+"不是生气。": {
+"en": "Not anger.",
+"ja": "怒りじゃない。",
+"ko": "화가 나서가 아니다."
+},
+"是——旧东西翻出来了。": {
+"en": "It was—old things, dug up.",
+"ja": "古いものが、掘り起こされたんだ。",
+"ko": "오래된 것들이—— 파헤쳐진 것이다."
+},
+"教室后面。": {
+"en": "Behind the classroom.",
+"ja": "教室の後ろ。",
+"ko": "교실 뒤편."
+},
+"废弃的课桌。": {
+"en": "Desks left to rot.",
+"ja": "捨てられた机。",
+"ko": "버려진 책상."
+},
+"一个女生的校服领子被扯开。": {
+"en": "A girl's uniform collar, torn open.",
+"ja": "女子の制服の襟が、引き裂かれていた。",
+"ko": "여학생의 교복 깃이 뜯겨 있었다."
+},
+"（那时候我也在抖。": {
+"en": "（I was shaking then, too.",
+"ja": "（あの時も、あたしは震えていた。",
+"ko": "（그때도 나는 떨고 있었다."
+},
+"抖得比现在厉害。": {
+"en": "Worse than now.",
+"ja": "今より、ずっとひどく。",
+"ko": "지금보다 훨씬 심하게."
+},
+"（我什么都救不了。": {
+"en": "（I couldn't save anything.",
+"ja": "（何ひとつ、救えなかった。",
+"ko": "（나는 아무것도 구하지 못했다."
+},
+"连自己都救不了。": {
+"en": "Not even myself.",
+"ja": "自分さえも。",
+"ko": "나 자신조차."
+},
+"围观学生": {
+"en": "Onlookers",
+"ja": "見物の学生",
+"ko": "구경하는 학생들"
+},
+"\"又有新人了。": {
+"en": "\"Another new one.",
+"ja": "\"また新人か。",
+"ko": "\"또 신입이네."
+},
+"又来了一个沙包。": {
+"en": "Another punching bag.",
+"ja": "また、叩き甲斐のあるのが来た。",
+"ko": "또 샌드백이 하나 왔네."
+},
+"我为什么要在意他们说什么。": {
+"en": "Why should I care what they say?",
+"ja": "なんで奴らの言葉なんか、気にするんだ。",
+"ko": "내가 왜 놈들 말에 신경을 쓰지."
+},
+"（他们连我的名字都不知道。": {
+"en": "（They don't even know my name.",
+"ja": "（奴らは、あたしの名前すら知らない。",
+"ko": "（놈들은 내 이름조차 모른다."
+},
+"阿葵（抬头，声音很稳）": {
+"en": "Akui (head up, voice steady)",
+"ja": "アークイ（顔を上げ、落ち着いた声で）",
+"ko": "아쿠이 (고개를 들고, 단단한 목소리로)"
+},
+"\"我接受。": {
+"en": "\"I accept.",
+"ja": "\"受けてやる。",
+"ko": "\"받아들이겠어."
+},
+"院子在图书馆后面。": {
+"en": "The yard was behind the library.",
+"ja": "庭は、図書館の裏手にあった。",
+"ko": "마당은 도서관 뒤에 있었다."
+},
+"石板的。": {
+"en": "Flagstones.",
+"ja": "石畳だ。",
+"ko": "돌바닥이었다."
+},
+"她的两个朋友帮她穿装备，护腕、护肩、亮得刺眼的外袍。": {
+"en": "Her two friends helped her into her gear: bracers, pauldrons, and a robe so bright it hurt to look at.",
+"ja": "二人の友達が装備を着せてやった。腕当て、肩当て、目が痛いほど白く輝く外衣。",
+"ko": "친구 둘이 그녀의 장비를 채워 주었다. 팔보호대, 어깨보호대, 눈이 아플 만큼 빛나는 겉옷."
+},
+"我从武器架上随便挑了一把。": {
+"en": "I picked one at random from the weapon rack.",
+"ja": "あたしは武器棚から、適当に一本取った。",
+"ko": "나는 무기 선반에서 아무거나 하나 집었다."
+},
+"普通的铁剑。": {
+"en": "A plain iron sword.",
+"ja": "平凡な、鉄の剣。",
+"ko": "평범한 철검."
+},
+"有点沉。": {
+"en": "A bit heavy.",
+"ja": "少し、重い。",
+"ko": "조금 무거웠다."
+},
+"（这三个月，我每天挥的东西，就是这个重量。": {
+"en": "（For three months, this was the weight I'd been swinging every day.",
+"ja": "（この三ヶ月、毎日振り回してきたのは、この重さだ。",
+"ko": "（이 삼 개월 동안 내가 매일 휘두른 무게가 바로 이거였다."
+},
+"她先动。": {
+"en": "She moved first.",
+"ja": "彼女が、先に動いた。",
+"ko": "그녀가 먼저 움직였다."
+},
+"一上来就是猛攻。": {
+"en": "Straight into a flurry.",
+"ja": "いきなり、猛攻。",
+"ko": "시작부터 맹공이었다."
+},
+"剑走直线。": {
+"en": "The blade came in straight lines.",
+"ja": "剣は、直線を描く。",
+"ko": "검은 직선으로 날아왔다."
+},
+"很漂亮。": {
+"en": "Beautiful, even.",
+"ja": "そして、綺麗だ。",
+"ko": "예쁘기까지 하다."
+},
+"（快。": {
+"en": "（Fast.",
+"ja": "（速い。",
+"ko": "（빠르다."
+},
+"但只有快。": {
+"en": "Fast, and nothing else.",
+"ja": "でも、速いだけ。",
+"ko": "하지만 빠를 뿐."
+},
+"（她的脚一直在原地。": {
+"en": "（Her feet never left their spot.",
+"ja": "（その足は、ずっと同じ場所にある。",
+"ko": "（그녀의 발은 계속 그 자리에 붙어 있었다."
+},
+"（她怕摔倒。": {
+"en": "（She's afraid of falling.",
+"ja": "（転ぶのが、怖いんだ。",
+"ko": "（넘어지는 게 두려운 거다."
+},
+"她怕衣服脏。": {
+"en": "Afraid of dirtying her clothes.",
+"ja": "服が汚れるのが、怖い。",
+"ko": "옷이 더러워지는 게 두려운 거다."
+},
+"她怕难看。": {
+"en": "Afraid of looking bad.",
+"ja": "格好悪く見えるのが、怖い。",
+"ko": "꼴사나워 보이는 게 두려운 거다."
+},
+"第四剑。": {
+"en": "The fourth cut.",
+"ja": "四本目の、剣。",
+"ko": "네 번째 검."
+},
+"她的重心往前多送了半寸。": {
+"en": "Her weight carried half an inch too far forward.",
+"ja": "重心が、半寸だけ前に行き過ぎた。",
+"ko": "무게중심이 반 치수 앞으로 쏠렸다."
+},
+"——就这半寸。": {
+"en": "—That half inch.",
+"ja": "——その、半寸だけ。",
+"ko": "——그 반 치수."
+},
+"我往前踏了一步。": {
+"en": "I stepped in.",
+"ja": "あたしは一歩、踏み込んだ。",
+"ko": "나는 앞으로 한 걸음 내디뎠다."
+},
+"铁剑横着砸在她的手腕上。": {
+"en": "The iron sword came across and hammered her wrist.",
+"ja": "鉄剣を横に振り抜き、彼女の手首を打った。",
+"ko": "철검을 옆으로 휘둘러 그녀의 손목을 때렸다."
+},
+"全场静了。": {
+"en": "The whole yard went silent.",
+"ja": "その場が、静まり返った。",
+"ko": "온 장내가 조용해졌다."
+},
+"静得能听见风把她的外袍吹得\"啪啦啪啦\"。": {
+"en": "Quiet enough to hear the wind snapping at her robe.",
+"ja": "風が外衣を\"ばたばた\"と鳴らす音が、聞こえるほどに。",
+"ko": "바람이 그녀의 겉옷을 \"파닥파닥\" 흔드는 소리가 들릴 만큼."
+},
+"阿葵（把剑放下）": {
+"en": "Akui (lowers the sword)",
+"ja": "アークイ（剣を下ろして）",
+"ko": "아쿠이 (검을 내리며)"
+},
+"\"你输了。": {
+"en": "\"You lost.",
+"ja": "\"お前の、負けだ。",
+"ko": "\"너 졌어."
+},
+"贵族学员（右）（咬牙）": {
+"en": "Noble Student (Right) (through her teeth)",
+"ja": "貴族の生徒（右）（歯を食いしばって）",
+"ko": "귀족 학생(오른쪽) (이를 악물고)"
+},
+"\"你等着。": {
+"en": "\"Just you wait.",
+"ja": "\"覚えてろ。",
+"ko": "\"두고 봐."
+},
+"下次，我还会找你。": {
+"en": "Next time, I'll come for you again.",
+"ja": "次も、必ずお前を呼び出す。",
+"ko": "다음에도 또 너를 찾아갈 거야."
+},
+"（赢了。": {
+"en": "（Won.",
+"ja": "（勝った。",
+"ko": "（이겼다."
+},
+"奇怪。": {
+"en": "Strange.",
+"ja": "不思議だ。",
+"ko": "이상하다."
+},
+"我以为我会很爽。": {
+"en": "I thought I'd feel great.",
+"ja": "さぞ、気持ちいいだろうと思っていた。",
+"ko": "기분이 아주 시원할 줄 알았다."
+},
+"（结果只是——有点累。": {
+"en": "（Instead—just tired.",
+"ja": "（なのに、ただ——少し疲れただけ。",
+"ko": "（결과는 그저—— 조금 피곤할 뿐."
+},
+"（还有一点，想找个人说说话。": {
+"en": "（And a little bit of wanting someone to talk to.",
+"ja": "（あと少し、誰かと話がしたい。",
+"ko": "（그리고 조금은, 누군가와 이야기하고 싶다."
+},
+"场景 15｜学院宿舍 · 鹰之眼委员会": {
+"en": "Scene 15｜Academy Dormitory · The Eagle Eye Committee",
+"ja": "シーン 15｜学院寮 · 鷹の目委員会",
+"ko": "장면 15｜아카데미 기숙사 · 매의 눈 위원회"
+},
+"区域：诺兰德帝国 · 王城学院宿舍（三楼东侧）": {
+"en": "Region: Noland Empire · Royal Academy Dormitory (third floor, east wing)",
+"ja": "地域：ノーランド帝国 · 王城学院寮（三階・東側）",
+"ko": "지역: 노란드 제국 · 왕성 아카데미 기숙사(3층 동쪽)"
+},
+"出场：阿葵、阿薇、阿吉、阿夏、阿琳": {
+"en": "Cast: Akui, Awei, Aji, Axia, Alin",
+"ja": "登場：アークイ、アウェイ、アジ、アクシア、アリン",
+"ko": "등장: 아쿠이, 아웨이, 아지, 아시아, 아린"
+},
+"情境：分到一间贵族宿舍。": {
+"en": "Setup: Assigned to a noble's dorm room.",
+"ja": "状況：貴族部屋に、割り当てられる。",
+"ko": "상황: 귀족 기숙사 방에 배정되다."
+},
+"我的房间在三楼最里面。": {
+"en": "My room was the last one on the third floor.",
+"ja": "あたしの部屋は、三階の一番奥。",
+"ko": "내 방은 3층 맨 끝이었다."
+},
+"推开门，里面已经有四个人。": {
+"en": "I pushed the door open. Four people already inside.",
+"ja": "ドアを押し開けると、中にはもう四人いた。",
+"ko": "문을 밀어 열자, 안에는 이미 네 명이 있었다."
+},
+"阿薇（第一个凑上来，手已经摸到我头发上）": {
+"en": "Awei (first to close in, hand already in my hair)",
+"ja": "アウェイ（真っ先に寄ってきて、もう髪に手を伸ばしている）",
+"ko": "아웨이 (제일 먼저 다가와, 이미 손이 내 머리에)"
+},
+"\"你就是新来的？": {
+"en": "\"So you're the new one?",
+"ja": "\"お前が、新人？",
+"ko": "\"네가 새로 온 애구나?"
+},
+"怎么什么都没带啊。": {
+"en": "Why'd you bring nothing?",
+"ja": "何も、持ってないの？",
+"ko": "왜 아무것도 안 가져왔어."
+},
+"衣服也不正式。": {
+"en": "And those clothes—hardly proper.",
+"ja": "服装も、よそ行きじゃないし。",
+"ko": "옷도 제대로 갖춰 입지 않았고."
+},
+"（手指插进我的头发里，揉了揉）": {
+"en": "（Fingers slide into my hair and ruffle it.）",
+"ja": "（指が髪に入り、くしゃくしゃとかき回す。）",
+"ko": "（손가락이 머리칼 사이로 들어와 마구 헤집는다.）"
+},
+"\"哇。": {
+"en": "\"Wow.",
+"ja": "\"わあ。",
+"ko": "\"와."
+},
+"你的头发怎么这么蓬松。": {
+"en": "Your hair is so fluffy.",
+"ja": "すごく、ふわふわ。",
+"ko": "머리카락 되게 폭신하네."
+},
+"还是蓝的。": {
+"en": "And blue.",
+"ja": "しかも、青いし。",
+"ko": "게다가 파랗고."
+},
+"我好喜欢。": {
+"en": "I love it.",
+"ja": "すごく、好き。",
+"ko": "너무 좋아."
+},
+"阿葵（僵住）": {
+"en": "Akui (freezing up)",
+"ja": "アークイ（固まって）",
+"ko": "아쿠이 (굳어 버려서)"
+},
+"\"呃……谢、谢谢？": {
+"en": "\"Uh... th-thanks?",
+"ja": "\"えっと……あ、ありがとう？",
+"ko": "\"어…… 고, 고마워?"
+},
+"（她在摸我头发。": {
+"en": "（She's petting my hair.",
+"ja": "（髪を、撫でられている。",
+"ko": "（그녀가 내 머리를 쓰다듬고 있다."
+},
+"像摸一只猫。": {
+"en": "Like a cat.",
+"ja": "猫でも撫でるみたいに。",
+"ko": "고양이를 쓰다듬듯이."
+},
+"右边的更直接。": {
+"en": "The one on the right was more direct.",
+"ja": "右の一人は、もっと直接だった。",
+"ko": "오른쪽의 한 명은 더 직접적이었다."
+},
+"她伸手捏住我的衣角，捻了捻。": {
+"en": "She caught the hem of my shirt and rubbed it between her fingers.",
+"ja": "服の裾をつまんで、指先でこすってみる。",
+"ko": "그녀는 내 옷자락을 집어 손끝으로 비벼 보았다."
+},
+"阿吉": {
+"en": "Aji",
+"ja": "アジ",
+"ko": "아지"
+},
+"\"这料子好特别。": {
+"en": "\"This fabric is unusual.",
+"ja": "\"この生地、変わってる。",
+"ko": "\"이 천 특이하다."
+},
+"不是麻，不是棉。": {
+"en": "Not linen. Not cotton.",
+"ja": "麻でも、綿でもない。",
+"ko": "삼베도 아니고, 면도 아니고."
+},
+"滑滑的。": {
+"en": "It's slippery.",
+"ja": "つるつる、してる。",
+"ko": "매끈매끈해."
+},
+"（痒。": {
+"en": "（Ticklish.",
+"ja": "（くすぐったい。",
+"ko": "（간지럽다."
+},
+"特别痒。": {
+"en": "Really ticklish.",
+"ja": "すごく、くすぐったい。",
+"ko": "무척 간지럽다."
+},
+"（但她看起来真的很高兴。": {
+"en": "（But she looked genuinely happy.",
+"ja": "（でも、本当に嬉しそうだった。",
+"ko": "（그래도 그녀는 정말 기뻐 보였다."
+},
+"……算了。": {
+"en": "...Whatever.",
+"ja": "……まあ、いいか。",
+"ko": "……됐다."
+},
+"忍。": {
+"en": "Endure.",
+"ja": "我慢だ。",
+"ko": "참자."
+},
+"然后是中间那个。": {
+"en": "Then the middle one.",
+"ja": "それから、真ん中の一人。",
+"ko": "그다음은 가운데의 한 명."
+},
+"她一把抓住我的肩膀。": {
+"en": "She grabbed my shoulders.",
+"ja": "肩を、がしっと掴まれた。",
+"ko": "그녀가 내 어깨를 움켜쥐었다."
+},
+"手劲不小。": {
+"en": "Strong grip.",
+"ja": "握力が、強い。",
+"ko": "손아귀가 만만치 않았다."
+},
+"阿琳（凑近，闻了闻）": {
+"en": "Alin (leans in and sniffs)",
+"ja": "アリン（近づいて、匂いを嗅ぐ）",
+"ko": "아린 (가까이 다가와 냄새를 맡으며)"
+},
+"\"你身上有股味道。": {
+"en": "\"You smell of something.",
+"ja": "\"匂いが、する。",
+"ko": "\"너한테서 냄새가 나."
+},
+"草药味。": {
+"en": "Herbs.",
+"ja": "薬草の、匂い。",
+"ko": "약초 냄새."
+},
+"很重。": {
+"en": "Strong.",
+"ja": "かなり、強い。",
+"ko": "아주 진하다."
+},
+"\"你从乡下来的吧。": {
+"en": "\"You're from the countryside, aren't you.",
+"ja": "\"田舎から、来たんだろ。",
+"ko": "\"시골에서 왔지?"
+},
+"（爱娜的草药、卡奇的茶、琳雅的药膏。": {
+"en": "（Aina's herbs, Kachi's tea, Linya's salve.",
+"ja": "（アイナの薬草、カチのお茶、リンヤの軟膏。",
+"ko": "（아이나의 약초, 카치의 차, 린야의 연고."
+},
+"（我这三个月，基本是泡在药罐子里的。": {
+"en": "（These three months, I've basically been soaking in a medicine jar.",
+"ja": "（この三ヶ月、ほとんど薬漬けだった。",
+"ko": "（이 삼 개월 동안 나는 거의 약에 절어 살았다."
+},
+"阿琳（松开手，抱起手臂）": {
+"en": "Alin (lets go, folds her arms)",
+"ja": "アリン（手を離し、腕を組んで）",
+"ko": "아린 (손을 놓고 팔짱을 끼며)"
+},
+"\"不过你是新来的。": {
+"en": "\"Still, you're new.",
+"ja": "\"でも、お前は新入りだ。",
+"ko": "\"그래도 너는 신입이니까."
+},
+"按规矩，我得给你介绍一下我们。": {
+"en": "By the rules, I have to introduce us.",
+"ja": "規則どおり、あたしたちを紹介してやらないとな。",
+"ko": "규칙상, 우리를 소개해 줘야겠어."
+},
+"她清了清嗓子。": {
+"en": "She cleared her throat.",
+"ja": "彼女は、咳払いをした。",
+"ko": "그녀가 목청을 가다듬었다."
+},
+"很正式。": {
+"en": "Very formal.",
+"ja": "とても、正式に。",
+"ko": "아주 격식 있게."
+},
+"正式得像要宣布国策。": {
+"en": "Formal, like announcing national policy.",
+"ja": "国の方針でも発表するみたいに、正式に。",
+"ko": "국가 정책이라도 발표할 듯이 격식 있게."
+},
+"阿琳": {
+"en": "Alin",
+"ja": "アリン",
+"ko": "아린"
+},
+"\"我们，叫鹰之眼委员会。": {
+"en": "\"We are the Eagle Eye Committee.",
+"ja": "\"あたしたちは、鷹の目委員会。",
+"ko": "\"우리는 매의 눈 위원회다."
+},
+"\"专门对感兴趣的事情，进行研究和考察。": {
+"en": "\"We research and investigate whatever interests us.",
+"ja": "\"興味を持ったことについて、研究と調査を行う。",
+"ko": "\"관심 있는 일에 대해 연구와 조사를 한다."
+},
+"\"规矩、考核、淘汰。": {
+"en": "\"Rules, assessments, elimination.",
+"ja": "\"規則、審査、淘汰。",
+"ko": "\"규칙, 평가, 도태."
+},
+"人压久了，总要找个地方漏气。": {
+"en": "Keep people squeezed long enough and they need somewhere to let off pressure.",
+"ja": "ずっと押さえつけられていれば、どこかで息を抜きたくなる。",
+"ko": "사람을 오래 눌러 두면, 어딘가로 숨을 빼야 한다."
+},
+"阿吉（补一句）": {
+"en": "Aji (adds a line)",
+"ja": "アジ（補足する）",
+"ko": "아지 (한마디 보태며)"
+},
+"\"比如偷看别人洗澡。": {
+"en": "\"Like peeking at people in the bath.",
+"ja": "\"たとえば、風呂を覗くとか。",
+"ko": "\"예를 들면 남이 목욕하는 걸 훔쳐보는 거라든지."
+},
+"阿薇（笑出声）": {
+"en": "Awei (laughing out loud)",
+"ja": "アウェイ（吹き出す）",
+"ko": "아웨이 (웃음이 터져서)"
+},
+"\"还有偷内裤。": {
+"en": "\"And stealing underwear.",
+"ja": "\"あと、下着を盗むとか。",
+"ko": "\"그리고 속옷 훔치기."
+},
+"阿琳（坦然）": {
+"en": "Alin (unabashed)",
+"ja": "アリン（平然と）",
+"ko": "아린 (태연하게)"
+},
+"\"不过偷内裤，我们从来没成功过。": {
+"en": "\"Though we've never once succeeded at the underwear.",
+"ja": "\"ただ、下着泥棒は一度も成功したことがない。",
+"ko": "\"다만 속옷은 한 번도 성공한 적이 없어."
+},
+"\"洗澡倒是看过不少。": {
+"en": "\"Baths, though—we've seen plenty.",
+"ja": "\"風呂の方は、かなり見てきたけどな。",
+"ko": "\"목욕 쪽은 꽤 많이 봤지만."
+},
+"（这四个贵族小姐，凑在一起，研究偷看洗澡？": {
+"en": "（Four noble ladies, huddled together, studying how to peek at baths?",
+"ja": "（四人の貴族令嬢が集まって、風呂覗きを研究している？",
+"ko": "（이 귀족 아가씨 넷이 모여서 목욕 훔쳐보기를 연구한다고?"
+},
+"阿琳（期待地看着我）": {
+"en": "Alin (watching me expectantly)",
+"ja": "アリン（期待のまなざしで、こちらを見て）",
+"ko": "아린 (기대에 찬 눈으로 나를 보며)"
+},
+"\"人多力量大。": {
+"en": "\"More hands, more strength.",
+"ja": "\"人数が多ければ、力も強い。",
+"ko": "\"사람이 많으면 힘도 세다."
+},
+"加入我们吧。": {
+"en": "Join us.",
+"ja": "あたしたちに、入れよ。",
+"ko": "우리에 들어와."
+},
+"角落里，一直没说话的那个女孩抬起头。": {
+"en": "In the corner, the girl who hadn't spoken lifted her head.",
+"ja": "隅でずっと黙っていた少女が、顔を上げた。",
+"ko": "구석에서 내내 말이 없던 소녀가 고개를 들었다."
+},
+"她抱着一个花盆。": {
+"en": "She was holding a flowerpot.",
+"ja": "彼女は、植木鉢を抱えていた。",
+"ko": "그녀는 화분을 안고 있었다."
+},
+"阿夏（很轻）": {
+"en": "Axia (very softly)",
+"ja": "アクシア（ごく小さな声で）",
+"ko": "아시아 (아주 가볍게)"
+},
+"\"……你的头发，像夜里。": {
+"en": "\"...Your hair is like the night.",
+"ja": "\"……その髪、夜みたい。",
+"ko": "\"……네 머리칼, 밤 같아."
+},
+"阿夏（低下头，把脸埋进花盆后面）": {
+"en": "Axia (drops her head, hides her face behind the pot)",
+"ja": "アクシア（うつむいて、植木鉢の陰に顔を隠す）",
+"ko": "아시아 (고개를 숙여 화분 뒤에 얼굴을 숨기며)"
+},
+"\"没什么。": {
+"en": "\"Nothing.",
+"ja": "\"なんでもない。",
+"ko": "\"아무것도 아니야."
+},
+"我想了一下措辞。": {
+"en": "I picked my words.",
+"ja": "言葉を、選んだ。",
+"ko": "나는 말을 골랐다."
+},
+"很认真地想了一下。": {
+"en": "Thought about it seriously.",
+"ja": "かなり真剣に、選んだ。",
+"ko": "아주 진지하게 골랐다."
+},
+"\"谢谢你们的好意。": {
+"en": "\"Thank you for the offer.",
+"ja": "\"誘ってくれて、ありがとう。",
+"ko": "\"호의는 고마워."
+},
+"\"不过我来学院，主要是为了看图书馆。": {
+"en": "\"But I came to the academy mostly to see the library.",
+"ja": "\"でも、あたしが学院に来たのは、主に図書館を見るためで。",
+"ko": "\"그런데 내가 아카데미에 온 건, 주로 도서관을 보기 위해서야."
+},
+"\"然后拿个学生证，去猎人公会。": {
+"en": "\"Then get a student ID and go to the Hunters' Guild.",
+"ja": "\"それから学生証をもらって、狩人ギルドへ行く。",
+"ko": "\"그리고 학생증을 받아서 사냥꾼 길드에 갈 거야."
+},
+"\"所以——我就不加入了。": {
+"en": "\"So—I'll pass.",
+"ja": "\"だから——入るのは、遠慮する。",
+"ko": "\"그래서—— 나는 안 들어갈게."
+},
+"四个人同时安静了。": {
+"en": "All four went quiet at once.",
+"ja": "四人が、同時に静まった。",
+"ko": "네 명이 동시에 조용해졌다."
+},
+"阿薇的手还举在半空。": {
+"en": "Awei's hand was still up in the air.",
+"ja": "アウェイの手は、宙に浮いたまま。",
+"ko": "아웨이의 손은 아직 허공에 떠 있었다."
+},
+"阿琳（失望，但很快耸肩）": {
+"en": "Alin (disappointed, but shrugs it off fast)",
+"ja": "アリン（残念そうだが、すぐ肩をすくめて）",
+"ko": "아린 (아쉬워하지만 곧 어깨를 으쓱이며)"
+},
+"\"行吧。": {
+"en": "\"Fine.",
+"ja": "\"まあ、いいや。",
+"ko": "\"그래."
+},
+"不过——\"": {
+"en": "But—\"",
+"ja": "でも——\"",
+"ko": "그런데——\""
+},
+"（指着我）": {
+"en": "（Points at me.）",
+"ja": "（あたしを、指さす。）",
+"ko": "（나를 가리키며.）"
+},
+"\"你住在我们隔壁。": {
+"en": "\"You live right next door to us.",
+"ja": "\"お前、あたしたちの隣の部屋だろ。",
+"ko": "\"너 우리 옆방이잖아."
+},
+"跑不掉的。": {
+"en": "No running away.",
+"ja": "逃げられないぞ。",
+"ko": "도망칠 수 없어."
+},
+"（这话怎么听着像威胁。": {
+"en": "（Why does that sound like a threat?",
+"ja": "（これ、脅しに聞こえるのは気のせいか。",
+"ko": "（이거 왜 협박처럼 들리지."
+},
+"场景 16｜学院宿舍 · 深夜 · 白色的房间": {
+"en": "Scene 16｜Academy Dormitory · Late Night · The White Room",
+"ja": "シーン 16｜学院寮 · 深夜 · 白い部屋",
+"ko": "장면 16｜아카데미 기숙사 · 심야 · 하얀 방"
+},
+"区域：诺兰德帝国 · 学院宿舍（深夜）→ 空间": {
+"en": "Region: Noland Empire · Academy Dormitory (late night) → Space",
+"ja": "地域：ノーランド帝国 · 学院寮（深夜）→ 空間",
+"ko": "지역: 노란드 제국 · 아카데미 기숙사(심야) → 공간"
+},
+"情境：第一次用那块水晶。": {
+"en": "Setup: Using the crystal for the first time.",
+"ja": "状況：あの水晶を、初めて使う。",
+"ko": "상황: 그 수정을 처음 사용한다."
+},
+"熄灯以后，宿舍很静。": {
+"en": "After lights out, the dorm was still.",
+"ja": "消灯後、寮は静まり返っていた。",
+"ko": "소등 후, 기숙사는 조용했다."
+},
+"阿夏的花，在黑暗里发着一点点绿光。": {
+"en": "Axia's flower gave off a faint green glow in the dark.",
+"ja": "アクシアの花が、暗闇でかすかに緑の光を放っている。",
+"ko": "아시아의 꽃이 어둠 속에서 희미하게 초록빛을 냈다."
+},
+"我躺在床上，把那块水晶拿出来。": {
+"en": "I lay in bed and took out the crystal.",
+"ja": "ベッドに横たわり、あの水晶を取り出す。",
+"ko": "나는 침대에 누워 그 수정을 꺼냈다."
+},
+"它在夜里不发光。": {
+"en": "At night it didn't glow.",
+"ja": "夜の闇では、光らなかった。",
+"ko": "밤에는 빛나지 않았다."
+},
+"（\"钥匙。": {
+"en": "（A \"key\".",
+"ja": "（「鍵」。",
+"ko": "（\"열쇠\"."
+},
+"\"她说这是钥匙。": {
+"en": "\"She said this is the key.",
+"ja": "\"これは鍵だと、彼女は言った。",
+"ko": "\"그녀는 이게 열쇠라고 했다."
+},
+"（可门在哪儿。": {
+"en": "（But where's the door?",
+"ja": "（でも、扉はどこにある。",
+"ko": "（그런데 문은 어디에 있지."
+},
+"空气裂了。": {
+"en": "The air cracked.",
+"ja": "空気が、裂けた。",
+"ko": "공기가 갈라졌다."
+},
+"一条很细的缝，从枕头边一直裂到墙。": {
+"en": "A thin seam, running from the edge of my pillow all the way to the wall.",
+"ja": "とても細い裂け目が、枕元から壁まで一直線に走る。",
+"ko": "아주 가느다란 틈이 베개 옆에서 벽까지 이어졌다."
+},
+"白的。": {
+"en": "White.",
+"ja": "白い。",
+"ko": "하얗다."
+},
+"到处都是白的。": {
+"en": "White everywhere.",
+"ja": "どこもかしこも、白い。",
+"ko": "어디든 하얗다."
+},
+"没有墙，没有地，没有天。": {
+"en": "No walls. No ground. No sky.",
+"ja": "壁も、床も、空もない。",
+"ko": "벽도, 땅도, 하늘도 없다."
+},
+"远处，坐着一个人。": {
+"en": "Far off, someone was sitting.",
+"ja": "遠くに、ひとり座っていた。",
+"ko": "멀리, 누군가 앉아 있었다."
+},
+"蓝色头发。": {
+"en": "Blue hair.",
+"ja": "青い、髪。",
+"ko": "푸른 머리칼."
+},
+"一直垂到看不见的地方。": {
+"en": "Hanging down to somewhere I couldn't see.",
+"ja": "見えないところまで、垂れている。",
+"ko": "보이지 않는 곳까지 늘어져 있었다."
+},
+"阿葵（心脏猛地一跳）": {
+"en": "Akui (heart lurching)",
+"ja": "アークイ（心臓が跳ねた）",
+"ko": "아쿠이 (심장이 철렁)"
+},
+"她抬起头。": {
+"en": "She raised her head.",
+"ja": "彼女が、顔を上げた。",
+"ko": "그녀가 고개를 들었다."
+},
+"——我的脸。": {
+"en": "—My face.",
+"ja": "——あたしの、顔。",
+"ko": "——내 얼굴."
+},
+"不是像，是一模一样。": {
+"en": "Not similar. Identical.",
+"ja": "似ている、ではない。同じだった。",
+"ko": "닮은 게 아니라, 똑같았다."
+},
+"阿葵（退了一步）": {
+"en": "Akui (takes a step back)",
+"ja": "アークイ（一歩下がって）",
+"ko": "아쿠이 (한 걸음 물러서며)"
+},
+"\"你是……半神？": {
+"en": "\"Are you... the Demigod?",
+"ja": "\"お前は……半神？",
+"ko": "\"너는…… 반신?"
+},
+"她没有回答。": {
+"en": "She didn't answer.",
+"ja": "彼女は、答えなかった。",
+"ko": "그녀는 대답하지 않았다."
+},
+"眼睛里没有敌意，也没有欢迎。": {
+"en": "In her eyes there was no hostility, and no welcome.",
+"ja": "その目には、敵意も、歓迎もなかった。",
+"ko": "그 눈에는 적의도, 환영도 없었다."
+},
+"半神": {
+"en": "Demigod",
+"ja": "半神",
+"ko": "반신"
+},
+"\"……你来了。": {
+"en": "\"...You came.",
+"ja": "\"……来たな。",
+"ko": "\"……왔구나."
+},
+"\"我一直想来。": {
+"en": "\"I've wanted to come for a long time.",
+"ja": "\"ずっと、来たかった。",
+"ko": "\"계속 오고 싶었어."
+},
+"我有好多问题——\"": {
+"en": "I have so many questions—\"",
+"ja": "聞きたいことが、たくさん——\"",
+"ko": "묻고 싶은 게 아주 많아——\""
+},
+"半神（打断，摇头）": {
+"en": "Demigod (cuts in, shaking her head)",
+"ja": "半神（遮って、首を振る）",
+"ko": "반신 (말을 끊고, 고개를 저으며)"
+},
+"\"现在不行。": {
+"en": "\"Not now.",
+"ja": "\"今は、だめだ。",
+"ko": "\"지금은 안 된다."
+},
+"你还太轻。": {
+"en": "You're still too light.",
+"ja": "お前は、まだ軽すぎる。",
+"ko": "너는 아직 너무 가볍다."
+},
+"\"你身上的东西，比你以为的重。": {
+"en": "\"What you carry is heavier than you think.",
+"ja": "\"お前が背負っているものは、思っているより重い。",
+"ko": "\"네가 짊어진 것은 네가 생각하는 것보다 무겁다."
+},
+"\"等你扛得住了，我再说。": {
+"en": "\"When you can bear it, I'll tell you.",
+"ja": "\"耐えられるようになったら、話す。",
+"ko": "\"견딜 수 있게 되면, 그때 말하지."
+},
+"阿葵（伸手）": {
+"en": "Akui (reaching out)",
+"ja": "アークイ（手を伸ばして）",
+"ko": "아쿠이 (손을 뻗으며)"
+},
+"\"等等——\"": {
+"en": "\"Wait—\"",
+"ja": "\"待って——\"",
+"ko": "\"잠깐——\""
+},
+"躺在床上。": {
+"en": "Lying in bed.",
+"ja": "ベッドの、上。",
+"ko": "침대 위였다."
+},
+"水晶在手心里，凉得像一块冰。": {
+"en": "The crystal in my palm was cold as ice.",
+"ja": "手のひらの水晶は、氷のように冷たかった。",
+"ko": "손바닥 안의 수정은 얼음처럼 차가웠다."
+},
+"（她坐在一片什么都没有的地方。": {
+"en": "（She sits in a place with nothing at all.",
+"ja": "（彼女は、何もない場所に座っている。",
+"ko": "（그녀는 아무것도 없는 곳에 앉아 있다."
+},
+"（多久了。": {
+"en": "（How long has it been?",
+"ja": "（どれくらい、経ったのだろう。",
+"ko": "（얼마나 오래였을까."
+},
+"那地方，连时间都没有吧。": {
+"en": "That place probably doesn't even have time.",
+"ja": "あの場所には、時間すらないのだろう。",
+"ko": "그곳에는 시간조차 없겠지."
+},
+"\"……我会回来的。": {
+"en": "\"...I'll come back.",
+"ja": "\"……あたし、戻ってくる。",
+"ko": "\"……나는 돌아올 거야."
+},
+"等我扛得住的时候。": {
+"en": "When I can bear it.",
+"ja": "耐えられるように、なったら。",
+"ko": "견딜 수 있게 되면."
+},
+"场景 17｜学院演讲厅 · 白金色的长袍": {
+"en": "Scene 17｜Academy Lecture Hall · The Platinum Robe",
+"ja": "シーン 17｜学院講堂 · 白金の長衣",
+"ko": "장면 17｜아카데미 강당 · 백금색 긴 옷"
+},
+"区域：诺兰德帝国 · 王城学院演讲厅": {
+"en": "Region: Noland Empire · Royal Academy Lecture Hall",
+"ja": "地域：ノーランド帝国 · 王城学院講堂",
+"ko": "지역: 노란드 제국 · 왕성 아카데미 강당"
+},
+"出场：阿葵、校长、教团高阶祭司、阿薇、阿吉、阿夏、阿琳": {
+"en": "Cast: Akui, Headmaster, High Priest of the Order, Awei, Aji, Axia, Alin",
+"ja": "登場：アークイ、校長、教団高階祭司、アウェイ、アジ、アクシア、アリン",
+"ko": "등장: 아쿠이, 교장, 교단 고위 사제, 아웨이, 아지, 아시아, 아린"
+},
+"情境：宣布实地考察。": {
+"en": "Setup: The field expedition is announced.",
+"ja": "状況：実地調査が、告げられる。",
+"ko": "상황: 현지 조사가 발표된다."
+},
+"演讲厅的窗很高。": {
+"en": "The lecture hall's windows were very high.",
+"ja": "講堂の窓は、とても高かった。",
+"ko": "강당의 창은 아주 높았다."
+},
+"光从上面下来，把台子照得像祭坛。": {
+"en": "Light came down from above and turned the platform into an altar.",
+"ja": "光が上から降りてきて、壇を祭壇のように照らしている。",
+"ko": "빛이 위에서 내려와 단상을 제단처럼 비췄다."
+},
+"台上站着两个人。": {
+"en": "Two people stood on the platform.",
+"ja": "壇の上に、二人立っていた。",
+"ko": "단상에는 두 사람이 서 있었다."
+},
+"一个是校长。": {
+"en": "One was the Headmaster.",
+"ja": "ひとりは、校長。",
+"ko": "한 명은 교장."
+},
+"另一个——穿着一件白金色的长袍。": {
+"en": "The other—wore a robe of white gold.",
+"ja": "もうひとりは——白金の長衣をまとっていた。",
+"ko": "다른 한 명은—— 백금색 긴 옷을 입고 있었다."
+},
+"（那个人不是学院的。": {
+"en": "（That one isn't from the academy.",
+"ja": "（あの人は、学院の者じゃない。",
+"ko": "（저 사람은 아카데미 사람이 아니다."
+},
+"（他站在校长旁边。": {
+"en": "（He stood beside the Headmaster.",
+"ja": "（校長の、隣に立っている。",
+"ko": "（교장 옆에 서 있다."
+},
+"可校长在让他半步。": {
+"en": "Yet the Headmaster was giving him half a step.",
+"ja": "なのに、校長が半歩、譲っている。",
+"ko": "그런데 교장이 그에게 반 걸음 양보하고 있었다."
+},
+"校长": {
+"en": "Headmaster",
+"ja": "校長",
+"ko": "교장"
+},
+"\"西北的火石岭，近期出现了异常的地热波动。": {
+"en": "\"Firestone Ridge to the northwest has shown abnormal geothermal activity lately.",
+"ja": "\"北西の火石嶺に、近ごろ異常な地熱変動が現れている。",
+"ko": "\"북서쪽의 화석령에 최근 이상한 지열 변동이 나타났다."
+},
+"\"你们将以小组为单位，前往考察三天。": {
+"en": "\"You will go in squads and survey it for three days.",
+"ja": "\"お前たちは組ごとに、三日間の調査に向かう。",
+"ko": "\"너희는 조 단위로 사흘간 조사하러 간다."
+},
+"\"测量岩浆活性。": {
+"en": "\"Measure magma activity.",
+"ja": "\"マグマの活動を、測定し。",
+"ko": "\"마그마 활성을 측정하고."
+},
+"采集特有矿物。": {
+"en": "Collect unique minerals.",
+"ja": "特有の鉱物を、採取する。",
+"ko": "특유의 광물을 채집한다."
+},
+"记录魔物种群变化。": {
+"en": "Record changes in monster populations.",
+"ja": "魔物の個体群の変化を、記録する。",
+"ko": "마물 개체군의 변화를 기록한다."
+},
+"（三天。": {
+"en": "（Three days.",
+"ja": "（三日。",
+"ko": "（사흘."
+},
+"听起来像郊游。": {
+"en": "It sounded like a picnic.",
+"ja": "ピクニックに、聞こえる。",
+"ko": "소풍처럼 들린다."
+},
+"（可他说\"岩浆活性\"的时候，眼睛没看我们。": {
+"en": "（But when he said \"magma activity\", his eyes weren't on us.",
+"ja": "（でも、\"マグマの活動\"と言ったとき、彼の目はこちらを見ていなかった。",
+"ko": "（그런데 \"마그마 활성\"이라고 말할 때, 그의 눈은 우리를 보고 있지 않았다."
+},
+"白金色的袍子往前一步。": {
+"en": "The white-gold robe stepped forward.",
+"ja": "白金の長衣が、一歩進み出た。",
+"ko": "백금색 긴 옷이 한 걸음 나섰다."
+},
+"他一动，整个厅的温度好像低了一点。": {
+"en": "The moment he moved, the hall seemed to drop a degree.",
+"ja": "彼が動くと、講堂の温度が少し下がった気がした。",
+"ko": "그가 움직이자 강당의 온도가 조금 내려간 듯했다."
+},
+"教团高阶祭司（声音很温和）": {
+"en": "High Priest of the Order (voice very gentle)",
+"ja": "教団高階祭司（とても穏やかな声）",
+"ko": "교단 고위 사제 (아주 온화한 목소리로)"
+},
+"\"此行，也是一次心灵的试炼。": {
+"en": "\"This journey is also a trial of the soul.",
+"ja": "\"この旅は、心の試練でもある。",
+"ko": "\"이 여정은 마음의 시련이기도 하다."
+},
+"\"火石岭，是古神拉威尔曾驻足的地方。": {
+"en": "\"Firestone Ridge is where the ancient god Ravell once stood.",
+"ja": "\"火石嶺は、古神ラヴェルがかつて足を留めた地。",
+"ko": "\"화석령은 고신 라벨이 머물렀던 땅이다."
+},
+"\"那里还留着神圣的'净化之火'。": {
+"en": "\"The sacred 'Cleansing Fire' still lingers there.",
+"ja": "\"そこには、聖なる『浄化の火』が今も残っている。",
+"ko": "\"거기에는 성스러운 '정화의 불꽃'이 아직 남아 있다."
+},
+"教团高阶祭司": {
+"en": "High Priest of the Order",
+"ja": "教団高階祭司",
+"ko": "교단 고위 사제"
+},
+"\"勇敢的人，也许能感受到神恩。": {
+"en": "\"The brave may feel the god's grace.",
+"ja": "\"勇敢な者ならば、神の恩寵を感じるかもしれない。",
+"ko": "\"용감한 자는 신의 은총을 느낄지도 모른다."
+},
+"\"怯懦的人——\"": {
+"en": "\"The cowardly—\"",
+"ja": "\"臆病な者は——\"",
+"ko": "\"겁 많은 자는——\""
+},
+"（他停了一下，笑了）": {
+"en": "（He paused, and smiled.）",
+"ja": "（彼は一瞬、止まり、笑った。）",
+"ko": "（그는 잠시 멈추고, 웃었다.）"
+},
+"\"也会被火焰，照亮本心。": {
+"en": "\"Will have their true heart lit by the flame.",
+"ja": "\"炎に、己の本心を照らされるだろう。",
+"ko": "\"불꽃에 자신의 본심을 비출 것이다."
+},
+"（这话翻译过来就是——\"会死\"。": {
+"en": "（Translated, that means—\"you'll die\".",
+"ja": "（訳せば——\"死ぬ\"、ということだ。",
+"ko": "（번역하면——\"죽는다\"는 뜻이다."
+},
+"分组的名单贴在墙上。": {
+"en": "The squad list was posted on the wall.",
+"ja": "班分けの名簿が、壁に貼り出された。",
+"ko": "조 편성 명단이 벽에 붙었다."
+},
+"我和宿舍那四个人，分在一组。": {
+"en": "I was put in a squad with those four from the dorm.",
+"ja": "あたしは寮の四人と、同じ組になった。",
+"ko": "나는 기숙사의 그 네 명과 같은 조가 되었다."
+},
+"阿薇（皱着眉，翻着装备清单）": {
+"en": "Awei (frowning, flipping through the gear list)",
+"ja": "アウェイ（眉をひそめ、装備リストをめくりながら）",
+"ko": "아웨이 (눈살을 찌푸리고 장비 목록을 넘기며)"
+},
+"\"规格是标准探险级。": {
+"en": "\"The grade is standard expedition.",
+"ja": "\"規格は、標準の探検級。",
+"ko": "\"규격은 표준 탐험급."
+},
+"\"可火石岭的危险等级，是'中高'。": {
+"en": "\"But Firestone Ridge is rated 'medium-high' for danger.",
+"ja": "\"でも火石嶺の危険度は、『中高』だ。",
+"ko": "\"그런데 화석령의 위험 등급은 '중고'다."
+},
+"\"这不是学术考察该有的配置。": {
+"en": "\"That's not the kit for an academic survey.",
+"ja": "\"これじゃ、学術調査の装備じゃない。",
+"ko": "\"이건 학술 조사에 어울리는 구성이 아냐."
+},
+"阿琳（手里拿着一本旧书，书页发黄）": {
+"en": "Alin (an old book in hand, pages yellowed)",
+"ja": "アリン（黄ばんだ古い本を手に）",
+"ko": "아린 (누렇게 바랜 낡은 책을 들고)"
+},
+"\"教团在这一带活动了快一百年。": {
+"en": "\"The Order has been active in this area for nearly a century.",
+"ja": "\"教団はこの一帯で、もう百年近く活動している。",
+"ko": "\"교단은 이 일대에서 거의 백 년째 활동하고 있다."
+},
+"\"一直说是在'守护神圣火焰'。": {
+"en": "\"Always claiming to 'guard the sacred flame'.",
+"ja": "\"ずっと『聖なる炎を守っている』と言ってきた。",
+"ko": "\"줄곧 '성스러운 불꽃을 지킨다'고 말해 왔다."
+},
+"\"但三十年前的'火石岭大撤离'，记录是空的。": {
+"en": "\"But the 'Firestone Ridge Evacuation' thirty years ago—the records are blank.",
+"ja": "\"でも三十年前の『火石嶺大撤退』は、記録が空白だ。",
+"ko": "\"그런데 삼십 년 전 '화석령 대피'는 기록이 비어 있다."
+},
+"\"整段被列为机密。": {
+"en": "\"The whole section is classified.",
+"ja": "\"その部分ごと、機密扱いになっている。",
+"ko": "\"그 부분 전체가 기밀로 분류됐다."
+},
+"阿吉（兴致很高）": {
+"en": "Aji (brightening up)",
+"ja": "アジ（やたら乗り気で）",
+"ko": "아지 (아주 신이 나서)"
+},
+"\"听说那儿的火花蜥烤起来特别香。": {
+"en": "\"I hear the spark lizards up there roast up really nice.",
+"ja": "\"あそこの火花蜥蜴、焼くとすごくいい匂いなんだって。",
+"ko": "\"거기 불꽃도마뱀을 구우면 아주 향기롭대."
+},
+"阿夏（抱着花盆，看着窗外西北方）": {
+"en": "Axia (holding her pot, looking out the window to the northwest)",
+"ja": "アクシア（植木鉢を抱え、窓の外の北西を見つめて）",
+"ko": "아시아 (화분을 안고, 창밖 북서쪽을 바라보며)"
+},
+"\"……植物们在不安。": {
+"en": "\"...The plants are restless.",
+"ja": "\"……植物たちが、ざわついてる。",
+"ko": "\"……식물들이 불안해하고 있어."
+},
+"我顺着她的视线看出去。": {
+"en": "I followed her gaze out.",
+"ja": "その視線の先を、あたしも見た。",
+"ko": "나는 그녀의 시선을 따라 밖을 보았다."
+},
+"西北方向的天空，有一点点红。": {
+"en": "The sky to the northwest had a faint tinge of red.",
+"ja": "北西の空が、少しだけ赤い。",
+"ko": "북서쪽 하늘이 조금 붉었다."
+},
+"场景 18｜火石岭 · 一只白骨的手": {
+"en": "Scene 18｜Firestone Ridge · A Hand of Bare Bone",
+"ja": "シーン 18｜火石嶺 · 白骨の手",
+"ko": "장면 18｜화석령 · 백골의 손"
+},
+"区域：火石岭 · 火山外围岩坡": {
+"en": "Region: Firestone Ridge · Outer Volcanic Slope",
+"ja": "地域：火石嶺 · 火山外縁の岩の斜面",
+"ko": "지역: 화석령 · 화산 외곽 암벽 비탈"
+},
+"出场：阿葵、阿薇、阿琳、阿吉、阿夏、教团骑士长、教团人员、学员": {
+"en": "Cast: Akui, Awei, Alin, Aji, Axia, Order Knight-Captain, Order members, students",
+"ja": "登場：アークイ、アウェイ、アリン、アジ、アクシア、教団騎士長、教団員、学院生",
+"ko": "등장: 아쿠이, 아웨이, 아린, 아지, 아시아, 교단 기사단장, 교단원, 학생"
+},
+"情境：考察第二天，山动了。": {
+"en": "Setup: Second day of the survey. The mountain moved.",
+"ja": "状況：調査二日目、山が動いた。",
+"ko": "상황: 조사 이틀째, 산이 움직였다."
+},
+"火石岭比资料上写的难看得多。": {
+"en": "Firestone Ridge was far uglier than the documents said.",
+"ja": "火石嶺は、資料に書かれていたよりずっと醜かった。",
+"ko": "화석령은 자료에 적힌 것보다 훨씬 흉측했다."
+},
+"资料里写\"暗红色岩壁\"。": {
+"en": "The documents said \"dark red rock walls\".",
+"ja": "資料には『暗赤色の岩壁』とあった。",
+"ko": "자료에는 '암적색 암벽'이라고 쓰여 있었다."
+},
+"阿薇（蹲下来，用手背贴地）": {
+"en": "Awei (crouches, back of her hand to the ground)",
+"ja": "アウェイ（しゃがみこみ、手の甲を地面に当てて）",
+"ko": "아웨이 (쪼그려 앉아 손등을 땅에 대고)"
+},
+"\"地表温度比昨天高了七度。": {
+"en": "\"Ground temperature is seven degrees higher than yesterday.",
+"ja": "\"地表温度が、昨日より七度高くなってる。",
+"ko": "\"지표 온도가 어제보다 칠 도 높아."
+},
+"这不是'异常'。": {
+"en": "This isn't an 'anomaly'.",
+"ja": "これは『異常』じゃない。",
+"ko": "이건 '이상'이 아니야."
+},
+"这是'前兆'。": {
+"en": "It's an 'omen'.",
+"ja": "これは『前兆』だ。",
+"ko": "이건 '전조'야."
+},
+"第二天下午。": {
+"en": "Second day, afternoon.",
+"ja": "二日目の、午後。",
+"ko": "이틀째 오후."
+},
+"山动了。": {
+"en": "The mountain moved.",
+"ja": "山が、動いた。",
+"ko": "산이 움직였다."
+},
+"先是脚底下一阵抖。": {
+"en": "First, a shudder underfoot.",
+"ja": "まず、足元が揺れた。",
+"ko": "먼저 발밑이 흔들렸다."
+},
+"三个副口同时喷了。": {
+"en": "Three side vents blew at once.",
+"ja": "三つの副火口が、同時に噴いた。",
+"ko": "세 개의 측화구가 동시에 뿜어졌다."
+},
+"喷出来的不是岩浆，是魔物。": {
+"en": "What came out wasn't magma. It was monsters.",
+"ja": "噴き出したのは、マグマじゃない。魔物だった。",
+"ko": "뿜어져 나온 건 마그마가 아니라 마물이었다."
+},
+"阿葵（后退）": {
+"en": "Akui (backing away)",
+"ja": "アークイ（後ずさりしながら）",
+"ko": "아쿠이 (뒤로 물러나며)"
+},
+"\"……它们不是来杀我们的。": {
+"en": "\"...They're not here to kill us.",
+"ja": "\"……こいつら、殺しに来たんじゃない。",
+"ko": "\"……이들은 우리를 죽이러 온 게 아니야."
+},
+"\"它们是逃出来的。": {
+"en": "\"They're running.",
+"ja": "\"逃げてきたんだ。",
+"ko": "\"도망치는 거야."
+},
+"教团骑士长（大喊）": {
+"en": "Order Knight-Captain (shouting)",
+"ja": "教団騎士長（叫ぶ）",
+"ko": "교단 기사단장 (외치며)"
+},
+"\"撤退！": {
+"en": "\"Fall back!",
+"ja": "\"撤退！",
+"ko": "\"철수!"
+},
+"按预定路线，回营地！": {
+"en": "By the planned route, back to camp!",
+"ja": "予定のルートで、野営地へ戻れ！",
+"ko": "예정된 경로로, 진지로 돌아가라!"
+},
+"路线断了。": {
+"en": "The route was cut.",
+"ja": "ルートは、断たれた。",
+"ko": "경로가 끊겼다."
+},
+"我们跑到一半，前面的坡已经塌了。": {
+"en": "Halfway there, the slope ahead had already given way.",
+"ja": "走り出して半分で、前方の斜面が崩れていた。",
+"ko": "절반쯤 달렸을 때, 앞쪽 비탈이 이미 무너져 있었다."
+},
+"阿琳（很冷静）": {
+"en": "Alin (very calm)",
+"ja": "アリン（ひどく冷静に）",
+"ko": "아린 (아주 침착하게)"
+},
+"\"往高处走。": {
+"en": "\"Head up.",
+"ja": "\"高いところへ行く。",
+"ko": "\"높은 곳으로 가."
+},
+"找个能挡的洞。": {
+"en": "Find a hole we can hold.",
+"ja": "身を隠せる洞窟を探す。",
+"ko": "막아 설 수 있는 동굴을 찾아."
+},
+"我们躲进一个岩浆洞。": {
+"en": "We ducked into a lava cave.",
+"ja": "あたしたちは、マグマの洞窟に逃げ込んだ。",
+"ko": "우리는 용암 동굴로 몸을 피했다."
+},
+"洞里全是晶体。": {
+"en": "The cave was all crystal.",
+"ja": "洞窟の中は、結晶だらけ。",
+"ko": "동굴 안은 온통 결정투성이였다."
+},
+"红的。": {
+"en": "Red.",
+"ja": "赤。",
+"ko": "붉은 것."
+},
+"黄的。": {
+"en": "Yellow.",
+"ja": "黄。",
+"ko": "노란 것."
+},
+"从顶上垂下来。": {
+"en": "Hanging down from above.",
+"ja": "天井から、垂れ下がっている。",
+"ko": "천장에서 늘어져 있었다."
+},
+"洞外是魔物的叫声。": {
+"en": "Outside was the crying of monsters.",
+"ja": "外からは、魔物の叫び声。",
+"ko": "밖에서는 마물의 울음소리."
+},
+"还有人。": {
+"en": "And people.",
+"ja": "人の声も。",
+"ko": "사람 소리도."
+},
+"有人在很远的地方喊。": {
+"en": "Someone was shouting far off.",
+"ja": "遠くで、誰かが叫んでいた。",
+"ko": "누군가 아주 먼 곳에서 외치고 있었다."
+},
+"喊了两声，就没了。": {
+"en": "Two shouts, then nothing.",
+"ja": "二声叫んで、消えた。",
+"ko": "두 번 외치고는, 사라졌다."
+},
+"阿琳（举着一块石板，借着晶体的光看）": {
+"en": "Alin (holds up a stone slab, reading by the crystal glow)",
+"ja": "アリン（石板を掲げ、結晶の光に透かして見る）",
+"ko": "아린 (석판을 들어 결정의 빛에 비춰 보며)"
+},
+"\"你看这个。": {
+"en": "\"Look at this.",
+"ja": "\"これを見ろ。",
+"ko": "\"이것 봐."
+},
+"上面画的是祭祀。": {
+"en": "It's a sacrifice, carved.",
+"ja": "描かれているのは、儀式だ。",
+"ko": "새겨진 건 제사다."
+},
+"\"他们把活的东西，推进火山。": {
+"en": "\"They pushed living things into the volcano.",
+"ja": "\"生きたものを、火山に投げ入れている。",
+"ko": "\"살아 있는 것을 화산에 밀어 넣었어."
+},
+"求火平息。": {
+"en": "To quiet the fire.",
+"ja": "火を鎮めるために。",
+"ko": "불을 잠재우려고."
+},
+"\"……刻了三十七道。": {
+"en": "\"...Thirty-seven marks carved.",
+"ja": "\"……三十七本、刻んである。",
+"ko": "\"……서른일곱 개가 새겨져 있어."
+},
+"洞的深处，传来声音。": {
+"en": "From deep in the cave came a sound.",
+"ja": "洞窟の奥から、音がした。",
+"ko": "동굴 깊은 곳에서 소리가 들려왔다."
+},
+"很慢。": {
+"en": "Slow.",
+"ja": "とても、ゆっくり。",
+"ko": "아주 느리게."
+},
+"然后，整座主峰响了一声。": {
+"en": "Then the whole main peak gave a sound.",
+"ja": "そして、主峰がひとつ、鳴った。",
+"ko": "그러고는 주봉 전체가 한 번 울렸다."
+},
+"不是\"轰\"。": {
+"en": "Not a \"boom\".",
+"ja": "\"ドン\"、ではない。",
+"ko": "\"쿵\"이 아니었다."
+},
+"是\"裂\"。": {
+"en": "A \"crack\".",
+"ja": "\"裂け\"、だ。",
+"ko": "\"갈라지는\" 소리였다."
+},
+"主火山口的边缘，伸出来一只爪子。": {
+"en": "Over the rim of the main crater, a claw came out.",
+"ja": "主火口の縁から、爪が一本、突き出した。",
+"ko": "주화구 언저리에서 발톱 하나가 뻗어 나왔다."
+},
+"覆着厚重的岩甲。": {
+"en": "Sheathed in heavy rock armor.",
+"ja": "分厚い岩の鎧を、まとっている。",
+"ko": "두꺼운 암석 갑옷을 두르고 있었다."
+},
+"只剩下白骨。": {
+"en": "Only bone left.",
+"ja": "残っているのは、白骨だけ。",
+"ko": "남은 것은 백골뿐이었다."
+},
+"接着，一颗头升了上来。": {
+"en": "Then a head rose.",
+"ja": "続いて、頭がせり上がった。",
+"ko": "이어서 머리 하나가 올라왔다."
+},
+"也是骨头。": {
+"en": "Bone as well.",
+"ja": "これも、骨。",
+"ko": "역시 뼈다."
+},
+"眼窝里烧着暗红色的火。": {
+"en": "Dark red fire burned in the eye sockets.",
+"ja": "眼窩には、暗赤色の火が燃えている。",
+"ko": "안와에는 암적색 불꽃이 타오르고 있었다."
+},
+"阿葵（整个人僵住）": {
+"en": "Akui (going rigid all over)",
+"ja": "アークイ（全身が強張る）",
+"ko": "아쿠이 (온몸이 굳어 버린다)"
+},
+"\"……龙。": {
+"en": "\"...A dragon.",
+"ja": "\"……竜。",
+"ko": "\"……용."
+},
+"是龙。": {
+"en": "It was a dragon.",
+"ja": "竜だ。",
+"ko": "용이었다."
+},
+"教团人员（\"扑通\"一声跪下）": {
+"en": "Order member (drops to his knees with a thud)",
+"ja": "教団員（\"どさっ\"と膝をつく）",
+"ko": "교단원 (\"툭\" 하고 무릎을 꿇으며)"
+},
+"\"山神发怒了！": {
+"en": "\"The mountain god is angry!",
+"ja": "\"山の神が、怒ったのだ！",
+"ko": "\"산신이 노하셨다!"
+},
+"跪下！": {
+"en": "Kneel!",
+"ja": "ひざまずけ！",
+"ko": "무릎 꿇어라!"
+},
+"祈求宽恕！": {
+"en": "Beg forgiveness!",
+"ja": "許しを乞うのだ！",
+"ko": "용서를 빌어라!"
+},
+"真的有人跪了。": {
+"en": "People actually knelt.",
+"ja": "本当に、膝をつく者がいた。",
+"ko": "정말로 무릎을 꿇는 자들이 있었다."
+},
+"好几个。": {
+"en": "Several of them.",
+"ja": "何人も。",
+"ko": "여럿이었다."
+},
+"额头贴着滚烫的地面，嘴里念着听不清的祷词。": {
+"en": "Foreheads to the scorching ground, muttering prayers too low to catch.",
+"ja": "焼けた地面に額を押しつけ、聞き取れない祈りの言葉を唱えている。",
+"ko": "이마를 뜨거운 땅에 대고, 알아들을 수 없는 기도를 중얼거렸다."
+},
+"\"古龙\"低下头，张开嘴。": {
+"en": "\"The \"ancient dragon\" lowered its head and opened its mouth.",
+"ja": "\"『古竜』が頭を下げ、口を開けた。",
+"ko": "\"'고룡'이 고개를 숙이고 입을 벌렸다."
+},
+"一道吐息横扫过来。": {
+"en": "A breath swept across.",
+"ja": "ひとすじの吐息が、横になぎ払った。",
+"ko": "숨결 한 줄기가 가로로 쓸고 지나갔다."
+},
+"阿琳（尖叫）": {
+"en": "Alin (screaming)",
+"ja": "アリン（悲鳴を上げて）",
+"ko": "아린 (비명을 지르며)"
+},
+"\"那不是山神！": {
+"en": "\"That's no mountain god!",
+"ja": "\"あれは、山の神じゃない！",
+"ko": "\"저건 산신이 아니야!"
+},
+"那是尸体！": {
+"en": "That's a corpse!",
+"ja": "あれは、死体だ！",
+"ko": "저건 시체야!"
+},
+"\"有东西在操纵那具尸体！": {
+"en": "\"Something is puppeting that corpse!",
+"ja": "\"何かが、あの死体を動かしてる！",
+"ko": "\"뭔가가 저 시체를 조종하고 있어!"
+},
+"场景 19｜火山口 · 骨里的火": {
+"en": "Scene 19｜The Crater · Fire in the Bone",
+"ja": "シーン 19｜火口 · 骨の中の火",
+"ko": "장면 19｜화구 · 뼈속의 불"
+},
+"区域：火石岭 · 主火山口": {
+"en": "Region: Firestone Ridge · Main Crater",
+"ja": "地域：火石嶺 · 主火口",
+"ko": "지역: 화석령 · 주화구"
+},
+"出场：阿葵、阿薇、阿琳、阿吉、阿夏、导师、残存学员、炎虫熔岩皇后": {
+"en": "Cast: Akui, Awei, Alin, Aji, Axia, Instructor, surviving students, Lava Queen of the Flame Insects",
+"ja": "登場：アークイ、アウェイ、アリン、アジ、アクシア、導師、残った学院生、炎虫熔岩皇后",
+"ko": "등장: 아쿠이, 아웨이, 아린, 아지, 아시아, 지도교사, 살아남은 학생들, 염충 용암 황후"
+},
+"情境：两阶段战斗。": {
+"en": "Setup: A two-phase fight.",
+"ja": "状況：二段階の戦闘。",
+"ko": "상황: 두 단계의 전투."
+},
+"还有力气的人，凑了起来。": {
+"en": "Those with strength left gathered.",
+"ja": "まだ力の残る者が、集まった。",
+"ko": "아직 힘이 남은 자들이 모였다."
+},
+"十一个。": {
+"en": "Eleven.",
+"ja": "十一人。",
+"ko": "열한 명."
+},
+"剩下的，是教团的骑士。": {
+"en": "The rest were Order knights.",
+"ja": "残りは、教団の騎士。",
+"ko": "나머지는 교단 기사들이었다."
+},
+"导师（把断掉的长剑往地上一插）": {
+"en": "Instructor (drives his broken longsword into the ground)",
+"ja": "導師（折れた長剣を地面に突き立てて）",
+"ko": "지도교사 (부러진 장검을 땅에 꽂으며)"
+},
+"\"打头。": {
+"en": "\"Go for the head.",
+"ja": "\"頭を、狙え。",
+"ko": "\"머리를 노려라."
+},
+"它动作慢。": {
+"en": "It's slow.",
+"ja": "動きは、遅い。",
+"ko": "놈은 느리다."
+},
+"转头更慢。": {
+"en": "Turning its head, slower.",
+"ja": "首を回すのは、もっと遅い。",
+"ko": "고개를 돌리는 건 더 느리다."
+},
+"\"弱点在眼窝里那团火。": {
+"en": "\"The weak point is the fire in the eye sockets.",
+"ja": "\"弱点は、眼窩のあの火だ。",
+"ko": "\"약점은 안와의 저 불꽃이다."
+},
+"龙骸动了。": {
+"en": "The dragon's remains moved.",
+"ja": "竜の骸が、動いた。",
+"ko": "용의 해골이 움직였다."
+},
+"慢得像一座山在挪。": {
+"en": "Slow as a mountain shifting.",
+"ja": "山が動くような、遅さ。",
+"ko": "산이 옮겨 가듯 느렸다."
+},
+"可每一下砸下来，地都会裂。": {
+"en": "But every blow cracked the ground.",
+"ja": "だが、一撃ごとに地面が裂ける。",
+"ko": "하지만 한 번 내리칠 때마다 땅이 갈라졌다."
+},
+"第一次冲上去的时候，我差点死。": {
+"en": "First time I charged in, I nearly died.",
+"ja": "最初に突っ込んだとき、あたしは死にかけた。",
+"ko": "처음 달려들었을 때, 나는 하마터면 죽을 뻔했다."
+},
+"它的尾巴扫过来，我从坡上滚下去，脸在碎石上犁了一道。": {
+"en": "Its tail swept, I tumbled down the slope, and my face plowed a furrow in the gravel.",
+"ja": "尻尾が薙ぎ、あたしは斜面を転がり落ちて、顔で砂利をひと筋に削った。",
+"ko": "꼬리가 쓸고 지나가서 나는 비탈을 굴러떨어졌고, 얼굴로 자갈을 한 줄 긁어 냈다."
+},
+"阿葵（爬起来，吐掉嘴里的东西）": {
+"en": "Akui (gets up, spits out a mouthful of grit)",
+"ja": "アークイ（起き上がり、口の中のものを吐き出す）",
+"ko": "아쿠이 (일어나서 입안의 것을 뱉어내며)"
+},
+"\"……妈的。": {
+"en": "\"...Damn it.",
+"ja": "\"……くそ。",
+"ko": "\"……젠장."
+},
+"来啊。": {
+"en": "Come on.",
+"ja": "来いよ。",
+"ko": "덤벼."
+},
+"打了很久。": {
+"en": "We fought a long time.",
+"ja": "長く、戦った。",
+"ko": "오래 싸웠다."
+},
+"久到我不知道是白天还是晚上。": {
+"en": "So long I lost track of day and night.",
+"ja": "昼か夜かも、分からなくなるほど。",
+"ko": "낮인지 밤인지도 모를 만큼."
+},
+"久到身边的人数，从十一个变成七个。": {
+"en": "So long the number beside me went from eleven to seven.",
+"ja": "そばにいる人数が、十一人から七人になるほど。",
+"ko": "곁에 있는 사람 수가 열한 명에서 일곱 명이 될 만큼."
+},
+"最后一击，是我跳上去的。": {
+"en": "The last blow, I jumped for it.",
+"ja": "最後の一撃は、あたしが跳びついた。",
+"ko": "마지막 일격은 내가 뛰어올라 날렸다."
+},
+"踩着它的前臂，一路往上爬。": {
+"en": "Up onto its forearm, climbing the whole way.",
+"ja": "その前腕を踏みつけ、一気に登った。",
+"ko": "그것의 앞다리를 디디고, 줄곧 올라갔다."
+},
+"龙骸停了。": {
+"en": "The remains stopped.",
+"ja": "竜の骸が、止まった。",
+"ko": "용의 해골이 멈췄다."
+},
+"然后从里面塌下去。": {
+"en": "Then it caved in from inside.",
+"ja": "そして、内側から崩れ落ちた。",
+"ko": "그러고는 안쪽부터 무너져 내렸다."
+},
+"骨头一块一块掉。": {
+"en": "Bone by bone it fell.",
+"ja": "骨が、一本また一本と落ちる。",
+"ko": "뼈가 하나씩 떨어졌다."
+},
+"砸在地上，扬起很大的灰。": {
+"en": "Hit the ground and threw up a great cloud of dust.",
+"ja": "地面に叩きつけられ、大きな埃が立つ。",
+"ko": "땅에 부딪혀 커다란 먼지를 일으켰다."
+},
+"然后灰里流出了东西。": {
+"en": "Then something flowed out of the dust.",
+"ja": "そして埃の中から、何かが流れ出した。",
+"ko": "그리고 먼지 속에서 무언가 흘러나왔다."
+},
+"金色的，很稠。": {
+"en": "Golden. Thick.",
+"ja": "金色で、とろりと濃い。",
+"ko": "금빛이고, 아주 걸쭉했다."
+},
+"像化开的蜂蜜。": {
+"en": "Like melted honey.",
+"ja": "溶けた蜂蜜みたいに。",
+"ko": "녹은 꿀처럼."
+},
+"不烫手。": {
+"en": "Not hot to the touch.",
+"ja": "触っても、熱くない。",
+"ko": "손에 닿아도 뜨겁지 않았다."
+},
+"阿葵（下意识后退）": {
+"en": "Akui (backing off without thinking)",
+"ja": "アークイ（思わず後ずさる）",
+"ko": "아쿠이 (무의식적으로 물러선다)"
+},
+"\"……还有一个。": {
+"en": "\"...There's one more.",
+"ja": "\"……まだ、いる。",
+"ko": "\"……하나 더 있어."
+},
+"火焰与晶石组成的身体。": {
+"en": "A body made of flame and crystal.",
+"ja": "炎と晶石でできた、体。",
+"ko": "불꽃과 결정으로 이루어진 몸."
+},
+"脸上没有五官。": {
+"en": "No features on the face.",
+"ja": "顔には、目鼻口がない。",
+"ko": "얼굴에는 이목구비가 없었다."
+},
+"可是她在\"看\"我。": {
+"en": "And yet she was \"looking\" at me.",
+"ja": "なのに、彼女はあたしを\"見て\"いた。",
+"ko": "그런데도 그녀는 나를 \"보고\" 있었다."
+},
+"炎虫熔岩皇后": {
+"en": "Lava Queen of the Flame Insects",
+"ja": "炎虫熔岩皇后",
+"ko": "염충 용암 황후"
+},
+"\"为什么……\"": {
+"en": "\"Why...\"",
+"ja": "\"なぜ……\"",
+"ko": "\"왜……\""
+},
+"\"不肯放过……我的孩子……\"": {
+"en": "\"Won't let go... of my child...\"",
+"ja": "\"私の子を……放してくれないの……\"",
+"ko": "\"내 아이를…… 놓아주지 않는 거야……\""
+},
+"\"你的孩子？": {
+"en": "\"Your child?",
+"ja": "\"お前の、子？",
+"ko": "\"네 아이?"
+},
+"我没有——\"": {
+"en": "I didn't—\"",
+"ja": "あたしは、何も——\"",
+"ko": "나는 아무것도——\""
+},
+"快得完全不像刚才那具龙骸。": {
+"en": "So fast she was nothing like the dragon's remains.",
+"ja": "さっきの竜の骸とは、まるで違う速さ。",
+"ko": "방금 그 용의 해골과는 전혀 다른 속도였다."
+},
+"整个人化成一道流火，在场上穿梭。": {
+"en": "Her whole body became a streak of fire, weaving through the field.",
+"ja": "全身がひとすじの流火になって、戦場を駆け巡る。",
+"ko": "온몸이 한 줄기 흐르는 불이 되어, 전장을 누볐다."
+},
+"她的攻击很狂暴。": {
+"en": "Her attacks were savage.",
+"ja": "その攻撃は、荒れ狂っている。",
+"ko": "그녀의 공격은 광폭했다."
+},
+"但每一次挥出去，火里都会浮出一个很小的影子。": {
+"en": "But with every swing, a tiny shadow surfaced in the flame.",
+"ja": "けれど一振りごとに、炎の中から小さな影が浮かぶ。",
+"ko": "하지만 휘두를 때마다, 불꽃 속에서 아주 작은 그림자가 떠올랐다."
+},
+"（她在哭。": {
+"en": "（She was crying.",
+"ja": "（泣いて、いた。",
+"ko": "（그녀는 울고 있었다."
+},
+"她一边杀我们，一边在哭。": {
+"en": "Killing us, and crying.",
+"ja": "あたしたちを殺しながら、泣いている。",
+"ko": "우리를 죽이면서, 울고 있었다."
+},
+"我冲上去的时候，胸口那块碎片烧了起来。": {
+"en": "When I charged in, the shard in my chest caught fire.",
+"ja": "あたしが突っ込んだとき、胸の欠片が燃え上がった。",
+"ko": "내가 달려들었을 때, 가슴의 파편이 타올랐다."
+},
+"不是热。": {
+"en": "Not heat.",
+"ja": "熱くは、ない。",
+"ko": "뜨거운 게 아니었다."
+},
+"是\"亮\"。": {
+"en": "It was \"light\".",
+"ja": "\"光\"、だった。",
+"ko": "\"빛\"이었다."
+},
+"从我身体里往外亮。": {
+"en": "Light, shining out of me.",
+"ja": "体の内側から、外へ向かって光る。",
+"ko": "내 몸속에서 밖으로 빛나고 있었다."
+},
+"我的拳头砸在她的核心上。": {
+"en": "My fist hit her core.",
+"ja": "あたしの拳が、彼女の核を打った。",
+"ko": "내 주먹이 그녀의 핵을 때렸다."
+},
+"她没有爆。": {
+"en": "She didn't burst.",
+"ja": "彼女は、弾けなかった。",
+"ko": "그녀는 터지지 않았다."
+},
+"她停住了。": {
+"en": "She stopped.",
+"ja": "彼女は、止まった。",
+"ko": "그녀는 멈췄다."
+},
+"火一层一层退下去。": {
+"en": "The fire peeled back, layer by layer.",
+"ja": "炎が、一枚また一枚と引いていく。",
+"ko": "불꽃이 한 겹 한 겹 걷혔다."
+},
+"一个蜷着的女人。": {
+"en": "A woman, curled up.",
+"ja": "丸まった、女の人。",
+"ko": "몸을 웅크린 여자."
+},
+"虫族的。": {
+"en": "One of the insect kin.",
+"ja": "虫族の。",
+"ko": "충족의."
+},
+"透明的。": {
+"en": "Transparent.",
+"ja": "透き通っている。",
+"ko": "투명했다."
+},
+"像一层薄薄的水。": {
+"en": "Like a thin layer of water.",
+"ja": "薄い水の膜みたいに。",
+"ko": "얇은 물 한 겹 같았다."
+},
+"闭着眼睛。": {
+"en": "Eyes closed.",
+"ja": "目は、閉じたまま。",
+"ko": "눈은 감고 있었다."
+},
+"我伸出手。": {
+"en": "I reached out.",
+"ja": "手を、伸ばした。",
+"ko": "나는 손을 뻗었다."
+},
+"碰到了她。": {
+"en": "And touched her.",
+"ja": "そして、触れた。",
+"ko": "그녀에게 닿았다."
+},
+"场景 20｜记忆 · 三十年前的火石岭": {
+"en": "Scene 20｜Memory · Firestone Ridge, Thirty Years Ago",
+"ja": "シーン 20｜記憶 · 三十年前の火石嶺",
+"ko": "장면 20｜기억 · 삼십 년 전의 화석령"
+},
+"区域：记忆 · 火石岭部落（三十年前）": {
+"en": "Region: Memory · Firestone Ridge Tribe (thirty years ago)",
+"ja": "地域：記憶 · 火石嶺の部族（三十年前）",
+"ko": "지역: 기억 · 화석령 부족(삼십 년 전)"
+},
+"出场：莉亚（第一视角）、诺兰德士兵、艾伦特上将、教团高阶祭司": {
+"en": "Cast: Lia (first person), Noland soldier, Marshal Ailunte, High Priest of the Order",
+"ja": "登場：リア（一人称視点）、ノーランド兵、アイレンテ将軍、教団高階祭司",
+"ko": "등장: 리아 (1인칭 시점), 노란드 병사, 아일룬테 장군, 교단 고위 사제"
+},
+"情境：地龙的记忆。": {
+"en": "Setup: The earth dragon's memory.",
+"ja": "状況：地竜の、記憶。",
+"ko": "상황: 지룡의 기억."
+},
+"碰到的瞬间，我被拽了进去。": {
+"en": "The moment I touched her, I was pulled in.",
+"ja": "触れた瞬間、あたしは引き込まれた。",
+"ko": "닿는 순간, 나는 끌려 들어갔다."
+},
+"热。": {
+"en": "Heat.",
+"ja": "熱い。",
+"ko": "더위."
+},
+"到处都是热。": {
+"en": "Heat everywhere.",
+"ja": "どこもかしこも、熱い。",
+"ko": "어디든 뜨거웠다."
+},
+"我在一个部落里。": {
+"en": "I was in a tribe.",
+"ja": "あたしは、ひとつの部族の中にいた。",
+"ko": "나는 한 부족 안에 있었다."
+},
+"棚屋。": {
+"en": "Huts.",
+"ja": "掘っ立て小屋。",
+"ko": "움막."
+},
+"晾着的果子。": {
+"en": "Fruit hung out to dry.",
+"ja": "干してある果実。",
+"ko": "말리고 있는 열매."
+},
+"跑来跑去的孩子。": {
+"en": "Children running about.",
+"ja": "走り回る、子どもたち。",
+"ko": "뛰어다니는 아이들."
+},
+"（这是……火石岭？": {
+"en": "（This is... Firestone Ridge?",
+"ja": "（ここは……火石嶺？",
+"ko": "（여기가…… 화석령?"
+},
+"以前的样子？": {
+"en": "The way it used to be?",
+"ja": "昔の、姿？",
+"ko": "예전 모습?"
+},
+"然后地平线上出现了旗子。": {
+"en": "Then banners appeared on the horizon.",
+"ja": "そして地平線に、旗が現れた。",
+"ko": "그리고 지평선에 깃발이 나타났다."
+},
+"黑色的。": {
+"en": "Black.",
+"ja": "黒い。",
+"ko": "검은색."
+},
+"上面是鹰。": {
+"en": "An eagle on it.",
+"ja": "描かれているのは、鷲。",
+"ko": "그 위에는 매가 그려져 있었다."
+},
+"铁的声音。": {
+"en": "The sound of iron.",
+"ja": "鉄の、音。",
+"ko": "쇠 소리."
+},
+"很整齐，很沉。": {
+"en": "Very ordered. Very heavy.",
+"ja": "とても整っていて、とても重い。",
+"ko": "아주 가지런하고, 아주 무거웠다."
+},
+"像一整座山在走路。": {
+"en": "Like a whole mountain walking.",
+"ja": "山がひとつ、歩いてくるみたいに。",
+"ko": "산 하나가 걸어오는 것 같았다."
+},
+"屠杀开始的时候，没有任何宣告。": {
+"en": "When the massacre began, there was no announcement.",
+"ja": "虐殺が始まったとき、何の宣言もなかった。",
+"ko": "학살이 시작될 때, 아무런 선언도 없었다."
+},
+"第一排人倒下，第二排人才反应过来。": {
+"en": "The first row fell before the second row understood.",
+"ja": "前列が倒れてから、二列目はようやく事態を呑み込んだ。",
+"ko": "첫 줄이 쓰러진 뒤에야 둘째 줄이 상황을 알아챘다."
+},
+"士兵们笑着。": {
+"en": "The soldiers were laughing.",
+"ja": "兵たちは、笑っていた。",
+"ko": "병사들은 웃고 있었다."
+},
+"真的在笑。": {
+"en": "Truly laughing.",
+"ja": "本当に、笑っていた。",
+"ko": "정말로 웃고 있었다."
+},
+"他们把逃跑的人刺穿，然后蹲下去，从尸体里掏出亮晶晶的东西，塞进袋子。": {
+"en": "They ran the fleeing through, then crouched and dug something shining out of the corpses, stuffing it into bags.",
+"ja": "逃げる者を刺し貫き、しゃがみ込んで死体から光るものを取り出し、袋に詰める。",
+"ko": "도망치는 자를 꿰뚫고는, 쭈그려 앉아 시체에서 반짝이는 것을 꺼내 자루에 쑤셔 넣었다."
+},
+"高处站着一个人。": {
+"en": "Up on the rise stood one man.",
+"ja": "高みに、ひとり立っていた。",
+"ko": "높은 곳에 한 사람이 서 있었다."
+},
+"穿着很讲究的甲。": {
+"en": "In armor of fine make.",
+"ja": "凝った造りの、鎧を着ている。",
+"ko": "아주 잘 만든 갑옷을 입고 있었다."
+},
+"他没有动手。": {
+"en": "He didn't raise a hand.",
+"ja": "彼は、手を下さなかった。",
+"ko": "그는 손을 대지 않았다."
+},
+"他只是看着。": {
+"en": "He only watched.",
+"ja": "ただ、見ていた。",
+"ko": "그저 바라보고 있었다."
+},
+"（艾伦特。": {
+"en": "（Ailunte.",
+"ja": "（アイレンテ。",
+"ko": "（아일룬테."
+},
+"（爱娜说过这个名字。": {
+"en": "（Aina said that name.",
+"ja": "（アイナが、その名前を口にしていた。",
+"ko": "（아이나가 그 이름을 말한 적이 있다."
+},
+"一肚子坏水那个家伙。": {
+"en": "The one full of bad water.",
+"ja": "腹の底が真っ黒な、あの男。",
+"ko": "속이 온통 썩은 놈."
+},
+"我在跑。": {
+"en": "I was running.",
+"ja": "あたしは、走っている。",
+"ko": "나는 달리고 있었다."
+},
+"不是\"我\"在跑。": {
+"en": "It isn't \"me\" running.",
+"ja": "走っているのは、\"あたし\"じゃない。",
+"ko": "달리는 건 \"나\"가 아니다."
+},
+"是\"她\"在跑。": {
+"en": "It's \"her\".",
+"ja": "\"彼女\"が、走っている。",
+"ko": "\"그녀\"가 달리고 있다."
+},
+"莉亚（内心）": {
+"en": "Lia (inner voice)",
+"ja": "リア（心の声）",
+"ko": "리아 (마음속)"
+},
+"（至少……保住孩子……）": {
+"en": "（At least... keep the child...）",
+"ja": "（せめて……この子だけは……）",
+"ko": "（적어도……아이만은……）"
+},
+"一队士兵把她逼进死角。": {
+"en": "A squad of soldiers drove her into a dead end.",
+"ja": "一隊の兵が、彼女を袋小路に追い込んだ。",
+"ko": "병사 한 무리가 그녀를 막다른 곳으로 몰았다."
+},
+"他们围上来。": {
+"en": "They closed in.",
+"ja": "兵たちが、取り囲む。",
+"ko": "그들이 에워쌌다."
+},
+"笑得很脏。": {
+"en": "Smiling filthily.",
+"ja": "汚い笑みを浮かべて。",
+"ko": "더러운 웃음을 지으며."
+},
+"士兵": {
+"en": "Soldier",
+"ja": "兵士",
+"ko": "병사"
+},
+"\"跑啊。": {
+"en": "\"Run.",
+"ja": "\"走れよ。",
+"ko": "\"달려 봐."
+},
+"再跑啊。": {
+"en": "Run some more.",
+"ja": "もっと、走れよ。",
+"ko": "더 달려 봐."
+},
+"然后天裂了。": {
+"en": "Then the sky cracked.",
+"ja": "そして、空が裂けた。",
+"ko": "그리고 하늘이 갈라졌다."
+},
+"一道蓝金色的光，拖着长长的尾巴，从天上砸下来。": {
+"en": "A blue-gold light with a long tail came down out of the sky.",
+"ja": "青金色の光が、長い尾を引いて天から降ってきた。",
+"ko": "청금색 빛이 긴 꼬리를 끌며 하늘에서 떨어졌다."
+},
+"整座山炸了。": {
+"en": "The whole mountain blew.",
+"ja": "山が、丸ごと爆ぜた。",
+"ko": "산 전체가 폭발했다."
+},
+"岩浆像海一样立起来，然后砸下来。": {
+"en": "Magma stood up like a sea, then crashed down.",
+"ja": "マグマが海のように盛り上がり、そして叩き落とされた。",
+"ko": "마그마가 바다처럼 솟아올랐다가, 내리쳐졌다."
+},
+"她是火系的虫族。": {
+"en": "She was a fire-attribute insect kin.",
+"ja": "彼女は、火属性の虫族。",
+"ko": "그녀는 화속성 충족이었다."
+},
+"火不烧她。": {
+"en": "Fire doesn't burn her.",
+"ja": "火は、彼女を焼かない。",
+"ko": "불은 그녀를 태우지 않았다."
+},
+"她在滚烫的岩壁上爬。": {
+"en": "She crawled along scalding rock.",
+"ja": "彼女は、焼ける岩壁を這った。",
+"ko": "그녀는 뜨거운 암벽을 기어 올랐다."
+},
+"爬了很久。": {
+"en": "For a long time.",
+"ja": "長いこと、這った。",
+"ko": "오래오래 기었다."
+},
+"肚子不动了。": {
+"en": "The belly stopped moving.",
+"ja": "腹が、動かなくなった。",
+"ko": "배가 움직이지 않았다."
+},
+"莉亚（很轻，很轻）": {
+"en": "Lia (very, very softly)",
+"ja": "リア（とても、小さな声で）",
+"ko": "리아 (아주, 아주 작게)"
+},
+"\"……孩子？": {
+"en": "\"...Child?",
+"ja": "\"……この子？",
+"ko": "\"……아이?"
+},
+"孩子，动一下。": {
+"en": "Child. Move.",
+"ja": "子よ、動いて。",
+"ko": "아이야, 움직여 봐."
+},
+"\"动一下。": {
+"en": "\"Just move.",
+"ja": "\"動いて。",
+"ko": "\"움직여 봐."
+},
+"娘给你取名字。": {
+"en": "Mama will name you.",
+"ja": "母さんが、名前をつけてあげるから。",
+"ko": "엄마가 이름 지어 줄게."
+},
+"没有动。": {
+"en": "Nothing moved.",
+"ja": "動かなかった。",
+"ko": "움직이지 않았다."
+},
+"那声哭，不是哭。": {
+"en": "That cry wasn't a cry.",
+"ja": "その叫びは、泣き声じゃなかった。",
+"ko": "그 울음은 울음이 아니었다."
+},
+"是从喉咙最深处挤出来的一种声音。": {
+"en": "It was a sound squeezed out of the very bottom of the throat.",
+"ja": "喉の一番奥から、絞り出された音。",
+"ko": "목구멍 가장 깊은 곳에서 짜내진 소리였다."
+},
+"莉亚": {
+"en": "Lia",
+"ja": "リア",
+"ko": "리아"
+},
+"\"把我的孩子……还给我……\"": {
+"en": "\"Give me back... my child...\"",
+"ja": "\"私の子を……返して……\"",
+"ko": "\"내 아이를…… 돌려줘……\""
+},
+"她往火山最深处爬。": {
+"en": "She crawled deeper into the volcano.",
+"ja": "彼女は、火山の最も深いところへ這っていく。",
+"ko": "그녀는 화산 가장 깊은 곳으로 기어갔다."
+},
+"一边爬，一边念。": {
+"en": "Crawling, and reciting.",
+"ja": "這いながら、唱える。",
+"ko": "기어가면서, 중얼거렸다."
+},
+"念一句，火就旺一分。": {
+"en": "Each word, and the fire grew.",
+"ja": "一句ごとに、火は強くなる。",
+"ko": "한 마디 할 때마다, 불이 더욱 세차졌다."
+},
+"然后，火石岭所有的火，都停了。": {
+"en": "Then every fire in Firestone Ridge stopped.",
+"ja": "そして、火石嶺のすべての火が、止まった。",
+"ko": "그리고 화석령의 모든 불이 멈췄다."
+},
+"停了三天。": {
+"en": "For three days.",
+"ja": "三日間。",
+"ko": "사흘 동안."
+},
+"第四天，主火山口探出一只龙的爪子。": {
+"en": "On the fourth day, a dragon's claw came out of the main crater.",
+"ja": "四日目、主火口から竜の爪が一本、突き出した。",
+"ko": "나흘째, 주화구에서 용의 발톱이 나왔다."
+},
+"（握紧登山杖）\"别自己吓自己。": {
+"en": "(Gripping the trekking pole) \"Don't go frightening yourself.",
+"ja": "(トレッキングポールを握りしめて)\"自分で自分を怖がらせるな。",
+"ko": "(트레킹 폴을 꽉 쥐며) \"스스로 겁먹지 마."
+},
+"阿琳，哪块最容易采？": {
+"en": "Alin, which chunk is the easiest to get at?",
+"ja": "アリン、どの塊が一番採りやすい？",
+"ko": "아린, 어느 덩어리가 제일 캐기 쉬워?"
+},
+"\"右上方那块锥形结晶。": {
+"en": "\"That cone-shaped crystal up on the right.",
+"ja": "\"右上の円錐形の結晶。",
+"ko": "\"오른쪽 위의 원뿔형 결정."
+},
+"纯度最高，结构也独立。": {
+"en": "The purest of the lot, and it stands apart from the rest.",
+"ja": "純度が一番高くて、構造も独立している。",
+"ko": "순도가 가장 높고 구조도 따로 떨어져 있어."
+},
+"\"应该能整块取下来。": {
+"en": "\"We should be able to take it down in one piece.",
+"ja": "\"丸ごと切り出せるはず。",
+"ko": "\"통째로 떼어낼 수 있을 거야."
+},
+"但得有人爬上去。": {
+"en": "But someone has to climb up there.",
+"ja": "でも、誰かが登らないといけない。",
+"ko": "하지만 누군가 올라가야 해."
+},
+"（举手）\"我来！": {
+"en": "(Raising a hand) \"Me! I'll go!",
+"ja": "(手を挙げて)\"私が行く！",
+"ko": "(손을 들며) \"내가 할래!"
+},
+"爬高我最拿手了！": {
+"en": "Climbing high is what I'm best at!",
+"ja": "高いところに登るのは得意なんだ！",
+"ko": "높은 데 오르는 건 내 특기야!"
+},
+"阿吉爬上冰壁的凸起。": {
+"en": "Aji scrambles up onto a knob of the ice wall.",
+"ja": "アジが氷壁の出っ張りによじ登る。",
+"ko": "아지가 얼음벽의 튀어나온 부분을 기어오른다."
+},
+"我们在下面仰着头，照明水晶的光在冰面上晃。": {
+"en": "We crane our necks from below, the light-crystal's glow wavering across the ice.",
+"ja": "私たちは下から見上げている。照明水晶の光が氷の上で揺れていた。",
+"ko": "우리는 아래에서 고개를 들어 올려다본다. 조명 수정의 빛이 얼음 위에서 흔들린다."
+},
+"（忽然抓住我的袖子）\"阿葵……水滴声，是不是变快了？": {
+"en": "(Suddenly grabbing my sleeve) \"Akui... isn't the dripping getting faster?",
+"ja": "(とっさに私の袖をつかんで)\"アークイ……水滴の音、速くなってない？",
+"ko": "(갑자기 내 소매를 붙잡으며) \"아쿠이…… 물방울 소리, 빨라진 것 같지 않아?"
+},
+"嘀嗒。": {
+"en": "Drip. Drip.",
+"ja": "ぽたり。ぽたり。",
+"ko": "똑. 똑."
+},
+"原本缓慢的水声，不知什么时候变得急促，甚至乱了。": {
+"en": "The slow sound of water had, at some point, turned hurried — even disordered.",
+"ja": "ゆっくりだった水音が、いつの間にかせわしなく、いや、乱れていた。",
+"ko": "느긋하던 물소리가 어느새 다급해졌고, 심지어 흐트러져 있었다."
+},
+"她脚下的冰层，传来一声极轻的「咔嚓」。": {
+"en": "From the ice beneath her feet comes a very faint 「crack」.",
+"ja": "彼女の足元の氷が、ごく小さく「パキッ」と鳴った。",
+"ko": "그녀 발밑 얼음에서 아주 작게 「짜각」 소리가 났다."
+},
+"\"冰层应力在变！": {
+"en": "\"The stress in the ice is shifting!",
+"ja": "\"氷の応力が変わってる！",
+"ko": "\"얼음의 응력이 변하고 있어!"
+},
+"阿吉，别动！": {
+"en": "Aji, don't move!",
+"ja": "アジ、動かないで！",
+"ko": "아지, 움직이지 마!"
+},
+"已经晚了。": {
+"en": "It was already too late.",
+"ja": "もう遅かった。",
+"ko": "이미 늦었다."
+},
+"结晶落进阿吉手里。": {
+"en": "The crystal drops into Aji's hands.",
+"ja": "結晶がアジの手に落ちる。",
+"ko": "결정이 아지의 손에 떨어진다."
+},
+"同一瞬间，她脚下那一整片冰壁龟裂开来。": {
+"en": "In that same instant, the whole sheet of ice beneath her feet split open.",
+"ja": "その瞬間、彼女の足元の氷壁が一面にひび割れた。",
+"ko": "바로 그 순간, 그녀 발밑의 얼음벽 전체가 갈라졌다."
+},
+"后面露出一个黑漆漆的、更深的窟窿。": {
+"en": "Behind it, a pitch-black hollow, deeper than the rest, was exposed.",
+"ja": "その奥に、真っ黒でより深い穴が現れた。",
+"ko": "그 뒤로 새까맣고 더 깊은 구멍이 드러났다."
+},
+"一股气味涌出来。": {
+"en": "A smell pours out.",
+"ja": "においが噴き出してくる。",
+"ko": "냄새가 쏟아져 나온다."
+},
+"不是腐臭。": {
+"en": "Not the stench of rot.",
+"ja": "腐ったにおいではない。",
+"ko": "썩은 냄새가 아니다."
+},
+"是浓烈的、带铁锈和甜腻的腥气。": {
+"en": "It is a thick, raw smell of blood, laced with rust and a cloying sweetness.",
+"ja": "濃厚な、鉄錆と甘ったるさの混じった血のにおいだ。",
+"ko": "진하고, 쇠 녹과 달착지근함이 섞인 피비린내다."
+},
+"光扫进窟窿深处。": {
+"en": "The light sweeps into the depths of the hollow.",
+"ja": "光が穴の奥まで差し込む。",
+"ko": "빛이 구멍 깊숙이 훑고 들어간다."
+},
+"密密麻麻。": {
+"en": "Packed tight.",
+"ja": "びっしりと。",
+"ko": "빽빽하다."
+},
+"更多的东西冻在里面。": {
+"en": "More things, frozen inside.",
+"ja": "もっと多くのものが凍りついている。",
+"ko": "더 많은 것들이 얼어붙어 있다."
+},
+"破背包。": {
+"en": "Torn rucksacks.",
+"ja": "破れた背負い袋。",
+"ko": "찢어진 배낭."
+},
+"断掉的武器。": {
+"en": "Snapped weapons.",
+"ja": "折れた武器。",
+"ko": "부러진 무기."
+},
+"还有几具蜷缩的、覆着冰霜的——人。": {
+"en": "And several huddled, frost-covered — people.",
+"ja": "そして、幾体か丸まった、霜をかぶった——人。",
+"ko": "그리고 몇 구의 웅크린, 서리 덮인 —— 사람."
+},
+"（厉声）\"阿吉！": {
+"en": "(Sharply) \"Aji!",
+"ja": "(鋭く)\"アジ！",
+"ko": "(날카롭게) \"아지!"
+},
+"把石头扔下来！": {
+"en": "Drop the stone!",
+"ja": "石を下に投げて！",
+"ko": "돌을 아래로 던져!"
+},
+"然后慢慢爬！": {
+"en": "Then climb down slowly!",
+"ja": "それから、ゆっくり降りて！",
+"ko": "그다음 천천히 내려와!"
+},
+"\"别看里面！": {
+"en": "\"Don't look inside!",
+"ja": "\"中を見ないで！",
+"ko": "\"안을 보지 마!"
+},
+"她抖着手照做。": {
+"en": "Her hands trembling, she does as told.",
+"ja": "彼女は手を震わせながら、そのとおりにした。",
+"ko": "그녀는 손을 떨며 시키는 대로 했다."
+},
+"冰耀岩落进我手里的布袋，发出一声脆响。": {
+"en": "The Frostglow Stone drops into the cloth bag in my hand with a sharp little clack.",
+"ja": "氷耀岩が私の手の布袋に落ちて、乾いた音を立てた。",
+"ko": "빙요암이 내 손의 천 주머니로 떨어지며 맑은 소리를 냈다."
+},
+"场景 08｜冰洞 · 洞口外的影子": {
+"en": "Scene 08｜Ice Cave · The Shadow Outside the Entrance",
+"ja": "シーン08｜氷洞・洞口の外の影",
+"ko": "장면 08｜얼음동굴 · 동굴 입구 밖의 그림자"
+},
+"区域：冰瀑后的天然冰洞 · 洞口": {
+"en": "Region: Natural ice cave behind the frozen falls · Entrance",
+"ja": "地域：氷瀑の奥の天然氷洞・洞口",
+"ko": "지역: 얼음폭포 뒤의 천연 얼음동굴 · 동굴 입구"
+},
+"情境：黑影掠过；": {
+"en": "Situation: A shadow flits past;",
+"ja": "状況：黒い影がよぎる；",
+"ko": "상황: 검은 그림자가 스쳐 지나간다;"
+},
+"巨大脚印指向归路；": {
+"en": "huge footprints point toward the way back;",
+"ja": "巨大な足跡が帰り道を指す；",
+"ko": "거대한 발자국이 돌아갈 길을 가리킨다;"
+},
+"改道撤离。": {
+"en": "withdraw by a different route.",
+"ja": "別ルートで撤退する。",
+"ko": "경로를 바꿔 철수한다."
+},
+"阿吉开始往下爬。": {
+"en": "Aji starts down.",
+"ja": "アジが降り始める。",
+"ko": "아지가 내려오기 시작한다."
+},
+"爬到一半——": {
+"en": "Halfway down—",
+"ja": "半分まで降りたところで——",
+"ko": "절반쯤 내려왔을 때——"
+},
+"（短促地惊叫，指着洞口）\"影子！": {
+"en": "(A short cry, pointing at the entrance) \"Shadow!",
+"ja": "(短い悲鳴を上げ、洞口を指して)\"影！",
+"ko": "(짧게 비명을 지르며 동굴 입구를 가리키며) \"그림자!"
+},
+"外面有影子过去了！": {
+"en": "A shadow just went past outside!",
+"ja": "外を影が通った！",
+"ko": "밖으로 그림자가 지나갔어!"
+},
+"水晶猛地转向洞口。": {
+"en": "The crystal whips toward the entrance.",
+"ja": "水晶が勢いよく洞口へ向く。",
+"ko": "수정이 확 동굴 입구로 향한다."
+},
+"一道佝偻的、异常高大的黑影，在洞外的雪上一闪而过。": {
+"en": "A hunched, unnaturally tall black shape flashes across the snow beyond the cave mouth.",
+"ja": "猫背の、異様に背の高い黒い影が、洞外の雪の上を一瞬で横切った。",
+"ko": "구부정하고 이상하게 키가 큰 검은 그림자가 동굴 밖 눈밭을 한순간 스쳐 지나갔다."
+},
+"快得不像活物。": {
+"en": "Too fast to be a living thing.",
+"ja": "生き物とは思えない速さだった。",
+"ko": "살아 있는 것 같지 않은 속도였다."
+},
+"雪地上，留下几个很深的脚印。": {
+"en": "In the snow it left a few very deep footprints.",
+"ja": "雪の上に、いくつか深い足跡が残されていた。",
+"ko": "눈밭에는 아주 깊은 발자국 몇 개가 남아 있었다."
+},
+"脚印的方向——": {
+"en": "The direction of the prints—",
+"ja": "足跡の向かう先——",
+"ko": "발자국의 방향은——"
+},
+"是我们来时的路。": {
+"en": "is the way we came.",
+"ja": "私たちが来た道だった。",
+"ko": "우리가 왔던 길이다."
+},
+"（飞快收起工具）\"采集完成。": {
+"en": "(Packing the tools away fast) \"Harvest complete.",
+"ja": "(素早く道具をしまう)\"採集完了。",
+"ko": "(재빨리 도구를 챙기며) \"채집 완료."
+},
+"\"建议立刻原路返回，但必须变路线。": {
+"en": "\"I'd say we go straight back the way we came — but we have to change our route.",
+"ja": "\"すぐ来た道を戻るべき。でも、ルートは変えないと。",
+"ko": "\"즉시 왔던 길로 돌아가야 해. 하지만 경로는 바꿔야 해."
+},
+"那东西可能守在常规路径上。": {
+"en": "That thing might be lying in wait on the usual path.",
+"ja": "あれは、いつもの道で待ち伏せしているかもしれない。",
+"ko": "그 녀석이 평소 경로에서 기다리고 있을지도 몰라."
+},
+"（把布袋紧紧抱在怀里）\"走。": {
+"en": "(Clutching the cloth bag tight to my chest) \"Move.",
+"ja": "(布袋を胸にしっかり抱えて)\"行く。",
+"ko": "(천 주머니를 가슴에 꼭 끌어안고) \"가자."
+},
+"阿吉，能行吗？": {
+"en": "Aji, can you walk?",
+"ja": "アジ、歩ける？",
+"ko": "아지, 걸을 수 있겠어?"
+},
+"（落地，腿还在抖，用力点头）\"能、能走！": {
+"en": "(Landing, legs still trembling, nodding hard) \"I-I can walk!",
+"ja": "(着地、まだ脚が震えているのに力強くうなずいて)\"あ、歩ける！",
+"ko": "(착지, 다리는 아직 떨리는데 힘껏 고개를 끄덕이며) \"걸, 걸을 수 있어!"
+},
+"洞口外，那道拖痕旁边，多了一串新的脚印。": {
+"en": "Outside the cave mouth, beside that drag mark, a fresh trail of footprints had appeared.",
+"ja": "洞口の外、あの引きずった跡のそばに、新しい足跡が一筋増えていた。",
+"ko": "동굴 입구 밖, 그 끌린 자국 옆에 새로운 발자국이 한 줄 늘어 있었다."
+},
+"很大，一路延伸进远处浓雾笼罩的峡谷。": {
+"en": "Enormous, stretching off into the gorge swallowed by thick fog far away.",
+"ja": "とても大きく、遠くの濃霧に包まれた峡谷へと続いている。",
+"ko": "아주 커다란데, 멀리 짙은 안개에 잠긴 협곡으로 이어져 있었다."
+},
+"那正是阿婆故事里「饱食之雾」的方向。": {
+"en": "That was exactly the direction of the 「Fog of Satiety」 from Granny's story.",
+"ja": "それはまさしく、お婆ちゃんの話に出てきた「飽食の霧」の方向だった。",
+"ko": "그건 바로 할머니 이야기 속 「포식의 안개」가 있는 방향이었다."
+},
+"而我们进洞时留下的脚印旁边，还多了一行。": {
+"en": "And next to the prints we left going in, there was another line.",
+"ja": "そして、私たちが洞窟に入るときに残した足跡のそばにも、もう一筋。",
+"ko": "그리고 우리가 동굴에 들어갈 때 남긴 발자국 옆에도 한 줄이 더 있었다."
+},
+"赤足。": {
+"en": "Barefoot.",
+"ja": "裸足。",
+"ko": "맨발."
+},
+"巨大。": {
+"en": "Huge.",
+"ja": "巨大。",
+"ko": "거대하다."
+},
+"像是有什么东西，曾经静静地站在雾里，看着我们进去。": {
+"en": "As if something had stood quietly in the fog, watching us go in.",
+"ja": "何かが、霧の中に静かに立って、私たちが入っていくのを見ていたかのようだ。",
+"ko": "무언가가 안개 속에 조용히 서서 우리가 들어가는 걸 지켜보고 있었던 것만 같다."
+},
+"（小声，几乎要哭）\"它……它一直在看我们？": {
+"en": "(Whispering, almost in tears) \"It... it's been watching us the whole time?",
+"ja": "(小声で、泣きそうに)\"あれ……ずっと私たちを見てたの？",
+"ko": "(작은 소리로, 울 것처럼) \"그게…… 계속 우리를 보고 있었어?"
+},
+"（不是「一直在看」。": {
+"en": "(It wasn't 「watching all along」.",
+"ja": "(「ずっと見ていた」のではない。",
+"ko": "(\"계속 보고 있었다\"가 아니다."
+},
+"是「一直在等」。": {
+"en": "It was 「waiting all along」.",
+"ja": "「ずっと待っていた」のだ。",
+"ko": "\"계속 기다리고 있었다\"는 것이다."
+},
+"（等我们走得更深一点。": {
+"en": "(Waiting for us to go a little deeper.",
+"ja": "(私たちがもう少し奥へ進むのを。",
+"ko": "(우리가 조금 더 깊이 들어가기를."
+},
+"（等我们把背转过去。": {
+"en": "(Waiting for us to turn our backs.",
+"ja": "(私たちが背を向けるのを。",
+"ko": "(우리가 등을 돌리기를."
+},
+"\"别回头。": {
+"en": "\"Don't look back.",
+"ja": "\"振り返らないで。",
+"ko": "\"뒤돌아보지 마."
+},
+"走。": {
+"en": "Go.",
+"ja": "行く。",
+"ko": "가자."
+},
+"场景 09｜归途 · 王城": {
+"en": "Scene 09｜The Road Home · Royal Capital",
+"ja": "シーン09｜帰路・王城",
+"ko": "장면 09｜귀로 · 왕성"
+},
+"区域：雪山 → 王城学院": {
+"en": "Region: Snow Mountain → Royal Academy",
+"ja": "地域：雪山 → 王城学院",
+"ko": "지역: 설산 → 왕성 학원"
+},
+"情境：把东西收进背包，原路返回。": {
+"en": "Situation: Put everything into the pack and go back the way they came.",
+"ja": "状況：荷物を背負い袋に収め、来た道を戻る。",
+"ko": "상황: 물건을 배낭에 챙기고 왔던 길로 돌아간다."
+},
+"到山脚的时候天亮了。": {
+"en": "By the time we reached the foot of the mountain, dawn had broken.",
+"ja": "山のふもとに着いたときには、夜が明けていた。",
+"ko": "산기슭에 닿았을 때는 날이 밝아 있었다."
+},
+"阿婆站在门口看我们。": {
+"en": "Granny stood in the doorway, watching us.",
+"ja": "お婆ちゃんが戸口に立って、私たちを見ていた。",
+"ko": "할머니가 문간에 서서 우리를 보고 있었다."
+},
+"她什么也没问。": {
+"en": "She didn't ask a thing.",
+"ja": "彼女は何も聞かなかった。",
+"ko": "그녀는 아무것도 묻지 않았다."
+},
+"（递过热汤）\"回来了就好。": {
+"en": "(Passing over hot soup) \"So long as you're back safe.",
+"ja": "(熱いスープを差し出して)\"無事に帰ってきたなら、それでいい。",
+"ko": "(뜨거운 수프를 건네며) \"돌아왔으니 됐다."
+},
+"（双手接过）\"阿婆。": {
+"en": "(Taking it with both hands) \"Granny.",
+"ja": "(両手で受け取って)\"お婆ちゃん。",
+"ko": "(두 손으로 받으며) \"할머니."
+},
+"那条河改道以后，是不是再也没有水流进那个山谷了。": {
+"en": "Since that river changed its course, no water flows into that valley anymore, does it.",
+"ja": "あの川が流れを変えてから、もうあの谷には水が流れ込まなくなったの。",
+"ko": "그 강이 물길을 바꾼 뒤로, 이제 그 골짜기에는 물이 흘러들지 않게 된 거지."
+},
+"（看了我一会儿）\"……是啊。": {
+"en": "(Looking at me for a while) \"...That's right.",
+"ja": "(しばらく私を見て)\"……ああ。",
+"ko": "(잠시 나를 보다가) \"……그래."
+},
+"一点都没有了。": {
+"en": "Not a single drop.",
+"ja": "一滴もな。",
+"ko": "한 방울도 없지."
+},
+"\"那它们喝什么。": {
+"en": "\"Then what do they drink.",
+"ja": "\"じゃあ、あれらは何を飲むの。",
+"ko": "\"그럼 그것들은 뭘 마셔."
+},
+"（很轻地）\"喝雪。": {
+"en": "(Very softly) \"They drink snow.",
+"ja": "(ごく小さく)\"雪を飲むのさ。",
+"ko": "(아주 가만히) \"눈을 마셔."
+},
+"回到王城，是第三天的黄昏。": {
+"en": "We were back in the royal capital at dusk on the third day.",
+"ja": "王城に戻ったのは、三日目の夕暮れだった。",
+"ko": "왕성으로 돌아온 건 사흘째 날의 황혼이었다."
+},
+"宿舍的炉子冷了。": {
+"en": "The stove in the dormitory had gone cold.",
+"ja": "寮のストーブは冷えていた。",
+"ko": "기숙사의 난로는 식어 있었다."
+},
+"我把《雪脉低语》放在最上面。": {
+"en": "I set 《Whisper of the Snow Veins》 on top of the pile.",
+"ja": "私は《雪脈の囁き》を一番上に置いた。",
+"ko": "나는 《설맥의 속삭임》을 가장 위에 두었다."
+},
+"书页自己翻了一页，停在「冬之巫女」那一章。": {
+"en": "The pages turned by themselves and stopped at the chapter 「Maiden of Winter」.",
+"ja": "ページがひとりでに一枚めくれ、「冬の巫女」の章で止まった。",
+"ko": "책장이 저절로 한 장 넘어가, 「겨울의 무녀」 장에서 멈췄다."
+},
+"窗外，又开始下雪了。": {
+"en": "Outside the window, it had begun to snow again.",
+"ja": "窓の外では、また雪が降り始めていた。",
+"ko": "창밖에서는 다시 눈이 내리기 시작했다."
+},
+"（赤鬼在山谷里。": {
+"en": "(The Red Oni is in the valley.",
+"ja": "(赤鬼は谷にいる。",
+"ko": "(붉은 오니는 골짜기에 있다."
+},
+"巫女在绝情顶。": {
+"en": "The maiden is at Heartless Peak.",
+"ja": "巫女は絶情頂にいる。",
+"ko": "무녀는 절정봉에 있다."
+},
+"（雪兔阿婆知道的，比她说出来的多。": {
+"en": "(Granny Snow Rabbit knows more than she lets on.",
+"ja": "(雪兎のお婆ちゃんは、口にしたことより多くを知っている。",
+"ko": "(눈토끼 할머니는 말한 것보다 더 많이 알고 있다."
+},
+"（而我床板底下那本残页的作者，到现在还没有名字。": {
+"en": "(And the author of those loose pages under my bed still has no name.",
+"ja": "(そして、私の寝台の下にあるあの切れ端の作者は、今も名もない。",
+"ko": "(그리고 내 침대 밑 그 낡은 페이지의 저자는 아직 이름이 없다."
+},
+"第四章支线 · 关键信息速查": {
+"en": "Chapter 4 Side Story · Key Information at a Glance",
+"ja": "第四章サイドストーリー・重要情報早見表",
+"ko": "제4장 사이드 스토리 · 핵심 정보 요약"
+},
+"项内容关键道具冰耀岩（纯度最高的一块由阿吉采下）、《雪脉低语》（兽皮封面，只印一朵雪花）雪见汤雪山温泉旅店；": {
+"en": "Item Content Key items The Frostglow Stone (the purest chunk was brought down by Aji), 《Whisper of the Snow Veins》 (beast-hide cover, stamped with a single snowflake) Yukimi-no-Yu Snow Mountain hot spring inn;",
+"ja": "項目内容重要アイテム氷耀岩（最も純度の高い一塊はアジが採った）、《雪脈の囁き》（獣皮の表紙、雪の結晶がひとつだけ押されている）雪見湯雪山温泉宿；",
+"ko": "항목내용핵심 아이템빙요암(가장 순도 높은 덩어리는 아지가 캐냈다), 《설맥의 속삭임》(짐승 가죽 표지, 눈꽃 한 송이만 찍혀 있다) 유키미노유 설산 온천 여관;"
+},
+"雪兔阿婆；": {
+"en": "Granny Snow Rabbit;",
+"ja": "雪兎のお婆ちゃん；",
+"ko": "눈토끼 할머니;"
+},
+"姜茶；": {
+"en": "Ginger tea;",
+"ja": "生姜茶；",
+"ko": "생강차;"
+},
+"她知道得比说出来的多谷穗庄两百多年前的小村，靠一条不冻的河活着，种苦麦，染靛蓝暗红石头岩生从上游冰窟祭坛旁带回；": {
+"en": "She knows more than she lets on Grainvale Village A hamlet from over two hundred years ago that lived off a river that never froze, grew bitter wheat, and dyed indigo Deep-red stone Yansheng brought it back from beside the altar in the ice hollow upstream;",
+"ja": "彼女は口にしたことより多くを知っている谷穂荘二百数年前の小さな村。凍らない川に支えられ、苦麦を育て、藍を染めた暗紅の石岩生が上流の氷窟の祭壇のそばから持ち帰った；",
+"ko": "그녀는 말한 것보다 더 많이 안다 곡수장 이백여 년 전의 작은 마을, 얼지 않는 강 덕에 살아가며 쓴 밀을 기르고 쪽빛을 들였다 암적색 돌 옌성이 상류 얼음굴 제단 옆에서 가져왔다;"
+},
+"石粉入井水，全村共饮；": {
+"en": "Stone dust in the well water, drunk by the whole village;",
+"ja": "石の粉を井戸水に入れ、村中で飲んだ；",
+"ko": "돌가루를 우물물에 넣어 마을 사람들이 모두 마셨다;"
+},
+"带来「诅咒之饿」小蓟心善手巧；": {
+"en": "Brought the 「Curse of Hunger」 Xiaoji, kind of heart and clever of hand;",
+"ja": "「呪いの飢え」をもたらした小薊心優しく、手先が器用；",
+"ko": "「저주의 굶주림」을 불러왔다 샤오지 마음씨가 착하고 손재주가 좋았다;"
+},
+"唯一幸存者；": {
+"en": "The sole survivor;",
+"ja": "唯一の生き残り；",
+"ko": "유일한 생존자;"
+},
+"被推下河冲出村界；": {
+"en": "Pushed into the river and swept past the village boundary;",
+"ja": "川へ突き落とされ、村の外へ流された；",
+"ko": "강으로 밀쳐져 마을 경계 밖으로 떠내려갔다;"
+},
+"写下一切埋好，人消失于雪山岩生独自去冰窟砸石头，再没回来；": {
+"en": "Wrote everything down and buried it, then vanished into the snow mountain Yansheng went alone to the ice hollow to break the stone, and never came back;",
+"ja": "すべてを書き記して埋め、雪山の中へ消えた岩生ひとり氷窟へ石を砕きに行き、二度と戻らなかった；",
+"ko": "모든 것을 적어 묻고, 설산 속으로 사라졌다 옌성 홀로 얼음굴에 돌을 깨러 갔다가 다시 돌아오지 않았다;"
+},
+"传闻成胸口插刀的赤鬼，或抱石封于冰中赤鬼村民异变：暗红皮肤、黑长指甲；": {
+"en": "Rumor turned him into a Red Oni with a blade in his chest, or one sealed in the ice clutching the stone The Red Oni villagers' change: dark crimson skin, long black nails;",
+"ja": "噂では胸に刀の刺さった赤鬼、あるいは石を抱いて氷に封じられた赤鬼となった赤鬼の村人たちの異変：暗紅の皮膚、黒く長い爪；",
+"ko": "소문 속에서는 가슴에 칼이 박힌 붉은 오니, 혹은 돌을 안은 채 얼음에 갇힌 존재가 되었다 붉은 오니 마을 사람들의 변이: 암적색 피부, 검고 긴 손톱;"
+},
+"永远饥饿、死不了；": {
+"en": "Forever hungry, unable to die;",
+"ja": "永遠に飢え、死ねない；",
+"ko": "영원히 굶주리고, 죽지 못한다;"
+},
+"吃尽一切，包括彼此噬骨溪改道非自然；": {
+"en": "Devoured everything, each other included Bone-Gnawing Creek's diversion was not natural;",
+"ja": "互いさえも食い尽くす噬骨渓の流路変更は自然ではなかった；",
+"ko": "서로까지 모두 먹어치웠다 식골계의 물길 변경은 자연이 아니었다;"
+},
+"新河道绕开山谷；": {
+"en": "The new channel bypasses the valley;",
+"ja": "新しい河道は谷を避けている；",
+"ko": "새 물길은 골짜기를 비켜 갔다;"
+},
+"「山那边的『东西』不想让水流经餐桌」未解洞口黑影；": {
+"en": "「The 『thing』 beyond the mountain doesn't want the water flowing past its dinner table」 Unresolved The shadow at the cave mouth;",
+"ja": "「山の向こうの『何か』は、水が食卓を流れるのを望んでいない」未解明洞口の影；",
+"ko": "「산 너머의 『무언가』는 물이 식탁을 지나가는 걸 원하지 않는다」 미해결 동굴 입구의 그림자;"
+},
+"赤足巨印；": {
+"en": "Giant bare footprints;",
+"ja": "裸足の巨大な足跡；",
+"ko": "맨발의 거대한 발자국;"
+},
+"遗骸是否谷穗庄人；": {
+"en": "Whether the remains are Grainvale villagers;",
+"ja": "遺骸は谷穂荘の者なのか；",
+"ko": "유해가 곡수장 사람인지;"
+},
+"小蓟的记录埋在哪；": {
+"en": "Where Xiaoji's records were buried;",
+"ja": "小薊の記録はどこに埋められたのか；",
+"ko": "샤오지의 기록이 어디에 묻혔는지;"
+},
+"阿婆还瞒了什么": {
+"en": "What else Granny is hiding",
+"ja": "お婆ちゃんはまだ何を隠しているのか",
+"ko": "할머니가 아직 숨기고 있는 것"
 }
 }
