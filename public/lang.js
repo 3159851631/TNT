@@ -34,6 +34,13 @@
   };
 
   // 按页面类型决定要加载哪些词表（避免每页都背整站词典）
+  function withVersion(url) {
+    const meta = document.querySelector('meta[name="i18n-v"]');
+    const v = meta ? meta.getAttribute('content') : '';
+    if (!v) return url;
+    return url + (url.includes('?') ? '&' : '?') + 'v=' + encodeURIComponent(v);
+  }
+
   function chunkUrls() {
     const path = location.pathname;
     const urls = ['/i18n.json'];
@@ -57,7 +64,7 @@
     if (loading) return loading;
     loading = Promise.all(
       chunkUrls().map((u) =>
-        fetch(u, { cache: 'force-cache' })
+        fetch(withVersion(u), { cache: 'no-cache' })
           .then((r) => (r.ok ? r.json() : null))
           .catch(() => null)
       )
@@ -218,6 +225,7 @@
     translateText(lang);
     translateAttrs(lang);
     updateSwitch(lang);
+    document.documentElement.classList.remove('i18n-pending');
     document.dispatchEvent(new CustomEvent('tnt:lang', { detail: { lang } }));
   }
 

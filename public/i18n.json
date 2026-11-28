@@ -860,9 +860,9 @@
 "ko": "젤"
 },
 "初始森林": {
-"en": "Starting Forest",
+"en": "Initial Forest",
 "ja": "始まりの森",
-"ko": "초기 숲"
+"ko": "시작의 숲"
 },
 "初学者法杖": {
 "en": "Novice Staff",
@@ -935,9 +935,9 @@
 "ko": "회령 덩굴"
 },
 "地牢（无限地下城）": {
-"en": "Dungeon (Endless Dungeon)",
+"en": "Dungeon (Infinite Dungeon)",
 "ja": "ダンジョン（無限地下城）",
-"ko": "던전 (무한 지하성)"
+"ko": "던전（무한 지하성）"
 },
 "基础锻造台": {
 "en": "Basic Forge",
@@ -982,7 +982,7 @@
 "天空城（魔羽天城）": {
 "en": "Sky City (Demonwing Sky Citadel)",
 "ja": "天空城（魔羽天城）",
-"ko": "천공성 (마우천성)"
+"ko": "하늘 도시（마우 천성）"
 },
 "天罚": {
 "en": "Divine Punishment",
@@ -1020,9 +1020,9 @@
 "ko": "용살검"
 },
 "山下小镇": {
-"en": "Foothill Town",
+"en": "Town at the Foot of the Mountain",
 "ja": "山麓の町",
-"ko": "산기슭 마을"
+"ko": "산 아래 마을"
 },
 "巨型·蚀铁蟹咩咩（空气水压缩魔导球）": {
 "en": "Giant · Iron-Eating Crab Miemie (Air-Water Compression Magical Orb)",
@@ -1225,9 +1225,9 @@
 "ko": "영동 호박"
 },
 "永夜区（荒漠）": {
-"en": "Eternal Night Region (Wasteland)",
-"ja": "永夜区（荒漠）",
-"ko": "영야 구역 (황무지)"
+"en": "Evernight Zone (Wasteland)",
+"ja": "永夜区（荒野）",
+"ko": "영원한 밤 구역（황무지）"
 },
 "永暗晶石": {
 "en": "Eternal Darkness Crystal",
@@ -1250,14 +1250,14 @@
 "ko": "모래폭풍 핵심 · 샤바의 왕"
 },
 "沙滩区（海洋）": {
-"en": "Beach Zone (Ocean)",
-"ja": "砂浜区（海洋）",
-"ko": "해변 구역 (해양)"
+"en": "Beach Zone (Sea)",
+"ja": "砂浜区（海）",
+"ko": "해변 구역（바다）"
 },
 "沙漠（炎沙国）": {
-"en": "Desert (Blazing Sand Kingdom)",
+"en": "Desert (Flame Sand Kingdom)",
 "ja": "砂漠（炎砂国）",
-"ko": "사막 (염사국)"
+"ko": "사막（염사국）"
 },
 "沙灵珠": {
 "en": "Sand Spirit Orb",
@@ -1275,9 +1275,9 @@
 "ko": "방랑자의 단도"
 },
 "海妖区（艾兰德里亚）": {
-"en": "Siren Region (Aelendria)",
-"ja": "海妖区（アエレンドリア）",
-"ko": "세이렌 구역 (아엘렌드리아)"
+"en": "Siren Zone (Elandria)",
+"ja": "海妖区（エランドリア）",
+"ko": "해요 구역（엘란드리아）"
 },
 "海盗弯刀": {
 "en": "Pirate Cutlass",
@@ -1327,7 +1327,7 @@
 "火石领": {
 "en": "Firestone Territory",
 "ja": "火石領",
-"ko": "화석령"
+"ko": "부싯돌 영지"
 },
 "灰烬": {
 "en": "Ash",
@@ -1420,9 +1420,9 @@
 "ko": "단단한 가죽"
 },
 "穹翼族（瘟疫之地）": {
-"en": "Skywing Clan (Plaguelands)",
+"en": "Skywing Tribe (Plaguelands)",
 "ja": "穹翼族（疫病の地）",
-"ko": "궁익족 (역병의 땅)"
+"ko": "궁익족（역병의 땅）"
 },
 "空中之神·翼天使": {
 "en": "God of the Sky · Winged Angel",
@@ -1450,9 +1450,9 @@
 "ko": "엘프 활"
 },
 "精灵族（丛林）": {
-"en": "Elves (Jungle)",
-"ja": "エルフ族（密林）",
-"ko": "엘프족 (밀림)"
+"en": "Elf Tribe (Jungle)",
+"ja": "エルフ族（ジャングル）",
+"ko": "엘프족（정글）"
 },
 "精炼永暗晶": {
 "en": "Refined Eternal Dark Crystal",
@@ -1542,7 +1542,7 @@
 "腐荒王国（沼泽）": {
 "en": "Rotwaste Kingdom (Swamp)",
 "ja": "腐荒王国（沼地）",
-"ko": "부패 황야 왕국 (늪지)"
+"ko": "부황 왕국（늪）"
 },
 "腐虫毒牙": {
 "en": "Rotworm Venom Fang",
@@ -1617,7 +1617,7 @@
 "诺兰德主城": {
 "en": "Noland Capital",
 "ja": "ノーランド主城",
-"ko": "노랜드 성"
+"ko": "노랜드 주성"
 },
 "贵族法杖": {
 "en": "Noble's Staff",
@@ -1745,9 +1745,9 @@
 "ko": "서리핵 이끼"
 },
 "霜脉族（雪山）": {
-"en": "Frostvein Clan (Snow Mountains)",
+"en": "Frostvein Tribe (Snow Mountains)",
 "ja": "霜脈族（雪山）",
-"ko": "서리맥족 (설산)"
+"ko": "상맥족（설산）"
 },
 "饰品": {
 "en": "Accessories",
@@ -1790,9 +1790,9 @@
 "ko": "흑요석"
 },
 "龙之岛（血腥地段）": {
-"en": "Dragon Island (Bloody Reaches)",
-"ja": "竜の島（血塗れの地帯）",
-"ko": "용의 섬 (핏빛 지대)"
+"en": "Dragon Island (Bloodlands)",
+"ja": "竜の島（血の地）",
+"ko": "용의 섬（혈흔 지대）"
 },
 "龙炎魂晶": {
 "en": "Dragonflame Soul Crystal",
@@ -2895,9 +2895,9 @@
 "ko": "신무기 420"
 },
 "无人区（垃圾堆沙漠）": {
-"en": "No Man's Land (Junkyard Desert)",
-"ja": "無人区（ゴミ捨て場の砂漠）",
-"ko": "무인 지대 (쓰레기장 사막)"
+"en": "No Man's Land (Junk Desert)",
+"ja": "無人区（ゴミの砂漠）",
+"ko": "무인 구역（쓰레기 사막）"
 },
 "无头骑士": {
 "en": "Headless Knight",
@@ -3446,53 +3446,53 @@
 },
 "独立区域": {
 "en": "Standalone Region",
-"ja": "独立地域",
+"ja": "独立エリア",
 "ko": "독립 지역"
 },
 "独立区域剧情：地牢·木偶师与邪神佐伊": {
-"en": "Standalone Region Story: Dungeon · Puppeteer and the Evil God Zoe",
-"ja": "独立地域ストーリー：ダンジョン・人形遣いと邪神ゾーイ",
-"ko": "독립 지역 스토리: 던전 · 인형술사와 사신 조이"
+"en": "Standalone Region Story: Dungeon · The Puppeteer and the Evil God Zoe",
+"ja": "独立エリアの物語：ダンジョン・操り人形師と邪神ゾーイ",
+"ko": "독립 지역 스토리: 던전·인형술사와 사신 조이"
 },
 "独立区域剧情：天空城·坠落之翼与拾荒的龙": {
 "en": "Standalone Region Story: Sky City · The Fallen Wing and the Scavenging Dragon",
-"ja": "独立地域ストーリー：天空城・堕ちた翼と拾荒の竜",
-"ko": "독립 지역 스토리: 하늘도시 · 추락한 날개와 청소부 용"
+"ja": "独立エリアの物語：天空城・堕ちた翼と屑拾いの竜",
+"ko": "독립 지역 스토리: 하늘 도시·떨어진 날개와 폐품 줍는 용"
 },
 "独立区域剧情：巴尼尔山脉·永夜古堡·吸血鬼女伯爵": {
-"en": "Standalone Region Story: Banir Mountains · Evernight Castle · Vampire Countess",
-"ja": "独立地域ストーリー：バニル山脈・永夜の古城・吸血鬼女伯",
-"ko": "독립 지역 스토리: 바닐 산맥 · 영원한 밤의 고성 · 흡혈귀 여백작"
+"en": "Standalone Region Story: Banir Mountains · Evernight Castle · The Vampire Countess",
+"ja": "独立エリアの物語：バニール山脈・永夜の古城・ヴァンパイア女伯爵",
+"ko": "독립 지역 스토리: 바니르 산맥·영원한 밤의 고성·흡혈귀 여백작"
 },
 "独立区域剧情：沙漠篇·沙缚之国·太阳神的血裔": {
-"en": "Standalone Region Story: Desert Chapter · Sandbound Kingdom · Bloodline of the Sun God",
-"ja": "独立地域ストーリー：砂漠編・砂縛の国・太陽神の血裔",
-"ko": "독립 지역 스토리: 사막편 · 모래에 묶인 나라 · 태양신의 혈육"
+"en": "Standalone Region Story: Desert Arc · The Sandbound Kingdom · Bloodline of the Sun God",
+"ja": "独立エリアの物語：砂漠編・砂縛の国・太陽神の血裔",
+"ko": "독립 지역 스토리: 사막 편·모래에 묶인 나라·태양신의 혈손"
 },
 "独立区域剧情：瘟疫之地·菌母与瘟神": {
-"en": "Standalone Region Story: Plague Lands · Fungus Mother and the Plague God",
-"ja": "独立地域ストーリー：疫病の地・菌母と疫神",
-"ko": "독립 지역 스토리: 역병의 땅 · 균모와 역신"
+"en": "Standalone Region Story: Plaguelands · The Fungus Mother and the Plague God",
+"ja": "独立エリアの物語：疫病の地・菌の母と疫神",
+"ko": "독립 지역 스토리: 역병의 땅·균모와 역신"
 },
 "独立区域剧情：精灵丛林·遗忘密林与熊的挽歌": {
-"en": "Standalone Region Story: Elf Jungle · Forgotten Woods and the Bear's Elegy",
-"ja": "独立地域ストーリー：エルフの密林・忘れられた森と熊の挽歌",
-"ko": "독립 지역 스토리: 엘프 밀림 · 잊힌 숲과 곰의 애가"
+"en": "Standalone Region Story: Elf Jungle · The Forgotten Woods and the Bear's Elegy",
+"ja": "独立エリアの物語：エルフの密林・忘れられた森と熊の挽歌",
+"ko": "독립 지역 스토리: 엘프 정글·잊힌 밀림과 곰의 만가"
 },
 "独立区域剧情：龙之岛·巴哈姆特与佩露": {
 "en": "Standalone Region Story: Dragon Island · Bahamut and Pelu",
-"ja": "独立地域ストーリー：竜の島・バハムートとペル",
-"ko": "독립 지역 스토리: 용의 섬 · 바하무트와 페루"
+"ja": "独立エリアの物語：竜の島・バハムートとペル",
+"ko": "독립 지역 스토리: 용의 섬·바하무트와 펠루"
 },
 "独立区域支线：瘟疫之地·孵化病之花": {
-"en": "Standalone Region Side Story: Plague Lands · Flower of the Hatching Disease",
-"ja": "独立地域サブストーリー：疫病の地・孵化病の花",
-"ko": "독립 지역 사이드 스토리: 역병의 땅 · 부화병의 꽃"
+"en": "Standalone Region Side Story: Plaguelands · The Flower That Hatches Disease",
+"ja": "独立エリア外伝：疫病の地・病を孵す花",
+"ko": "독립 지역 외전: 역병의 땅·병을 부화시키는 꽃"
 },
 "独立区域：腐荒王国·五宗罪": {
-"en": "Standalone Region: Rotten Wastes Kingdom · Five Deadly Sins",
-"ja": "独立地域：腐荒王国・五つの大罪",
-"ko": "독립 지역: 부패황야 왕국 · 오대죄"
+"en": "Standalone Region: Rotwaste Kingdom · The Five Deadly Sins",
+"ja": "独立エリア：腐荒王国・五つの大罪",
+"ko": "독립 지역: 부황 왕국·오대 죄악"
 },
 "狼人": {
 "en": "Werewolf",
@@ -3661,8 +3661,8 @@
 },
 "石谵山脉（山区）": {
 "en": "Shizhan Mountains (Mountain Region)",
-"ja": "石譫山脈（山区）",
-"ko": "석섬 산맥 (산악 지역)"
+"ja": "石譫山脈（山岳地帯）",
+"ko": "스잔 산맥（산악 지대）"
 },
 "矿坑怨念集合体·噬铁蠕虫": {
 "en": "Mine Grudge Aggregate · Iron-devouring Worm",
@@ -3740,9 +3740,9 @@
 "ko": "제7장"
 },
 "第七章：魔王之地与永夜区": {
-"en": "Chapter 7: Demon King's Domain and the Evernight Region",
+"en": "Chapter 7: The Demon King's Land and the Evernight Zone",
 "ja": "第七章：魔王の地と永夜区",
-"ko": "제7장: 마왕의 땅과 영원한 밤 지역"
+"ko": "제7장: 마왕의 땅과 영원한 밤 구역"
 },
 "第三章": {
 "en": "Chapter 3",
@@ -3750,9 +3750,9 @@
 "ko": "제3장"
 },
 "第三章：火山章节": {
-"en": "Chapter 3: Volcano Chapter",
-"ja": "第三章：火山編",
-"ko": "제3장: 화산편"
+"en": "Chapter 3: The Volcano Chapter",
+"ja": "第三章：火山の章",
+"ko": "제3장: 화산 장"
 },
 "第二章": {
 "en": "Chapter 2",
@@ -3760,7 +3760,7 @@
 "ko": "제2장"
 },
 "第二章：前往主城": {
-"en": "Chapter 2: Journey to the Capital",
+"en": "Chapter 2: Heading for the Capital",
 "ja": "第二章：主城へ",
 "ko": "제2장: 주성으로"
 },
@@ -3775,14 +3775,14 @@
 "ko": "제5장"
 },
 "第五章支线：沙滩篇·迷雾灯塔·钓叟与塔影": {
-"en": "Chapter 5 Side Story: Beach Chapter · Misty Lighthouse · Old Angler and the Tower's Shadow",
-"ja": "第五章サブストーリー：砂浜編・霧の灯台・釣り翁と塔の影",
-"ko": "제5장 사이드 스토리: 해변편 · 안개 등대 · 낚시 늙은이와 탑의 그림자"
+"en": "Chapter 5 Side Story: Beach Arc · The Misty Lighthouse · The Old Angler and the Tower's Shadow",
+"ja": "第五章外伝：砂浜編・霧の灯台・釣り老人と塔の影",
+"ko": "제5장 외전: 해변 편·안개 등대·낚시 노인과 탑의 그림자"
 },
 "第五章：沙滩篇·锈蚀港湾·咩咩": {
-"en": "Chapter 5: Beach Chapter · Rusted Harbor · Miemie",
+"en": "Chapter 5: Beach Arc · Rusted Harbor · Miemie",
 "ja": "第五章：砂浜編・錆びた港・メイメイ",
-"ko": "제5장: 해변편 · 녹슨 항구 · 메이메이"
+"ko": "제5장: 해변 편·녹슨 항구·미에미에"
 },
 "第八章": {
 "en": "Chapter 8",
@@ -3790,8 +3790,8 @@
 "ko": "제8장"
 },
 "第八章：天空城·创世对决": {
-"en": "Chapter 8: Sky City — Creation Showdown",
-"ja": "第八章：天空城・創世対決",
+"en": "Chapter 8: Sky City · Showdown with the Creator",
+"ja": "第八章：天空城・創世の対決",
 "ko": "제8장: 하늘 도시·창세 대결"
 },
 "第六章": {
@@ -3800,9 +3800,9 @@
 "ko": "제6장"
 },
 "第六章：深海篇·潮汐歌者与佩利伽": {
-"en": "Chapter 6: Deep Sea Arc — The Tide Singer and Periga",
-"ja": "第六章：深海編・潮汐の歌い手とペリガ",
-"ko": "제6장: 심해편·조수의 노래꾼과 페리가"
+"en": "Chapter 6: Deep Sea Arc · The Tide Singer and Pelika",
+"ja": "第六章：深海編・潮汐の歌い手とペリカ",
+"ko": "제6장: 심해 편·조석의 노래하는 자와 펠리카"
 },
 "第四章": {
 "en": "Chapter 4",
@@ -3810,12 +3810,12 @@
 "ko": "제4장"
 },
 "第四章支线：雪山赤鬼": {
-"en": "Chapter 4 Side Story: The Red Ogre of the Snow Mountain",
+"en": "Chapter 4 Side Story: The Red Oni of the Snow Mountains",
 "ja": "第四章外伝：雪山の赤鬼",
-"ko": "제4장 외전: 설산의 붉은 오니"
+"ko": "제4장 외전: 설산의 붉은 귀신"
 },
 "第四章：霜脉族·雪山": {
-"en": "Chapter 4: Frostvein Clan — Snow Mountain",
+"en": "Chapter 4: The Frostvein Tribe · Snow Mountains",
 "ja": "第四章：霜脈族・雪山",
 "ko": "제4장: 상맥족·설산"
 },
@@ -4480,9 +4480,9 @@
 "ko": "눈양"
 },
 "零界（虚无的空间）": {
-"en": "Zero Realm (Void Space)",
+"en": "Zero Realm (Space of Nothingness)",
 "ja": "零界（虚無の空間）",
-"ko": "영계 (허무의 공간)"
+"ko": "영계（허무의 공간）"
 },
 "雷击木法杖": {
 "en": "Lightning-Struck Wood Staff",
@@ -6690,9 +6690,9 @@
 "ko": "프롤로그"
 },
 "序章：囚笼与转生": {
-"en": "Prologue: The Cage and Rebirth",
-"ja": "序章：囚われの檻と転生",
-"ko": "프롤로그: 철창과 환생"
+"en": "Prologue: The Cage and Reincarnation",
+"ja": "序章：囚籠と転生",
+"ko": "프롤로그: 우리와 전생"
 },
 "店铺": {
 "en": "Shop",
@@ -6795,9 +6795,9 @@
 "ko": "악성코드, 피싱 링크, 사기 정보"
 },
 "恶魔族（腐烂之地）": {
-"en": "Demon Tribe (Rotting Land)",
+"en": "Demon Tribe (Land of Rot)",
 "ja": "悪魔族（腐敗の地）",
-"ko": "악마족(부패의 땅)"
+"ko": "악마족（부패의 땅）"
 },
 "成人向内容仅限 18 岁以上用户，并遵守所在地区法律法规": {
 "en": "Adult content is limited to users aged 18 or older, who must also comply with the laws and regulations of their region.",
@@ -7480,9 +7480,9 @@
 "ko": "무기표 레시피"
 },
 "死亡岛（腐朽之地）": {
-"en": "Death Island (Decayed Land)",
+"en": "Island of Death (Land of Decay)",
 "ja": "死の島（朽ちた地）",
-"ko": "죽음의 섬(썩어버린 땅)"
+"ko": "죽음의 섬（부패의 땅）"
 },
 "毒囊": {
 "en": "Venom Sac",
@@ -12778,5 +12778,325 @@
 "en": "This agreement covers the EXPLODINGTNT personal works site (hereafter “this site,” at the domain tnt-game-site.pages.dev and any bound domains) and all pages, works, characters, settings, images, text, music, game content, and Codex material on the site.",
 "ja": "本規約は、EXPLODINGTNT の個人作品サイト（以下「当サイト」、ドメイン tnt-game-site.pages.dev およびその紐付けドメイン）ならびにサイト内のすべてのページ、作品、キャラクター、設定、画像、文章、音楽、ゲーム内容、図鑑資料に適用されます。",
 "ko": "본 약관은 EXPLODINGTNT 개인 작품 사이트(이하 “본 사이트”, 도메인 tnt-game-site.pages.dev 및 그에 연결된 도메인)와 사이트 내 모든 페이지, 작품, 캐릭터, 설정, 이미지, 텍스트, 음악, 게임 콘텐츠, 도감 자료에 적용됩니다."
+},
+"6. 被禁锢的躯壳——爱莎留下的空壳——彻底暴走。": {
+"en": "6. The imprisoned shell—the empty husk Aisha left behind—goes completely berserk.",
+"ja": "6. 囚われた躯——アイシャが残した抜け殻——が完全に暴走する。",
+"ko": "6. 갇힌 육체—아이샤가 남긴 빈 껍질—가 완전히 폭주한다."
+},
+"6. 进门后发现里面华丽漂亮，与外面黑漆漆雷雨天形成鲜明对比。": {
+"en": "6. Stepping inside, they find it gorgeously decorated, in stark contrast to the pitch-black thunderstorm outside.",
+"ja": "6. 中に入ると、そこは華やかで美しく、外の真っ暗な雷雨とは際立った対照をなしている。",
+"ko": "6. 문을 열고 들어서니 내부는 화려하고 아름다워, 밖의 캄캄한 뇌우와 뚜렷한 대조를 이룬다."
+},
+"6. 阿葵决定先去王城其他区域逛逛。": {
+"en": "6. Akui decides to look around other parts of the royal capital first.",
+"ja": "6. アークイはまず王城の他の区域を見て回ることにした。",
+"ko": "6. 아쿠이는 먼저 왕성의 다른 구역을 둘러보기로 한다."
+},
+"6. 阿葵没有身份牌，被拒绝加入公会。": {
+"en": "6. Akui has no identity tag, so she is refused entry into the guild.",
+"ja": "6. アークイは身分証を持っていないため、ギルドへの加入を断られた。",
+"ko": "6. 아쿠이는 신분패가 없어 길드 가입을 거절당한다."
+},
+"6. 饭点，营地举行酒会。": {
+"en": "6. At mealtime, the camp holds a drinking party.",
+"ja": "6. 食事の時間、キャンプで酒宴が開かれる。",
+"ko": "6. 식사 시간, 야영지에서 주연이 열린다."
+},
+"6. 魔王捆住阿葵。": {
+"en": "6. The Demon King binds Akui.",
+"ja": "6. 魔王がアークイを縛り上げる。",
+"ko": "6. 마왕이 아쿠이를 결박한다."
+},
+"7. 他是柏林卡。": {
+"en": "7. He is Belinka.",
+"ja": "7. 彼はベリンカだ。",
+"ko": "7. 그는 베린카다."
+},
+"7. 傍晚，窗外飘雪，阿葵正清理床底。": {
+"en": "7. In the evening, snow drifts past the window as Akui cleans under the bed.",
+"ja": "7. 夕暮れ、窓の外には雪が舞い、アークイはベッドの下を掃除している。",
+"ko": "7. 저녁, 창밖에는 눈이 흩날리고 아쿠이는 침대 밑을 청소하고 있다."
+},
+"7. 公会说明：可以自己接任务，但工会不保障、无保险。": {
+"en": "7. The guild explains: you may take jobs on your own, but the guild offers no guarantee and no insurance.",
+"ja": "7. ギルドの説明：自分で依頼を請けてもよいが、ギルドは保証も保険も負わない。",
+"ko": "7. 길드 설명: 스스로 의뢰를 받을 수는 있지만 길드는 보장도 보험도 없다."
+},
+"7. 其实研究室就是另外一个宿舍门对面。": {
+"en": "7. In fact, the research room is right across from the door of another dormitory.",
+"ja": "7. 実は研究室は、別の寮のドアの真向かいにある。",
+"ko": "7. 사실 연구실은 다른 숙소 문 바로 맞은편에 있다."
+},
+"7. 前往老城区，发现这里集市卖武器、古玩、": {
+"en": "7. Heading to the old town, they find its market selling weapons, antiques,",
+"ja": "7. 旧市街へ向かうと、ここの市場では武器や骨董品、",
+"ko": "7. 옛 거리로 향하니 이곳 시장에서는 무기, 골동품,"
+},
+"7. 哥布林说阿葵身上有“燃烧过的味道”。": {
+"en": "7. The goblin says Akui carries the “smell of something burned.”",
+"ja": "7. ゴブリンはアークイから「焼けた匂い」がすると言う。",
+"ko": "7. 고블린은 아쿠이에게서 “타버린 냄새”가 난다고 말한다."
+},
+"7. 天空铅灰，云层闪过残留圣光雷暴。": {
+"en": "7. The sky is lead-gray, and a lingering holy-light thunderstorm flickers through the clouds.",
+"ja": "7. 空は鉛色で、雲の間には聖光の残る雷暴が閃く。",
+"ko": "7. 하늘은 납빛이고, 구름 사이로 성광이 남은 뇌폭이 번뜩인다."
+},
+"7. 帕格向阿葵介绍情况。": {
+"en": "7. Pug explains the situation to Akui.",
+"ja": "7. パグがアークイに状況を説明する。",
+"ko": "7. 퍼그가 아쿠이에게 상황을 설명한다."
+},
+"7. 想把整个世界给毁灭。": {
+"en": "7. He wants to destroy the entire world.",
+"ja": "7. 世界そのものを滅ぼそうとしている。",
+"ko": "7. 온 세상을 멸망시키려 한다."
+},
+"7. 指引有": {
+"en": "7. The guidance has",
+"ja": "7. 導きには",
+"ko": "7. 안내에는"
+},
+"7. 老人警告阿葵：经过那儿时": {
+"en": "7. The old man warns Akui: when you pass through there",
+"ja": "7. 老人はアークイに警告する：あそこを通る時は",
+"ko": "7. 노인은 아쿠이에게 경고한다: 그곳을 지날 때"
+},
+"7. 释放积压百年的海神血脉狂暴力量与被扭曲的母性保护本能。": {
+"en": "7. Unleashing the raging power of the sea god's bloodline pent up for a hundred years, along with a twisted maternal protective instinct.",
+"ja": "7. 百年もの間溜め込まれた海神の血脈の狂暴な力と、歪んだ母性の保護本能を解放する。",
+"ko": "7. 백 년간 쌓여 있던 해신 혈통의 광폭한 힘과 왜곡된 모성 보호 본능을 폭발시킨다."
+},
+"7. 铅灰色天空，褪色沙滩，船的坟场。": {
+"en": "7. A lead-gray sky, a faded beach, a graveyard of ships.",
+"ja": "7. 鉛色の空、色褪せた砂浜、船の墓場。",
+"ko": "7. 납빛 하늘, 빛바랜 모래사장, 배의 무덤."
+},
+"7. 阿葵不敢乱走，找到沙发准备休息。": {
+"en": "7. Not daring to wander, Akui finds a sofa and prepares to rest.",
+"ja": "7. アークイは勝手に歩き回れず、ソファを見つけて休む準備をする。",
+"ko": "7. 아쿠이는 함부로 돌아다니지 못하고 소파를 찾아 쉴 준비를 한다."
+},
+"7. 魔王说：“你终于来了阿尔比亚，我等你好久了，你为什么要躲着我这么久？": {
+"en": "7. The Demon King says: “You have finally come, Albia. I have waited so long for you—why did you hide from me for so long?",
+"ja": "7. 魔王が言う：「よくぞ来たな、アルビア。ずっと待っていたのだぞ、なぜそんなに長く私を避けていた？",
+"ko": "7. 마왕이 말한다: “드디어 왔구나, 알비아. 얼마나 기다렸는지 아느냐, 왜 그렇게 오래 나를 피했지?"
+},
+"8. 主角很生气，对他们破": {
+"en": "8. The protagonist is very angry and bursts out at them",
+"ja": "8. 主人公はとても怒り、彼らに向かって",
+"ko": "8. 주인공은 몹시 화가 나 그들을 향해"
+},
+"8. 如果任务失败，游戏存档会消失。": {
+"en": "8. If the mission fails, the game save data will disappear.",
+"ja": "8. 任務に失敗すると、ゲームのセーブデータが消える。",
+"ko": "8. 임무에 실패하면 게임 세이브 데이터가 사라진다."
+},
+"8. 帕格介绍威廉姆、帕尼、老尖牙。": {
+"en": "8. Pug introduces William, Pani, and Old Fang.",
+"ja": "8. パグがウィリアム、パニ、老牙を紹介する。",
+"ko": "8. 퍼그가 윌리엄, 파니, 올드 팽을 소개한다."
+},
+"8. 旁边有新鲜水果，阿葵不敢吃。": {
+"en": "8. Fresh fruit sits nearby, but Akui does not dare eat it.",
+"ja": "8. そばに新鮮な果物があるが、アークイは食べる勇気がない。",
+"ko": "8. 옆에 신선한 과일이 있지만 아쿠이는 먹을 엄두가 나지 않는다."
+},
+"8. 柏林卡劝": {
+"en": "8. Belinka persuades",
+"ja": "8. ベリンカが説得し",
+"ko": "8. 베린카가 타일러"
+},
+"8. 海水形成切割激流，岩壁震颤剥落": {
+"en": "8. The seawater forms cutting torrents, the rock walls tremble and flake away",
+"ja": "8. 海水が切り裂く激流をなし、岩壁は震えて剥がれ落ちる",
+"ko": "8. 바닷물이 칼날 같은 급류를 이루고, 암벽이 떨리며 벗겨진다"
+},
+"8. 远处有简陋棚屋和": {
+"en": "8. In the distance there are crude shacks and",
+"ja": "8. 遠くには粗末な小屋と",
+"ko": "8. 멀리에는 허술한 판자집과"
+},
+"8. 阿": {
+"en": "8. A",
+"ja": "8. ア",
+"ko": "8. 아"
+},
+"8. 阿葵从床底拖出一个": {
+"en": "8. Akui drags out from under the bed a",
+"ja": "8. アークイはベッドの下から一つ",
+"ko": "8. 아쿠이는 침대 밑에서 하나"
+},
+"8. 阿葵循碎": {
+"en": "8. Akui follows the shattered",
+"ja": "8. アークイは砕けた",
+"ko": "8. 아쿠이는 부서진"
+},
+"8. 阿葵离": {
+"en": "8. Akui leaves",
+"ja": "8. アークイが離れ",
+"ko": "8. 아쿠이가 떠나"
+},
+"9. 帕格讲述爱维达的来历。": {
+"en": "9. Pug recounts the origin of Evida.",
+"ja": "9. パグがエヴィダの来歴を語る。",
+"ko": "9. 퍼그가 에비다의 내력을 들려준다."
+},
+"9. 玩家被强行变身成吞噬者的化身。": {
+"en": "9. The player is forcibly transformed into the avatar of the Devourer.",
+"ja": "9. プレイヤーは強制的に貪食者の化身へと変身させられる。",
+"ko": "9. 플레이어는 강제로 포식자의 화신으로 변신하게 된다."
+},
+"” 6. 女孩记忆停留在永恒片段，只重复“妈妈”、“蘑菇汤”、“": {
+"en": "” 6. The girl's memory is frozen in an eternal fragment; she only repeats “Mommy,” “mushroom soup,” “",
+"ja": "” 6. 少女の記憶は永遠の断片に留まり、「ママ」「きのこスープ」「",
+"ko": "” 6. 소녀의 기억은 영원한 단편에 머물러 “엄마”, “버섯 수프”, “"
+},
+"” 8. 魔王狂笑：“你永远是我的了。": {
+"en": "” 8. The Demon King laughs wildly: “You are mine forever.",
+"ja": "” 8. 魔王は狂ったように笑う：「お前は永遠に私のものだ。",
+"ko": "” 8. 마왕이 미친 듯이 웃는다: “너는 영원히 내 것이다."
+},
+"” 9. 魔王因阿尔比亚死": {
+"en": "” 9. Because of Albia, the Demon King dies",
+"ja": "” 9. アルビアのせいで魔王は死",
+"ko": "” 9. 알비아 때문에 마왕은 죽"
+},
+"人类地带的集市上，时常流传着一些荒诞不经的传闻： “听说精灵族早已不复存在，不过要是往南走，穿过那片广袤无垠的森林之海，再越过那片阴森的沼泽之地，便能看到一道亮光碎片的裂痕。": {
+"en": "In the markets of the human lands, absurd rumors circulate from time to time: “They say the elf tribe ceased to exist long ago—but if you head south, cross that vast sea of forest, and then pass beyond that gloomy swamp, you will come upon a rift of shining fragments.",
+"ja": "人間の地の市場では、しばしば荒唐無稽な噂が流れている。「エルフ族はとうの昔に滅びたというが、それでも南へ進み、あの広大な森の海を抜け、さらにあの陰鬱な沼地を越えれば、光の欠片の裂け目が見えるらしい。",
+"ko": "인간 지대의 시장에서는 때때로 터무니없는 소문이 떠돈다. “엘프족은 오래전에 사라졌다고 하지만, 남쪽으로 가서 저 광활한 숲의 바다를 지나고 다시 저 음산한 늪지를 넘으면 빛의 조각이 갈라진 틈을 볼 수 있다더라."
+},
+"他会不断地在摩尔科边缘徘徊，似乎是只要靠近他就会被打入无限深渊，让自己完全消失。": {
+"en": "He wanders ceaselessly at the edge of Morco; it seems that coming near him means being cast into an infinite abyss and vanishing entirely.",
+"ja": "彼は絶えずモルコの縁をさまよっている。近づこうものなら無限の深淵へ落とされ、完全に消え去ってしまうかのようだ。",
+"ko": "그는 끊임없이 모르코의 가장자리를 배회한다. 그에게 가까이 가기만 하면 무한한 심연으로 떨어져 완전히 사라져 버릴 것만 같다."
+},
+"他就是一只龙。": {
+"en": "He is a dragon.",
+"ja": "彼は一匹の竜だ。",
+"ko": "그는 한 마리의 용이다."
+},
+"他没有像盖亚大地之神、太阳神一样背叛摩尔科。": {
+"en": "Unlike Gaia, the Earth Goddess, and the Sun God, he did not betray Morco.",
+"ja": "彼はガイア大地の神や太陽神のようにモルコを裏切らなかった。",
+"ko": "그는 가이아 대지의 신이나 태양신처럼 모르코를 배신하지 않았다."
+},
+"似乎龙之神是摩尔科最好的孩子，他永远站在": {
+"en": "It seems the Dragon God is Morco's finest child; he always stands",
+"ja": "竜神はモルコの最良の子であるらしく、彼はいつも",
+"ko": "용의 신은 모르코의 가장 좋은 아이인 듯하며, 그는 언제나"
+},
+"但他只": {
+"en": "But he only",
+"ja": "しかし彼はただ",
+"ko": "그러나 그는 오직"
+},
+"但在创世神眼里，世界容不下太多魔物，需要消灭魔物，恢复世界原有的样子。": {
+"en": "But in the Creator God's eyes, the world cannot hold so many monsters; they must be wiped out and the world restored to what it once was.",
+"ja": "だが創世神の目には、世界はこれほど多くの魔物を容れられず、魔物を滅ぼして世界を元の姿に戻す必要があった。",
+"ko": "하지만 창세신의 눈에는 세상이 그토록 많은 마물을 담을 수 없었고, 마물을 없애 세상을 원래 모습으로 되돌려야 했다."
+},
+"但在阿杰刚出生没多久，爷爷早期就破产了。": {
+"en": "But not long after Akira was born, his grandfather went bankrupt early on.",
+"ja": "しかしアキラが生まれて間もなく、祖父は早々に破産してしまった。",
+"ko": "하지만 아키라가 태어난 지 얼마 되지 않아 할아버지는 일찍 파산했다."
+},
+"创世神与半神比喻 可以理解为： 创世神像一台 Win 电脑的主人。": {
+"en": "The metaphor of the Creator God and the demigods can be understood like this: the Creator God is like the owner of a Windows computer.",
+"ja": "創世神と半神のたとえはこう理解できる：創世神は一台の Windows パソコンの持ち主のようなものだ。",
+"ko": "창세신과 반신의 비유는 이렇게 이해할 수 있다: 창세신은 윈도우 컴퓨터 한 대의 주인과 같다."
+},
+"创世神想用 U 盘恢复出厂设置。": {
+"en": "The Creator God wants to use a USB drive to restore the factory settings.",
+"ja": "創世神は USB メモリで工場出荷状態に戻そうとしている。",
+"ko": "창세신은 USB로 공장 초기화를 하려 한다."
+},
+"天使族在创世神的指示下，准备按照原计划行动：消灭异世界所有魔物，恢复世界原貌。": {
+"en": "Under the Creator God's direction, the angel tribe prepares to act on the original plan: wipe out every monster in the other world and restore the world to its original form.",
+"ja": "天使族は創世神の指示の下、当初の計画どおりに動く準備を整える。すなわち、異世界のすべての魔物を滅ぼし、世界を元の姿に戻すことだ。",
+"ko": "천사족은 창세신의 지시 아래 원래 계획대로 행동할 준비를 한다. 이세계의 모든 마물을 없애고 세상을 원래 모습으로 되돌리는 것이다."
+},
+"她说要给我煮蘑菇汤。": {
+"en": "She said she would cook me mushroom soup.",
+"ja": "彼女は私にきのこスープを煮てくれると言った。",
+"ko": "그녀는 내게 버섯 수프를 끓여 주겠다고 했다."
+},
+"家庭背景 阿杰的家庭曾经是一个比较富裕的家庭。": {
+"en": "Family Background Akira's family was once a fairly well-off household.",
+"ja": "家庭背景 アキラの家庭はかつてはかなり裕福な家庭だった。",
+"ko": "가정 배경 아키라의 가정은 한때 꽤 넉넉한 가정이었다."
+},
+"家庭：曾经富裕，后因爷爷投资失败破产。": {
+"en": "Family: Once wealthy; later bankrupted by his grandfather's failed investments.",
+"ja": "家族：かつては裕福だったが、のちに祖父の投資失敗で破産した。",
+"ko": "가족: 한때 부유했으나 할아버지의 투자 실패로 파산했다."
+},
+"性别：男。": {
+"en": "Gender: Male.",
+"ja": "性別：男。",
+"ko": "성별: 남."
+},
+"然而，他在新世界诞生之后，他就成为了龙之神。": {
+"en": "Yet after he was born into the new world, he became the Dragon God.",
+"ja": "しかし、彼は新世界に誕生したのち、竜神となった。",
+"ko": "그러나 그는 새로운 세계에 태어난 뒤 용의 신이 되었다."
+},
+"爷爷曾经是个投资者。": {
+"en": "His grandfather had once been an investor.",
+"ja": "祖父はかつて投資家だった。",
+"ko": "할아버지는 한때 투자자였다."
+},
+"电脑里有很多“360捆绑软件”，代表异世界过多魔物。": {
+"en": "There is a lot of “360 bundleware” on the computer, representing the excessive monsters in the other world.",
+"ja": "パソコンには「360のバンドルソフト」がたくさん入っており、それは異世界の魔物が多すぎることの象徴だ。",
+"ko": "컴퓨터에는 “360 번들 소프트웨어”가 잔뜩 있는데, 이는 이세계에 마물이 너무 많다는 것을 뜻한다."
+},
+"第一章": {
+"en": "Chapter 1",
+"ja": "第一章",
+"ko": "제1장"
+},
+"第一章：异世界初探": {
+"en": "Chapter 1: First Exploration of Another World",
+"ja": "第一章：異世界の初探",
+"ko": "제1장: 이세계 첫 탐색"
+},
+"筹资失败，不过剩下的钱还能": {
+"en": "The fundraising failed, but the money left over was still enough",
+"ja": "資金調達に失敗したが、残った金ならまだ",
+"ko": "자금 조달에 실패했지만 남은 돈이라면 아직"
+},
+"结局：在现实世界为救被歹徒劫持的女生，被捅死。": {
+"en": "Ending: In the real world, he is stabbed to death while saving a girl held hostage by a thug.",
+"ja": "結末：現実世界で、凶賊に人質に取られた女性を救おうとして刺され、命を落とした。",
+"ko": "결말: 현실 세계에서 흉악범에게 인질로 잡힌 여성을 구하려다 찔려 죽는다."
+},
+"身份：社畜、公司职员、通宵赶稿。": {
+"en": "Identity: A corporate drone, an office worker, pulling all-nighters to meet deadlines.",
+"ja": "身分：社畜、会社員、徹夜で原稿を仕上げる日々。",
+"ko": "신분: 회사에 치인 직장인, 밤새 원고를 마감하는 사람."
+},
+"转生后：成为异世界的阿葵（女性身体）。": {
+"en": "After reincarnation: Becomes Akui of the other world (in a female body).",
+"ja": "転生後：異世界のアークイとなる（女性の身体）。",
+"ko": "전생 후: 이세계의 아쿠이가 된다（여성의 몸）."
+},
+"这只龙并非我们想象的那种龙，他也被称为一种神。": {
+"en": "This dragon is not the kind of dragon we imagine; he is also called a kind of god.",
+"ja": "この竜はわれわれが想像するような竜ではなく、彼は一種の神とも呼ばれている。",
+"ko": "이 용은 우리가 상상하는 그런 용이 아니며, 그는 일종의 신이라고도 불린다."
+},
+"这段故事是奥古尔王国时期的一段故事。": {
+"en": "This story is a tale from the age of the Kingdom of Ogul.",
+"ja": "この物語はオグール王国時代の物語である。",
+"ko": "이 이야기는 오구르 왕국 시대의 이야기다."
+},
+"顺着那束光一直前行，就能抵达隐藏在地下深处的精": {
+"en": "Keep following that beam of light, and you will reach the spirit hidden deep underground",
+"ja": "あの光の筋に沿って進み続ければ、地の深くに隠された精",
+"ko": "저 빛줄기를 따라 계속 나아가면 땅속 깊이 숨겨진 정"
 }
 }

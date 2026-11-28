@@ -81,6 +81,17 @@ const ogImage = new URL(image || '/og-default.jpg', siteBase);
     />
 
     <link rel="preconnect" href="https://unpkg.com" />
+  <script is:inline>
+    try {
+      var _l = localStorage.getItem('tnt-lang');
+      if (_l && _l !== 'zh') {
+        document.documentElement.setAttribute('lang', _l);
+        document.documentElement.classList.add('i18n-pending');
+        setTimeout(function () { document.documentElement.classList.remove('i18n-pending'); }, 2500);
+      }
+    } catch (e) {}
+  </script>
+  <meta name="i18n-v" content={String(Date.now())} />
   </head>
   <body>
     <a class="skip" href="#main">跳到正文</a>

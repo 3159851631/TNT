@@ -12,3 +12,19 @@
 
 /admin/*
   X-Robots-Tag: noindex, nofollow
+
+# HTML 与词典：每次向服务器确认，部署后立即生效
+/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/*.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/i18n.json
+  Cache-Control: public, max-age=0, must-revalidate
+
+/i18n/*
+  Cache-Control: public, max-age=0, must-revalidate
+
+/lang.js
+  Cache-Control: public, max-age=0, must-revalidate
