@@ -94,7 +94,7 @@
       if (!original.has(node)) original.set(node, raw);
       const base = original.get(node);
       const key = base.trim();
-      if (!key || key.length > 80) continue;
+      if (!key || key.length > 400) continue;
 
       if (lang === 'zh') {
         if (node.nodeValue !== base) node.nodeValue = base;
@@ -102,13 +102,36 @@
       }
 
       const hit = dict && dict[key];
-      if (!hit || !hit[lang]) {
+      if (hit && hit[lang]) {
+        const lead = base.match(/^\s*/)[0];
+        const tail = base.match(/\s*$/)[0];
+        node.nodeValue = lead + hit[lang] + tail;
+        continue;
+      }
+
+      // 混排文案（如 "GAME WIKI / 游戏图鉴"）：仅限带分隔符的短标签，
+      // 不能对普通句子做片段替换（会把「各区域的BOSS」替换成「各Region的BOSS」）
+      const isLabel =
+        key.length <= 60 &&
+        / \/ | · | \| /.test(base) &&
+        /[A-Za-z]/.test(base);
+      if (!isLabel) {
         if (node.nodeValue !== base) node.nodeValue = base;
         continue;
       }
-      const lead = base.match(/^\s*/)[0];
-      const tail = base.match(/\s*$/)[0];
-      node.nodeValue = lead + hit[lang] + tail;
+      let mixed = base;
+      let changed = false;
+      const pieces = Object.keys(dict)
+        .filter((k) => k.length >= 2 && k.length <= 24 && mixed.includes(k))
+        .sort((a, b) => b.length - a.length)
+        .slice(0, 12);
+      for (const k of pieces) {
+        const v = dict[k][lang];
+        if (!v) continue;
+        mixed = mixed.split(k).join(v);
+        changed = true;
+      }
+      node.nodeValue = changed ? mixed : base;
     }
   }
 
