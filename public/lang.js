@@ -22,6 +22,7 @@
   let current = 'zh';
   const original = new WeakMap();   // textNode -> 原文
   const originalAttr = new WeakMap(); // element -> {attr: 原文}
+  let firstCharIndex = null;        // 首字 -> [词条]，用于句子级替换
 
   const store = {
     get() {
@@ -65,6 +66,7 @@
       for (const part of parts) {
         if (part && typeof part === 'object') Object.assign(dict, part);
       }
+      buildIndex();
       return dict;
     });
     return loading;
@@ -79,6 +81,43 @@
       el = el.parentElement;
     }
     return false;
+  }
+
+
+  function buildIndex() {
+    firstCharIndex = new Map();
+    for (const k of Object.keys(dict)) {
+      if (k.length < 4) continue;           // 太短的容易误伤，跳过
+      const c = k[0];
+      if (!firstCharIndex.has(c)) firstCharIndex.set(c, []);
+      firstCharIndex.get(c).push(k);
+    }
+    for (const arr of firstCharIndex.values()) arr.sort((a, b) => b.length - a.length);
+  }
+
+  // 长段落：把能识别的句子逐句替换掉
+  function sentenceReplace(base, lang) {
+    if (!firstCharIndex || base.length < 12) return null;
+    const chars = new Set(base);
+    const cands = [];
+    for (const c of chars) {
+      const arr = firstCharIndex.get(c);
+      if (arr) cands.push(...arr);
+    }
+    if (!cands.length) return null;
+    cands.sort((a, b) => b.length - a.length);
+
+    let out = base;
+    let hits = 0;
+    for (const k of cands) {
+      if (!out.includes(k)) continue;
+      const v = dict[k] && dict[k][lang];
+      if (!v) continue;
+      out = out.split(k).join(v);
+      hits++;
+      if (hits > 60) break;                 // 单节点替换上限，防病态文本
+    }
+    return hits ? out : null;
   }
 
   function translateText(lang) {
@@ -130,7 +169,9 @@
         / \/ | · | \| /.test(base) &&
         /[A-Za-z]/.test(base);
       if (!isLabel) {
-        if (node.nodeValue !== base) node.nodeValue = base;
+        // 长段落：句子级替换（剧情正文、作品描述等）
+        const sent = sentenceReplace(base, lang);
+        node.nodeValue = sent != null ? sent : base;
         continue;
       }
       let mixed = base;
