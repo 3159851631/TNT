@@ -785,7 +785,7 @@
 "ko": "인어의 눈물"
 },
 "CONTENT NOTICE / 内容提示": {
-"en": "CONTENT NOTICE / Content Notice",
+"en": "CONTENT NOTICE",
 "ja": "CONTENT NOTICE / 内容に関する注意",
 "ko": "CONTENT NOTICE / 콘텐츠 안내"
 },
@@ -4915,7 +4915,7 @@
 "ko": "Bilibili 본계정"
 },
 "B站主号 / B站小号 / YouTube / X / Patreon / itch.io": {
-"en": "Bilibili Main / Bilibili Sub / YouTube / X / Patreon / itch.io",
+"en": "Bilibili Main / Bilibili Alt / YouTube / X / Patreon / itch.io",
 "ja": "Bilibili メイン / Bilibili サブ / YouTube / X / Patreon / itch.io",
 "ko": "Bilibili 본계정 / Bilibili 부계정 / YouTube / X / Patreon / itch.io"
 },
@@ -5290,14 +5290,14 @@
 "ko": "→ 아이템 목록에서 아이콘과 게임 내 재료 확인"
 },
 "《魔物娘合成乐园》是异世界生存建造 + RPG。下面这些系统共同决定玩家怎么活、怎么打、怎么探索和怎么经营": {
-"en": "MONSTER GIRL: SYNTHESIS PARK is an otherworld survival-building RPG. These systems together determine how players live, fight, explore and do business",
+"en": "MONSTER GIRL: SYNTHESIS PARADISE is an otherworld survival-building RPG. These systems together determine how players live, fight, explore and do business",
 "ja": "『魔物娘合成楽園』は異世界サバイバル建造 + RPG。以下のシステムが、プレイヤーがどう生き、戦い、探索し、経営するかを決めています",
-"ko": "『모물랑 합성 낙원』은 이세계 생존 건설 + RPG입니다. 아래 시스템들이 플레이어가 어떻게 살고, 싸우고, 탐험하고, 운영하는지를 함께 결정합니다"
+"ko": "『몬스터걸 합성 낙원』은 이세계 생존 건설 + RPG입니다. 아래 시스템들이 플레이어가 어떻게 살고, 싸우고, 탐험하고, 운영하는지를 함께 결정합니다"
 },
 "《魔物娘合成乐园》的角色、怪物、剧情和部分插画包含成人向内容，仅限 18 岁以上查看": {
-"en": "The characters, monsters, story and some illustrations in MONSTER GIRL: SYNTHESIS PARK contain adult content and are for ages 18 and over only",
+"en": "The characters, monsters, story and some illustrations in MONSTER GIRL: SYNTHESIS PARADISE contain adult content and are for ages 18 and over only",
 "ja": "『魔物娘合成楽園』のキャラクター、モンスター、ストーリーおよび一部のイラストには成人向けコンテンツが含まれており、18歳以上の方のみ閲覧できます",
-"ko": "『모물랑 합성 낙원』의 캐릭터, 몬스터, 스토리 및 일부 일러스트에는 성인 콘텐츠가 포함되어 있어 18세 이상만 열람할 수 있습니다"
+"ko": "『몬스터걸 합성 낙원』의 캐릭터, 몬스터, 스토리 및 일부 일러스트에는 성인 콘텐츠가 포함되어 있어 18세 이상만 열람할 수 있습니다"
 },
 "【绘画】抓住了你啊，小偷": {
 "en": "【Art】Gotcha, Thief",
@@ -5305,9 +5305,9 @@
 "ko": "【그림】잡았다, 도둑놈"
 },
 "【魔物娘合成乐园】昼夜变化光照完成！10月7日记录": {
-"en": "【MONSTER GIRL: SYNTHESIS PARK】Day-night lighting done! October 7 Log",
+"en": "【MONSTER GIRL: SYNTHESIS PARADISE】Day-night lighting done! October 7 Log",
 "ja": "【魔物娘合成楽園】昼夜変化のライティング完成！10月7日の記録",
-"ko": "【모물랑 합성 낙원】낮밤 변화 조명 완성! 10월 7일 기록"
+"ko": "【몬스터걸 합성 낙원】낮밤 변화 조명 완성! 10월 7일 기록"
 },
 "一个一个做出来": {
 "en": "Built One by One",
@@ -5410,7 +5410,7 @@
 "ko": "스타킹 가게"
 },
 "两部完整漫画 · 阿平外传 / 阿君正传 →": {
-"en": "Two Complete Comics · A-Ping Side Story / A-Jun Main Story →",
+"en": "Two Complete Comics · APING SIDE STORY / AJUN MAIN STORY →",
 "ja": "漫画2本 · アピン外伝 / アジュン本編 →",
 "ko": "완결 만화 2편 · 아핑 외전 / 아준 본편 →"
 },
@@ -6370,9 +6370,9 @@
 "ko": "사이트 내 콘텐츠가 귀하의 권리를 침해한다고 판단되면 해당 페이지, 권리 증명, 연락처를 위 이메일로 보내 주십시오. 확인 후 처리하겠습니다."
 },
 "如果你发现站内内容侵犯了你的权利，或存在违反本公约的内容，请通过": {
-"en": "If you find content on this site that infringes your rights, or content that violates this code, please contact us via",
-"ja": "当サイトの内容があなたの権利を侵害している場合、または本規約に違反する内容がある場合は、こちらからご連絡ください：",
-"ko": "사이트 내 콘텐츠가 귀하의 권리를 침해하거나 본 규약을 위반하는 내용이 있다면 다음을 통해 연락해 주십시오:"
+"en": "If you find that content on this site infringes your rights, or that anything here violates this Covenant, please use",
+"ja": "当サイトの内容があなたの権利を侵害している場合、または本規約に反する内容がある場合は、以下よりご連絡ください。",
+"ko": "본 사이트 콘텐츠가 귀하의 권리를 침해하거나 본 규약에 어긋나는 내용이 있다면 다음을 통해 연락해 주세요."
 },
 "如果发现自己难以控制游戏时间，尝试设定闹钟或请朋友提醒": {
 "en": "If you find it hard to control your gaming time, try setting an alarm or asking a friend to remind you",
@@ -6822,7 +6822,7 @@
 "我制作的小黄油鸟娘绘画过程~~【魔物娘合成乐园】": {
 "en": "Drawing Process: The Bird Girl in My Ero Game~~【Monster Girl: Synthesis Park】",
 "ja": "私が作ったエロゲーの鳥娘作画過程~~【魔物娘合成楽園】",
-"ko": "내가 만든 야겜의 새 아가씨 작화 과정~~【모물랑 합성 낙원】"
+"ko": "내가 만든 야겜의 새 아가씨 작화 과정~~【몬스터걸 합성 낙원】"
 },
 "我是王君，网上叫 EXPLODINGTNT": {
 "en": "I'm Wang Jun, known online as EXPLODINGTNT",
@@ -6832,7 +6832,7 @@
 "我画了只龙娘【魔物娘合成乐园】": {
 "en": "I Drew a Dragon Girl【Monster Girl: Synthesis Park】",
 "ja": "ドラゴン娘を描きました【魔物娘合成楽園】",
-"ko": "드래곤 아가씨를 그렸어요【모물랑 합성 낙원】"
+"ko": "드래곤 아가씨를 그렸어요【몬스터걸 합성 낙원】"
 },
 "我的动态": {
 "en": "My Journal",
@@ -7062,7 +7062,7 @@
 "擦边游戏制作过程，史莱姆2级绘画过程~~【魔物娘合成乐园】": {
 "en": "Suggestive Game Dev Process: Drawing a Level 2 Slime~~【Monster Girl: Synthesis Park】",
 "ja": "際どいゲームの制作過程、スライム2級の作画過程~~【魔物娘合成楽園】",
-"ko": "아슬아슬한 게임 제작 과정, 슬라임 2급 작화 과정~~【모물랑 합성 낙원】"
+"ko": "아슬아슬한 게임 제작 과정, 슬라임 2급 작화 과정~~【몬스터걸 합성 낙원】"
 },
 "攻击、扫描、破解本站或试图绕过访问限制": {
 "en": "Attacking, scanning, or cracking this site, or attempting to bypass access restrictions",
@@ -8995,9 +8995,9 @@
 "ko": "서큐버스 아이시아"
 },
 "魔物娘合成乐园 · 立绘与 CG": {
-"en": "MONSTER GIRL: SYNTHESIS PARK · Character Art & CG",
+"en": "MONSTER GIRL: SYNTHESIS PARADISE · Character Art & CG",
 "ja": "魔物娘合成楽園 · 立ち絵とCG",
-"ko": "모물랑 합성 낙원 · 일러스트 & CG"
+"ko": "몬스터걸 합성 낙원 · 일러스트 & CG"
 },
 "魔王（一阶段）": {
 "en": "Demon Lord (Phase 1)",
@@ -11897,7 +11897,7 @@
 "阿葵合成的魔物娘": {
 "en": "A monster girl synthesized by Akui",
 "ja": "アークイが合成した魔物娘",
-"ko": "아쿠이가 합성한 모물랑"
+"ko": "아쿠이가 합성한 몬스터걸"
 },
 "附有魔法的刀 · 获取：掉落/拾取": {
 "en": "A blade imbued with magic · Obtained: Drop / Pickup",
@@ -12498,5 +12498,285 @@
 "en": ": This site is hosted on Cloudflare Pages. Cloudflare may log basic information such as visitor IP, browser type, and access time under its own privacy policy, for security and availability.",
 "ja": "：当サイトは Cloudflare Pages でホストされています。Cloudflare は、セキュリティと可用性のために、アクセス IP・ブラウザの種類・アクセス時刻などの基本ログを独自のプライバシーポリシーに従って記録する場合があります。",
 "ko": ": 본 사이트는 Cloudflare Pages에 호스팅되어 있습니다. Cloudflare는 보안과 가용성을 위해 방문 IP, 브라우저 종류, 접속 시각 등 기본 로그를 자체 개인정보 처리방침에 따라 기록할 수 있습니다."
+},
+"60 关的肉鸽小原型。用来练手，也用来试「每一关都不一样」的手感。": {
+"en": "A small 60-stage roguelike prototype. A practice piece, and a test of what “every stage is different” feels like.",
+"ja": "60ステージのローグライク小品。練習用であり、「毎ステージ違う」という手触りを試すための試作。",
+"ko": "60개 스테이지 로그라이크 소품. 연습용이자 “매 스테이지가 다르다”는 손맛을 시험하는 프로토타입."
+},
+"Aseprite、Spine、2D 角色与场景。做小尺寸里也能读清楚的形状。": {
+"en": "Aseprite, Spine, 2D characters and scenes. Shapes that stay readable even at small sizes.",
+"ja": "Aseprite、Spine、2Dキャラクターと背景。小さいサイズでも読み取れる形をつくる。",
+"ko": "Aseprite, Spine, 2D 캐릭터와 배경. 작은 크기에서도 읽히는 형태를 만듭니다."
+},
+"Spine 骨骼动画、分镜、Galgame 演出。让画面和文字一起推进。": {
+"en": "Spine skeletal animation, storyboards, Galgame staging. Moving the visuals and the text forward together.",
+"ja": "Spine のボーンアニメーション、絵コンテ、Galgame の演出。絵と文字を一緒に進める。",
+"ko": "Spine 뼈대 애니메이션, 콘티, Galgame 연출. 그림과 글자를 함께 나아가게 합니다."
+},
+"UE5、Substance 3D Painter、构图与灯光。把空间做出空气感和故事。": {
+"en": "UE5, Substance 3D Painter, composition and lighting. Giving a space air — and a story.",
+"ja": "UE5、Substance 3D Painter、構図とライティング。空間に空気感と物語を持たせる。",
+"ko": "UE5, Substance 3D Painter, 구도와 조명. 공간에 공기감과 이야기를 불어넣습니다."
+},
+"Unity、Unreal Engine 5、Godot、Git。能把美术资源接进游戏并跑起来。": {
+"en": "Unity, Unreal Engine 5, Godot, Git. Getting art assets into a game and making them run.",
+"ja": "Unity、Unreal Engine 5、Godot、Git。アートアセットをゲームに組み込んで動かす。",
+"ko": "Unity, Unreal Engine 5, Godot, Git. 아트 에셋을 게임에 넣어 실제로 구동시킵니다."
+},
+"ZBrush、Photoshop、概念设定与三视图。从剪影开始，把角色做到能站起来。": {
+"en": "ZBrush, Photoshop, concept design and three-view sheets. Starting from a silhouette and building a character that can stand up.",
+"ja": "ZBrush、Photoshop、コンセプト設定と三面図。シルエットから始めて、立てるキャラクターに仕上げる。",
+"ko": "ZBrush, Photoshop, 콘셉트 설정과 삼면도. 실루엣에서 시작해 서 있을 수 있는 캐릭터로 완성합니다."
+},
+"※ 本稿为游戏实际使用的旁白 / 对话文本，含剧透。": {
+"en": "※ This is the narration / dialogue text actually used in the game, and it contains spoilers.",
+"ja": "※ 本稿はゲームで実際に使用しているナレーション／会話テキストで、ネタバレを含みます。",
+"ko": "※ 이 글은 게임에서 실제로 사용되는 내레이션/대사 텍스트이며 스포일러를 포함합니다."
+},
+"《梦之眼》项目视觉。梦境、眼睛和不太稳定的空间。": {
+"en": "Visual for the Eye of Dreams project. Dreams, eyes, and spaces that don't quite hold still.",
+"ja": "『夢の眼』プロジェクトのビジュアル。夢、眼、そしてどこか不安定な空間。",
+"ko": "『꿈의 눈』 프로젝트 비주얼. 꿈과 눈, 그리고 어딘가 불안정한 공간."
+},
+"《魔物娘合成乐园》是异世界生存建造 + RPG。下面这些系统共同决定玩家怎么活、怎么打、怎么探索和怎么经营。": {
+"en": "MONSTER GIRL: SYNTHESIS PARADISE is an otherworld survival-building RPG. The systems below together decide how players live, fight, explore, and do business.",
+"ja": "『魔物娘合成楽園』は異世界サバイバル建造 + RPG。以下のシステムが、プレイヤーがどう生き、どう戦い、どう探索し、どう経営するかを決めています。",
+"ko": "『몬스터걸 합성 낙원』은 이세계 생존 건설 + RPG입니다. 아래 시스템들이 플레이어가 어떻게 살고, 싸우고, 탐험하고, 경영하는지를 함께 결정합니다."
+},
+"《魔物娘合成乐园》的角色、怪物、剧情和部分插画包含成人向内容，仅限 18 岁以上查看。": {
+"en": "The characters, monsters, story, and some illustrations in MONSTER GIRL: SYNTHESIS PARADISE contain adult content and are for ages 18 and over only.",
+"ja": "『魔物娘合成楽園』のキャラクター、モンスター、ストーリーおよび一部のイラストには成人向けコンテンツが含まれており、18歳以上の方のみ閲覧できます。",
+"ko": "『몬스터걸 합성 낙원』의 캐릭터, 몬스터, 스토리 및 일부 일러스트에는 성인 콘텐츠가 포함되어 있어 만 18세 이상만 열람할 수 있습니다."
+},
+"不发布违法、侵权、仇恨、骚扰、诈骗或恶意攻击内容；": {
+"en": "Do not post illegal, infringing, hateful, harassing, fraudulent, or maliciously attacking content;",
+"ja": "違法、権利侵害、ヘイト、嫌がらせ、詐欺、悪意ある攻撃にあたるコンテンツを投稿しない。",
+"ko": "불법, 권리 침해, 혐오, 괴롭힘, 사기 또는 악의적 공격 콘텐츠를 게시하지 않습니다."
+},
+"不将站内作品用于未经授权的商业用途或 AI 训练。": {
+"en": "Do not use the works on this site for unauthorized commercial purposes or AI training.",
+"ja": "当サイトの作品を無断で商用利用したり、AI 学習に使ったりしない。",
+"ko": "본 사이트의 작품을 무단으로 상업적 용도나 AI 학습에 사용하지 않습니다."
+},
+"为个人学习、评论、新闻报道等合理使用目的，少量引用并注明出处；": {
+"en": "Quoting a small amount with attribution for fair use such as personal study, commentary, or news reporting;",
+"ja": "個人の学習、評論、報道などの公正利用の目的で、出典を明記して少量引用すること。",
+"ko": "개인 학습, 비평, 보도 등 공정 이용 목적으로 출처를 밝히고 소량 인용하는 것."
+},
+"为保护本站、用户或他人的合法权益所必需；": {
+"en": "When necessary to protect the lawful rights of this site, its users, or others;",
+"ja": "当サイト、利用者または第三者の権利を守るために必要な場合。",
+"ko": "본 사이트, 이용자 또는 타인의 권익을 보호하기 위해 필요한 경우."
+},
+"从初始森林到零界。点进去可以拖动地图、用鼠标滚轮缩放，再按区域跳转。": {
+"en": "From the Starting Forest to the Zero Realm. Click in to drag the map, zoom with the mouse wheel, then jump to a region.",
+"ja": "始まりの森から零界まで。開くとマップをドラッグでき、マウスホイールで拡大縮小、地域を選んで移動できます。",
+"ko": "초기 숲에서 영계까지. 열면 지도를 드래그할 수 있고, 마우스 휠로 확대·축소한 뒤 지역으로 이동할 수 있습니다."
+},
+"你可以随时清除浏览器中的本地存储与 Cookie，撤回年龄确认状态。若你曾通过邮件或社交账号联系我，可以要求查询、更正或删除你主动提供的相关信息。": {
+"en": "You can clear your browser's local storage and cookies at any time to withdraw your age confirmation. If you have contacted me by email or social account, you can ask to access, correct, or delete the information you provided.",
+"ja": "ブラウザのローカルストレージと Cookie はいつでも消去でき、年齢確認の状態を取り消せます。メールや SNS アカウントで連絡をくださった場合、ご自身で提供された情報の確認・訂正・削除を求めることができます。",
+"ko": "브라우저의 로컬 스토리지와 쿠키를 언제든 지워 연령 확인 상태를 철회할 수 있습니다. 이메일이나 SNS 계정으로 연락하신 적이 있다면, 직접 제공하신 정보의 조회·정정·삭제를 요청할 수 있습니다."
+},
+"依据法律法规、司法或行政机关的合法要求；": {
+"en": "When required by laws and regulations, or by lawful requests from judicial or administrative authorities;",
+"ja": "法令、または司法・行政機関の適法な要請に基づく場合。",
+"ko": "법령 또는 사법·행정 기관의 적법한 요구에 따르는 경우."
+},
+"侵犯他人著作权、商标权、肖像权、隐私权的内容；": {
+"en": "Content that infringes others' copyright, trademark, likeness, or privacy rights;",
+"ja": "他人の著作権、商標権、肖像権、プライバシー権を侵害するコンテンツ。",
+"ko": "타인의 저작권, 상표권, 초상권, 프라이버시권을 침해하는 콘텐츠."
+},
+"具体商品、价格、员工属性、委托表和升级成本还没有导入。后续会按经营系统拆成独立页面。": {
+"en": "Specific goods, prices, staff stats, commission tables, and upgrade costs have not been imported yet. They will be split into separate pages by business system later.",
+"ja": "具体的な商品、価格、従業員ステータス、依頼表、アップグレード費用はまだ取り込んでいません。今後、経営システムごとに独立したページへ分けます。",
+"ko": "구체적인 상품, 가격, 직원 스탯, 의뢰표, 업그레이드 비용은 아직 가져오지 않았습니다. 추후 경영 시스템에 따라 별도 페이지로 나눌 예정입니다."
+},
+"具体数值、公式、状态阈值和版本改动还没有导入。你后续把表格发我，我按系统拆进这一页。": {
+"en": "Specific values, formulas, stat thresholds, and version changes have not been imported yet. Send me the tables later and I'll break them into this page by system.",
+"ja": "具体的な数値、計算式、ステータス閾値、バージョン変更はまだ取り込んでいません。後日表を送っていただければ、システムごとにこのページへ反映します。",
+"ko": "구체적인 수치, 공식, 스탯 임계값, 버전 변경 사항은 아직 가져오지 않았습니다. 나중에 표를 보내주시면 시스템별로 이 페이지에 정리해 넣겠습니다."
+},
+"利用本站从事违法、侵权、骚扰、诈骗或其他不当行为；": {
+"en": "Using this site to engage in illegal, infringing, harassing, fraudulent, or other improper conduct;",
+"ja": "当サイトを利用して、違法行為、権利侵害、嫌がらせ、詐欺その他の不適切な行為を行うこと。",
+"ko": "본 사이트를 이용해 불법 행위, 권리 침해, 괴롭힘, 사기 또는 기타 부적절한 행위를 하기."
+},
+"区域图待补充。你可以把这张地图/场景图发给我，我再加进来。": {
+"en": "Region image coming soon. You can send me this map or scene image and I'll add it in.",
+"ja": "地域の画像は準備中です。このマップ／シーンの画像を送っていただければ、こちらで追加します。",
+"ko": "지역 이미지는 준비 중입니다. 이 지도/장면 이미지를 보내주시면 제가 추가하겠습니다."
+},
+"去除水印、署名或版权标识，或伪装成作者；": {
+"en": "Removing watermarks, signatures, or copyright notices, or posing as the author;",
+"ja": "ウォーターマーク、署名、著作権表示を消すこと、または作者になりすますこと。",
+"ko": "워터마크, 서명, 저작권 표시를 지우거나 작가로 위장하기."
+},
+"可接游戏美术、角色/场景设计、UI、插画与视频相关合作。请在邮件中说明项目类型、周期、预算与参考方向，我会尽快回复。": {
+"en": "Available for game art, character and scene design, UI, illustration, and video commissions. Please include the project type, timeline, budget, and reference direction in your email — I'll reply as soon as I can.",
+"ja": "ゲームアート、キャラクター／背景デザイン、UI、イラスト、動画関連のご依頼を承ります。メールに案件の種類、期間、予算、参考の方向性をお書き添えください。できるだけ早くお返事します。",
+"ko": "게임 아트, 캐릭터/배경 디자인, UI, 일러스트, 영상 관련 협업이 가능합니다. 메일로 프로젝트 종류, 기간, 예산, 참고 방향을 적어 주시면 최대한 빨리 답장하겠습니다."
+},
+"在主世界经营店铺、侦探社和房产。赚资金、招员工、进货定价，再把生意做大。": {
+"en": "Run shops, a detective agency, and real estate in the Main World. Earn funds, hire staff, stock and price goods, and grow the business.",
+"ja": "主世界で店舗・探偵事務所・不動産を経営。資金を稼ぎ、従業員を雇い、仕入れと値付けをして商売を大きくしていく。",
+"ko": "메인 월드에서 상점, 탐정 사무소, 부동산을 운영합니다. 자금을 벌고 직원을 고용하고 물건을 들여와 가격을 매기며 사업을 키워 나갑니다."
+},
+"在垃圾堆成的山上，捡回还能用的东西。一个关于废土、回收和孤独的场景项目。": {
+"en": "Climbing a mountain of trash to salvage what still works. A scene project about wasteland, recycling, and solitude.",
+"ja": "ゴミの山を登り、まだ使えるものを拾い集める。荒れ果てた大地とリサイクル、そして孤独をめぐるシーンプロジェクト。",
+"ko": "쓰레기로 이루어진 산에서 아직 쓸 만한 것을 주워 온다. 황무지와 재활용, 그리고 고독에 관한 씬 프로젝트."
+},
+"在注明作者与来源、且不修改内容的前提下，分享本站页面链接；": {
+"en": "Share links to pages on this site, provided the author and source are credited and the content is left unmodified;",
+"ja": "著作者と出典を明記し、内容を改変しないことを条件に、当サイトのページへのリンクを共有すること。",
+"ko": "저작자와 출처를 밝히고 내용을 수정하지 않는 조건으로 본 사이트 페이지 링크를 공유하는 것."
+},
+"在现实生活、学习、工作和游戏之间留出边界；": {
+"en": "Keep a boundary between real life, study, work, and games;",
+"ja": "現実の生活、勉強、仕事、そしてゲームの間に線を引くこと。",
+"ko": "현실의 생활, 공부, 일과 게임 사이에 경계를 두는 것."
+},
+"基础素材，通过采集、挖矿、怪物掉落或拾取获得。": {
+"en": "Basic materials, obtained by gathering, mining, monster drops, or pickups.",
+"ja": "基礎素材。採取、採掘、モンスターのドロップ、拾得で入手します。",
+"ko": "기초 소재. 채집, 채굴, 몬스터 드롭, 습득으로 얻습니다."
+},
+"如发现站内内容侵犯你的权利，请提供具体页面、权利证明与联系方式，发送到上方邮箱，我会核实后处理。": {
+"en": "If you find that content on this site infringes your rights, please send the specific page, proof of your rights, and your contact details to the email address above, and I will verify and handle it.",
+"ja": "当サイトの内容があなたの権利を侵害していると思われる場合は、該当ページ、権利の証明、連絡先を上記のメールアドレスまでお送りください。確認のうえ対応します。",
+"ko": "본 사이트 콘텐츠가 귀하의 권리를 침해한다고 판단되면 해당 페이지, 권리 증명, 연락처를 위 이메일로 보내 주세요. 확인 후 처리하겠습니다."
+},
+"如果发现自己难以控制游戏时间，尝试设定闹钟或请朋友提醒；": {
+"en": "If you find it hard to keep your play time in check, try setting an alarm or asking a friend to remind you;",
+"ja": "ゲームの時間を自分でコントロールするのが難しいと感じたら、目覚ましを設定したり、友人に声をかけてもらうようにしてみてください。",
+"ko": "게임 시간을 스스로 조절하기 어렵다면 알람을 맞추거나 친구에게 알려 달라고 해보세요."
+},
+"如果监护人发现未成年人通过邮箱、微信、QQ 或社交账号向本站提供了个人信息，请联系我们，我们会在核实后尽快删除。": {
+"en": "If a guardian discovers that a minor has given personal information to this site through email, WeChat, QQ, or a social account, please contact us, and we will delete it as soon as possible after verification.",
+"ja": "保護者の方が、未成年者がメール、WeChat、QQ、または SNS アカウントを通じて当サイトに個人情報を提供したことに気づいた場合は、ご連絡ください。確認でき次第、速やかに削除します。",
+"ko": "보호자께서 미성년자가 이메일, 위챗, QQ 또는 SNS 계정을 통해 본 사이트에 개인정보를 제공한 사실을 발견하셨다면 연락해 주세요. 확인 후 최대한 빨리 삭제하겠습니다."
+},
+"字段表、存档槽位、云存档和版本兼容还没有导入。后续会按存档系统单独补一页。": {
+"en": "The field table, save slots, cloud saves, and version compatibility are not imported yet. A separate page for the Save Data system will follow.",
+"ja": "フィールド表、セーブスロット、クラウドセーブ、バージョン互換はまだ取り込んでいません。後日、セーブデータの仕組みについて別ページを追加します。",
+"ko": "필드 표, 세이브 슬롯, 클라우드 세이브, 버전 호환은 아직 가져오지 않았습니다. 추후 세이브 데이터 시스템에 대해 별도 페이지로 보충할 예정입니다."
+},
+"存档会记录玩家的位置、状态、背包、任务、地图探索、经营数据和剧情进度。": {
+"en": "Save Data records the player's position, status, inventory, quests, map exploration, business data, and story progress.",
+"ja": "セーブデータには、プレイヤーの位置、状態、インベントリ、クエスト、マップの探索状況、経営データ、ストーリーの進行状況が記録されます。",
+"ko": "세이브 데이터에는 플레이어의 위치, 상태, 인벤토리, 퀘스트, 지도 탐색, 경영 데이터, 스토리 진행도가 기록됩니다."
+},
+"存档里记录了什么、在哪里存、死亡/重生怎么处理。具体字段会随版本补。": {
+"en": "What Save Data records, where it is stored, and how death and respawn are handled. Specific fields will be filled in with later versions.",
+"ja": "セーブデータに何が記録され、どこに保存され、死亡／リスポーンがどう扱われるのか。具体的な項目はバージョンごとに追記していきます。",
+"ko": "세이브 데이터에 무엇이 기록되고, 어디에 저장되며, 사망/리스폰이 어떻게 처리되는지. 구체적인 항목은 버전에 따라 보충할 예정입니다."
+},
+"家长可以使用设备家长控制、浏览器过滤与时间管理工具，帮助孩子合理安排上网与游戏时间。如发现孩子接触了不适合的内容，请先沟通，必要时通过下方邮箱联系本站。": {
+"en": "Parents can use device-level parental controls, browser filters, and time-management tools to help children balance time online and in games. If you find that your child has encountered unsuitable content, talk with them first, and contact the site through the email below if needed.",
+"ja": "保護者の方は、端末のペアレンタルコントロール、ブラウザのフィルタリング、時間管理ツールを使って、お子さまがネットとゲームの時間をうまく配分できるよう手助けできます。お子さまが不適切な内容に触れていることに気づいたら、まず話し合い、必要に応じて下記のメールアドレスから当サイトにご連絡ください。",
+"ko": "보호자는 기기의 자녀 보호 기능, 브라우저 필터링, 시간 관리 도구로 자녀가 인터넷과 게임 시간을 알맞게 나누도록 도울 수 있습니다. 자녀가 부적절한 콘텐츠에 접촉한 것을 알게 되면 먼저 대화하고, 필요하면 아래 이메일로 본 사이트에 연락해 주세요."
+},
+"将本站内容用于训练 AI 模型、数据集或生成式模型；": {
+"en": "Use content from this site to train AI models, datasets, or generative models;",
+"ja": "当サイトのコンテンツを AI モデル、データセット、生成モデルの学習に使うこと。",
+"ko": "본 사이트 콘텐츠를 AI 모델, 데이터셋, 생성 모델 학습에 사용하는 것."
+},
+"年龄确认状态仅保存在浏览器本地（sessionStorage），不会上传到服务器，也不会用于识别具体个人。": {
+"en": "The age-confirmation state is kept only locally in the browser (sessionStorage). It is not uploaded to a server, and it is not used to identify any individual.",
+"ja": "年齢確認の状態はブラウザのローカル（sessionStorage）にのみ保存され、サーバーに送信されることはありません。特定の個人を識別する用途にも使いません。",
+"ko": "연령 확인 상태는 브라우저 로컬(sessionStorage)에만 저장되며 서버로 전송되지 않고, 특정 개인을 식별하는 데에도 사용되지 않습니다."
+},
+"床、旅馆、复活点和部分检查点可以存档。死亡后会在最近解锁的复活点重生，具体惩罚以实际版本为准。": {
+"en": "You can save at beds, inns, respawn points, and some checkpoints. After death you respawn at the most recently unlocked respawn point; the exact penalty follows the current build.",
+"ja": "ベッド、宿屋、リスポーン地点、一部のチェックポイントでセーブできます。死亡後は最後に解放したリスポーン地点で復活します。具体的なペナルティは実際のバージョンに準じます。",
+"ko": "침대, 여관, 리스폰 지점, 일부 체크포인트에서 세이브할 수 있습니다. 사망하면 가장 최근에 해금한 리스폰 지점에서 부활하며, 구체적인 패널티는 실제 버전을 기준으로 합니다."
+},
+"开发记录、绘画过程、实机片段。点封面直接在页面里播放，也可以去作品站的视频页看全部。": {
+"en": "Dev logs, painting process, gameplay clips. Click a cover to play it right on the page, or go to the Videos page on the Works site to see the whole set.",
+"ja": "開発記録、絵を描く過程、実機の映像。カバーをクリックすればその場で再生でき、作品サイトの動画ページですべて見ることもできます。",
+"ko": "개발 기록, 그림 작업 과정, 실기 영상. 커버를 클릭하면 페이지에서 바로 재생되고, 작품 사이트의 영상 페이지에서 전부 볼 수 있습니다."
+},
+"开发进度、画画、日常和一些想法。想到什么写什么。": {
+"en": "Dev progress, drawing, daily life, and a few thoughts. I write whatever comes to mind.",
+"ja": "開発の進み具合、絵、日常、それから少しの考えごと。思いついたことをそのまま書いています。",
+"ko": "개발 진행 상황, 그림, 일상, 그리고 몇 가지 생각. 떠오르는 대로 씁니다."
+},
+"异世界转生题材的 2D 像素游戏：在诺兰德大陆采集、战斗、合成魔物娘，经营自己的乐园，把散落的半神碎片一块块拼回去。免费 Demo 计划 2026 年底放出，完整版之后上 Steam。": {
+"en": "A 2D pixel game about being reborn in another world: gather, fight, and synthesize monster girls across the Noland continent, run your own park, and piece the scattered Demigod fragments back together one by one. A free Demo is planned for late 2026, with the full version on Steam after that.",
+"ja": "異世界転生をテーマにした 2D ピクセルゲーム。ノーランド大陸で採取し、戦い、魔物娘を合成し、自分の楽園を経営しながら、散らばった半神の破片を一枚ずつつなぎ合わせていきます。無料 Demo は 2026 年末公開予定、その後フルバージョンを Steam で配信します。",
+"ko": "이세계 전생을 소재로 한 2D 픽셀 게임. 놀랜드 대륙에서 채집하고 싸우며 몬스터걸을 합성하고, 자신의 낙원을 경영하면서 흩어진 반신의 조각을 하나씩 맞춰 나갑니다. 무료 Demo는 2026년 말 공개 예정이며, 정식 버전은 이후 Steam에서 선보입니다."
+},
+"成人向内容仅限 18 岁以上用户，并遵守所在地区法律法规；": {
+"en": "Adult content is limited to users aged 18 and over, in compliance with local laws and regulations;",
+"ja": "成人向けコンテンツは 18 歳以上の方に限られ、お住まいの地域の法令を守ること。",
+"ko": "성인 콘텐츠는 만 18세 이상 이용자로 한정되며, 거주 지역의 법규를 준수하는 것."
+},
+"我是王君，网上叫 EXPLODINGTNT。": {
+"en": "I'm Wang Jun, known online as EXPLODINGTNT.",
+"ja": "王君です。ネットでは EXPLODINGTNT と呼ばれています。",
+"ko": "왕쥔입니다. 온라인에서는 EXPLODINGTNT라고 합니다."
+},
+"我是王君，网上叫 EXPLODINGTNT，独立游戏开发者，也是画师。做 2D 像素、3D 场景、角色和 UI；现在在做《魔物娘合成乐园》。": {
+"en": "I'm Wang Jun, known online as EXPLODINGTNT — indie game developer and illustrator. I work in 2D pixel art, 3D scenes, characters, and UI; right now I'm building MONSTER GIRL: SYNTHESIS PARADISE.",
+"ja": "王君です。ネットでは EXPLODINGTNT と呼ばれています。インディーゲーム開発者で、イラストレーターでもあります。2D ピクセル、3D シーン、キャラクター、UI を手がけ、いまは「魔物娘合成楽園」を制作中です。",
+"ko": "왕쥔입니다. 온라인에서는 EXPLODINGTNT라고 합니다. 인디 게임 개발자이자 일러스트레이터입니다. 2D 픽셀, 3D 씬, 캐릭터, UI를 다루고, 지금은 《몬스터걸 합성 낙원》을 만들고 있습니다."
+},
+"战斗数值、掉落物和弱点还没有导入。后续会按区域和怪物表补全。": {
+"en": "Combat stats, drops, and weaknesses are not imported yet. They will be filled in later, following the region and monster tables.",
+"ja": "戦闘値、ドロップ品、弱点はまだ取り込んでいません。後日、地域とモンスター表に沿って補完します。",
+"ko": "전투 수치, 드롭 아이템, 약점은 아직 가져오지 않았습니다. 추후 지역과 몬스터 표에 맞춰 보완할 예정입니다."
+},
+"批量抓取、镜像、搬运、二次上传本站内容；": {
+"en": "Bulk-crawl, mirror, repost, or re-upload content from this site;",
+"ja": "当サイトのコンテンツを一括クロール、ミラーリング、転載、再アップロードすること。",
+"ko": "본 사이트 콘텐츠를 대량 크롤링, 미러링, 전재, 재업로드하는 것."
+},
+"把「读心」做成卡牌对局。角色、卡面、对局界面和一点点心理学。": {
+"en": "Turning mind reading into a card game. Characters, card art, the match screen, and a little psychology.",
+"ja": "「心を読む」ことをカードゲームに。キャラクター、カードの絵、対戦画面、そして少しの心理学。",
+"ko": "“마음 읽기”를 카드 대전으로. 캐릭터, 카드 일러스트, 대전 화면, 그리고 약간의 심리학."
+},
+"把「读心」做成卡牌对局的 UI 与角色设计。": {
+"en": "UI and character design for a mind-reading card game.",
+"ja": "「心を読む」カードゲームの UI とキャラクターデザイン。",
+"ko": "“마음 읽기” 카드 대전의 UI와 캐릭터 디자인."
+},
+"把怪物、幸存者和日常角色放在同一张纸上。": {
+"en": "Monsters, survivors, and everyday characters on one sheet of paper.",
+"ja": "モンスター、生存者、日常のキャラクターを同じ一枚の紙に。",
+"ko": "몬스터, 생존자, 일상의 캐릭터를 한 장의 종이 위에."
+},
+"抵制不良游戏，拒绝盗版游戏。注意自我保护，谨防受骗上当。适度游戏益脑，沉迷游戏伤身。合理安排时间，享受健康生活。": {
+"en": "Turn away from bad games and refuse pirated ones. Protect yourself and watch out for scams. Moderate play nourishes the mind; obsession damages the body. Budget your time and enjoy a healthy life.",
+"ja": "不良ゲームを遠ざけ、海賊版ゲームを拒みましょう。自分を守り、詐欺に遭わないよう気をつけましょう。適度なゲームは脳を養い、のめり込みは体を損ないます。時間を上手に配分し、健やかな毎日を楽しみましょう。",
+"ko": "불량 게임을 멀리하고 불법 복제 게임을 거부하십시오. 스스로를 지키고 사기에 속지 마십시오. 적당한 게임은 머리에 이롭고, 과도한 몰입은 몸을 해칩니다. 시간을 알맞게 나누어 건강한 삶을 누리십시오."
+},
+"攻击、扫描、破解本站或试图绕过访问限制。": {
+"en": "Attack, scan, or crack this site, or attempt to bypass access restrictions.",
+"ja": "当サイトへの攻撃、スキャン、クラック、またはアクセス制限の回避を試みること。",
+"ko": "본 사이트를 공격, 스캔, 크래킹하거나 접근 제한을 우회하려는 것."
+},
+"暂未在剧情章节中找到这个角色的直接段落。后续会补。": {
+"en": "No direct passage for this character has turned up in the story chapters yet. It will be added later.",
+"ja": "ストーリーの章に、このキャラクターが直接登場する段落はまだ見つかっていません。後日追記します。",
+"ko": "스토리 챕터에서 이 캐릭터가 직접 등장하는 단락은 아직 찾지 못했습니다. 추후 보충할 예정입니다."
+},
+"曲目列表、作曲/音源、循环点和试听还没有导入。后续会把音乐文件夹里的曲目整理成表，并给每首曲子做独立条目。": {
+"en": "The track list, composition and sound sources, loop points, and previews are not imported yet. Later I will organize the tracks in the music folder into a table and give each one its own entry.",
+"ja": "曲目リスト、作曲／音源、ループポイント、試聴はまだ取り込んでいません。後日、音楽フォルダの曲を表にまとめ、一曲ずつ個別の項目にしていきます。",
+"ko": "트랙 목록, 작곡/음원, 루프 포인트, 미리 듣기는 아직 가져오지 않았습니다. 추후 음악 폴더의 트랙을 표로 정리하고 곡마다 개별 항목을 만들 예정입니다."
+},
+"未经许可将本站作品用于商业用途、广告、周边、游戏或任何盈利项目；": {
+"en": "Use works from this site for commercial purposes, advertising, merchandise, games, or any for-profit project without permission;",
+"ja": "許可なく当サイトの作品を商業利用、広告、グッズ、ゲーム、その他あらゆる収益目的のプロジェクトに使うこと。",
+"ko": "허가 없이 본 사이트의 작품을 상업적 용도, 광고, 굿즈, 게임 또는 수익을 목적으로 하는 모든 프로젝트에 사용하는 것."
+},
+"本协议适用于 EXPLODINGTNT 个人作品站（以下简称“本站”，域名 tnt-game-site.pages.dev 及其绑定域名）以及站内全部页面、作品、角色、设定、图片、文字、音乐、游戏内容与 Wiki 资料。": {
+"en": "This agreement covers the EXPLODINGTNT personal works site (hereafter “this site,” at the domain tnt-game-site.pages.dev and any bound domains) and all pages, works, characters, settings, images, text, music, game content, and Codex material on the site.",
+"ja": "本規約は、EXPLODINGTNT の個人作品サイト（以下「当サイト」、ドメイン tnt-game-site.pages.dev およびその紐付けドメイン）ならびにサイト内のすべてのページ、作品、キャラクター、設定、画像、文章、音楽、ゲーム内容、図鑑資料に適用されます。",
+"ko": "본 약관은 EXPLODINGTNT 개인 작품 사이트(이하 “본 사이트”, 도메인 tnt-game-site.pages.dev 및 그에 연결된 도메인)와 사이트 내 모든 페이지, 작품, 캐릭터, 설정, 이미지, 텍스트, 음악, 게임 콘텐츠, 도감 자료에 적용됩니다."
 }
 }
