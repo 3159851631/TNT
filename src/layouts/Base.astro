@@ -92,6 +92,9 @@ const ogImage = new URL(image || '/og-default.jpg', siteBase);
     } catch (e) {}
   </script>
   <meta name="i18n-v" content={String(Date.now())} />
+  <!-- Cloudflare Web Analytics -->
+  <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "89ddb974d862453395c01a0bec72a41b"}'></script>
+  <!-- End Cloudflare Web Analytics -->
   </head>
   <body>
     <a class="skip" href="#main">跳到正文</a>
