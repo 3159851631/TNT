@@ -1558,3 +1558,144 @@ body.wiki-body { overflow-x: hidden; }
   border-radius: 4px;
 }
 .wiki-feedback__loading { color: var(--w-muted, #8b8574); font-size: 13px; margin: 0; }
+
+
+/* ============================================================
+   建议与反馈 · 帖子式看板
+   ============================================================ */
+.fb { margin: 26px 0 70px; }
+
+.fb__bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+.fb__chips { display: flex; flex-wrap: wrap; gap: 4px; }
+.fb__search { margin-left: auto; min-width: 200px; }
+
+.fb__form {
+  border: 1px solid var(--w-line, rgba(198, 164, 104, 0.3));
+  background: rgba(10, 14, 11, 0.72);
+  padding: 16px;
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.fb__form[hidden] { display: none; }
+.fb__form-row { display: flex; flex-wrap: wrap; gap: 8px; }
+.fb__select,
+.fb__input,
+.fb__textarea {
+  background: rgba(6, 10, 7, 0.9);
+  border: 1px solid rgba(198, 164, 104, 0.25);
+  color: var(--w-ink, #ece6d6);
+  font-size: 13px;
+  padding: 8px 10px;
+  border-radius: 3px;
+  font-family: inherit;
+}
+.fb__select { flex: 0 0 110px; }
+.fb__input { flex: 1 1 180px; min-width: 0; }
+.fb__title { width: 100%; }
+.fb__textarea { width: 100%; min-height: 90px; resize: vertical; }
+.fb__select:focus, .fb__input:focus, .fb__textarea:focus {
+  outline: none;
+  border-color: rgba(198, 164, 104, 0.8);
+}
+.fb__form-actions { display: flex; justify-content: flex-end; gap: 8px; align-items: center; }
+.fb__msg { margin: 0 auto 0 0; font-size: 12px; color: var(--w-rose, #c98a86); }
+.fb__msg:empty { display: none; }
+
+.fb__list { display: flex; flex-direction: column; gap: 14px; }
+.fb__loading, .fb__empty {
+  margin: 30px 0;
+  text-align: center;
+  color: var(--w-muted, #8b8574);
+  font-size: 13px;
+}
+
+/* 帖子卡片 */
+.fb-post {
+  border: 1px solid var(--w-line, rgba(198, 164, 104, 0.22));
+  background: linear-gradient(180deg, rgba(16, 22, 17, 0.85), rgba(10, 14, 11, 0.85));
+  padding: 16px 18px;
+  border-radius: 4px;
+}
+.fb-post__head { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.fb-post__title { margin: 0; font-size: 16px; color: var(--w-ink, #ece6d6); font-weight: 600; }
+.fb-post__meta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 8px;
+  font-size: 12px;
+  color: var(--w-muted, #8b8574);
+}
+.fb-post__meta b { color: var(--w-ink, #ece6d6); font-weight: 600; }
+.fb-post__body { margin-top: 10px; font-size: 13.5px; line-height: 1.75; color: var(--w-ink, #ece6d6); }
+.fb-post__body p { margin: 0 0 .5em; }
+.fb-post__foot { margin-top: 12px; display: flex; gap: 10px; align-items: center; }
+
+.fb-tag {
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid currentColor;
+  white-space: nowrap;
+}
+.fb-tag--idea { color: #9fc07c; }
+.fb-tag--bug { color: #e08a7a; }
+.fb-tag--data { color: #e0c07a; }
+.fb-tag--other { color: var(--w-muted, #8b8574); }
+
+.fb-avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  font-size: 11px;
+  font-weight: 700;
+  color: #fff;
+  flex: none;
+}
+
+.fb-link {
+  background: transparent;
+  border: 0;
+  color: var(--w-gold, #c6a468);
+  font-size: 12px;
+  cursor: pointer;
+  padding: 0;
+}
+.fb-link:hover { text-decoration: underline; }
+.fb-count { color: var(--w-muted, #8b8574); }
+
+/* 回复区 */
+.fb-replies {
+  margin-top: 12px;
+  border-top: 1px dashed rgba(198, 164, 104, 0.18);
+  padding-top: 12px;
+}
+.fb-replies[hidden] { display: none; }
+.fb-reply-list { list-style: none; margin: 0 0 10px; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+.fb-reply { display: flex; gap: 8px; align-items: flex-start; }
+.fb-reply__meta { display: flex; gap: 6px; align-items: baseline; font-size: 12px; color: var(--w-muted, #8b8574); }
+.fb-reply__meta b { color: var(--w-ink, #ece6d6); }
+.fb-reply__body { font-size: 13px; line-height: 1.65; color: var(--w-ink, #ece6d6); margin-top: 2px; }
+.fb-reply__body p { margin: 0 0 .3em; }
+
+.fb-reply-form { display: flex; flex-direction: column; gap: 8px; }
+.fb-reply-form[hidden] { display: none; }
+
+@media (max-width: 700px) {
+  .fb__search { margin-left: 0; width: 100%; }
+  .fb-post { padding: 14px; }
+  .fb__form-row { flex-direction: column; }
+  .fb__select { flex-basis: auto; }
+}
