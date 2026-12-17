@@ -1519,3 +1519,42 @@ body.wiki-body { overflow-x: hidden; }
   .wf__fab { right: 10px; bottom: 10px; width: 48px; height: 48px; }
   .lang-switch { bottom: 66px; right: 10px; }
 }
+
+
+/* ---- 圆形按钮悬停时显示文字 ---- */
+.wf__fab::after {
+  content: attr(data-label);
+  position: absolute;
+  right: calc(100% + 12px);
+  top: 50%;
+  transform: translateY(-50%) translateX(6px);
+  padding: 5px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(198, 164, 104, 0.35);
+  background: rgba(10, 14, 11, 0.95);
+  color: var(--w-ink, #ece6d6);
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.18s ease, transform 0.18s ease;
+}
+.wf__fab:hover::after,
+.wf__fab:focus-visible::after {
+  opacity: 1;
+  transform: translateY(-50%) translateX(0);
+}
+@media (max-width: 700px) {
+  .wf__fab::after { display: none; }
+}
+
+/* ---- 建议与反馈 独立页面 ---- */
+.wiki-feedback { margin: 28px 0 64px; }
+.wiki-feedback__box {
+  border: 1px solid var(--w-line, rgba(198, 164, 104, 0.28));
+  background: rgba(10, 14, 11, 0.55);
+  padding: 18px 20px 24px;
+  border-radius: 4px;
+}
+.wiki-feedback__loading { color: var(--w-muted, #8b8574); font-size: 13px; margin: 0; }

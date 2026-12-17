@@ -1,0 +1,78 @@
+---
+import WikiLayout from '../../layouts/WikiLayout.astro';
+---
+
+<WikiLayout
+  title="建议与反馈"
+  description="《魔物娘合成乐园》Wiki 的建议与反馈：查看所有玩家的留言、建议与反馈。"
+  active="feedback"
+  breadcrumb={[{ label: '建议与反馈' }]}
+  ageGate={false}
+>
+  <header class="wiki-page-head">
+    <p class="wiki-page-head__kicker">FEEDBACK / 建议与反馈</p>
+    <h1 class="wiki-page-head__title">建议与反馈 <em>FEEDBACK</em></h1>
+    <p class="wiki-page-head__lead">
+      这里汇总所有玩家的留言、建议与反馈。发现错别字、资料错误、Bug，或者有什么想法，都可以写在这里。
+    </p>
+  </header>
+
+  <div class="wiki-feedback">
+    <div class="wiki-feedback__box" data-wiki-feedback>
+      <p class="wiki-feedback__loading">评论加载中…</p>
+    </div>
+  </div>
+</WikiLayout>
+
+<script is:inline>
+  (function () {
+    var ENV = 'https://twikoo-netlify-a6zl.netlify.app/.netlify/functions/twikoo';
+    var box = document.querySelector('[data-wiki-feedback]');
+    if (!box || box.dataset.bound) return;
+    box.dataset.bound = '1';
+
+    var CDNS = [
+      '/vendor/twikoo.min.js',
+      'https://registry.npmmirror.com/twikoo/2.0.20/files/dist/twikoo.min.js',
+      'https://cdn.jsdelivr.net/npm/twikoo@2.0.20/dist/twikoo.min.js',
+      'https://s4.zstatic.net/npm/twikoo@2.0.20/dist/twikoo.min.js',
+    ];
+    var LANGS = { zh: 'zh-CN', en: 'en-US', ja: 'ja-JP', ko: 'ko-KR' };
+
+    function curLang() {
+      try { return localStorage.getItem('tnt-lang') || 'zh'; } catch (e) { return 'zh'; }
+    }
+
+    function load(i) {
+      return new Promise(function (resolve, reject) {
+        if (window.twikoo) return resolve(window.twikoo);
+        if (i >= CDNS.length) return reject(new Error('twikoo load fail'));
+        var s = document.createElement('script');
+        s.src = CDNS[i];
+        s.async = true;
+        s.onload = function () {
+          window.twikoo ? resolve(window.twikoo) : load(i + 1).then(resolve, reject);
+        };
+        s.onerror = function () { load(i + 1).then(resolve, reject); };
+        document.head.appendChild(s);
+      });
+    }
+
+    load(0)
+      .then(function (twikoo) {
+        box.innerHTML = '';
+        var mount = document.createElement('div');
+        mount.id = 'twikoo-feedback-page';
+        box.appendChild(mount);
+        return twikoo.init({
+          envId: ENV,
+          el: mount,
+          path: '/wiki/feedback',
+          lang: LANGS[curLang()] || 'zh-CN',
+        });
+      })
+      .catch(function () {
+        box.innerHTML = '<p class="wiki-feedback__loading">评论加载失败，请刷新页面重试。</p>';
+      });
+  })();
+</script>

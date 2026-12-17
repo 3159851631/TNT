@@ -5,7 +5,7 @@ const TWIKOO_ENV = 'https://twikoo-netlify-a6zl.netlify.app/.netlify/functions/t
 ---
 
 <div class="wf" data-wf data-env={TWIKOO_ENV} transition:persist data-i18n-skip>
-  <button class="wf__fab" type="button" data-wf-open aria-label="建议与反馈" title="建议与反馈">
+  <button class="wf__fab" type="button" data-wf-open data-label="建议与反馈" aria-label="建议与反馈" title="建议与反馈">
     <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
       <path d="M4 5.5h16v10.2H9.6L5.2 19v-3.3H4V5.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
       <circle cx="8.6" cy="10.6" r="1" fill="currentColor" />
@@ -60,7 +60,11 @@ const TWIKOO_ENV = 'https://twikoo-netlify-a6zl.netlify.app/.netlify/functions/t
       var t = TEXT[curLang()];
       if (titleEl) titleEl.textContent = t[0];
       if (hintEl) hintEl.textContent = t[1];
-      if (fab) { fab.setAttribute('aria-label', t[0]); fab.setAttribute('title', t[0]); }
+      if (fab) {
+        fab.setAttribute('aria-label', t[0]);
+        fab.setAttribute('title', t[0]);
+        fab.setAttribute('data-label', t[0]);
+      }
       var ph = box && box.querySelector('.wf__placeholder');
       if (ph) ph.textContent = t[2];
     }

@@ -13673,5 +13673,30 @@
 "en": "6. She crawls out at the end into open space and arrives at an abandoned crescent-shaped bay.",
 "ja": "6. 突き当たりを這い出ると視界が開け、荒廃した三日月形の入り江に出る。",
 "ko": "6. 끝에서 기어 나오자 시야가 탁 트이며 황폐한 초승달 모양의 만에 도착한다."
+},
+"建议与反馈": {
+"en": "Feedback",
+"ja": "ご意見・ご感想",
+"ko": "의견 및 피드백"
+},
+"这里汇总所有玩家的留言、建议与反馈。发现错别字、资料错误、Bug，或者有什么想法，都可以写在这里。": {
+"en": "All player comments, suggestions and feedback are collected here. Found a typo, wrong info or a bug? Have an idea? Write it here.",
+"ja": "ここにはプレイヤーの皆さんからのコメント・ご意見・フィードバックをまとめています。誤字や情報の誤り、不具合、またはアイデアがあれば、ぜひここへ。",
+"ko": "여기에 모든 플레이어의 댓글, 제안, 피드백이 모입니다. 오타, 잘못된 정보, 버그 또는 아이디어가 있으면 여기에 남겨 주세요."
+},
+"发现错别字、资料错误、Bug，或者有什么想法，都可以写在这里。": {
+"en": "Found a typo, wrong info or a bug? Have an idea? Write it here.",
+"ja": "誤字・情報の誤り・不具合、またはご意見があればここへどうぞ。",
+"ko": "오타, 잘못된 정보, 버그 또는 아이디어가 있으면 여기에 남겨 주세요."
+},
+"评论加载中…": {
+"en": "Loading comments…",
+"ja": "コメントを読み込み中…",
+"ko": "댓글 불러오는 중…"
+},
+"这里是所有玩家的留言、建议与反馈。发现错别字、资料错误、Bug，或者有什么想法，都可以写在这里。": {
+"en": "All player comments, suggestions and feedback. Found a typo, wrong info or a bug? Have an idea? Write it here.",
+"ja": "プレイヤーの皆さんのコメント・ご意見・フィードバックです。誤字・情報の誤り・不具合、またはご意見があればここへどうぞ。",
+"ko": "플레이어들의 댓글, 제안, 피드백입니다. 오타, 잘못된 정보, 버그 또는 의견이 있으면 여기에 남겨 주세요."
 }
 }
