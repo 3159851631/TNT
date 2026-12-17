@@ -28,6 +28,7 @@ import WikiLayout from '../../layouts/WikiLayout.astro';
         <button class="wiki-chip" type="button" data-fb-filter="其他">其他</button>
       </div>
       <input class="wiki-filter__search fb__search" type="search" placeholder="搜索建议…" data-fb-search aria-label="搜索建议" />
+      <button class="fb-admin-btn" type="button" data-fb-admin-open title="管理设置">⚙ 管理</button>
     </div>
 
     <form class="fb__form" data-fb-form hidden>
@@ -52,6 +53,17 @@ import WikiLayout from '../../layouts/WikiLayout.astro';
 
     <div class="fb__list" data-fb-list>
       <p class="fb__loading">加载中…</p>
+    </div>
+  </div>
+
+  <div class="fb-admin" data-fb-admin-modal hidden>
+    <div class="fb-admin__backdrop" data-fb-admin-close></div>
+    <div class="fb-admin__panel">
+      <header class="fb-admin__head">
+        <b>管理设置</b>
+        <button class="fb-admin__close" type="button" data-fb-admin-close aria-label="关闭">×</button>
+      </header>
+      <div class="fb-admin__body" data-fb-admin-mount></div>
     </div>
   </div>
 </WikiLayout>
@@ -299,6 +311,75 @@ import WikiLayout from '../../layouts/WikiLayout.astro';
       if (token) return Promise.resolve();
       return load().then(function () { return token; });
     }
+
+    // ---------- 管理设置弹窗（Twikoo 原生管理面板）----------
+    var adminModal = document.querySelector('[data-fb-admin-modal]');
+    var adminMount = document.querySelector('[data-fb-admin-mount]');
+    var adminReady = false;
+    var ADMIN_CDNS = [
+      '/vendor/twikoo.min.js',
+      'https://registry.npmmirror.com/twikoo/2.0.20/files/dist/twikoo.min.js',
+      'https://cdn.jsdelivr.net/npm/twikoo@2.0.20/dist/twikoo.min.js',
+      'https://s4.zstatic.net/npm/twikoo@2.0.20/dist/twikoo.min.js',
+    ];
+
+    function langCode() {
+      try {
+        var l = localStorage.getItem('tnt-lang') || 'zh';
+        return { zh: 'zh-CN', en: 'en-US', ja: 'ja-JP', ko: 'ko-KR' }[l] || 'zh-CN';
+      } catch (e) { return 'zh-CN'; }
+    }
+
+    function loadTwikoo(i) {
+      return new Promise(function (resolve, reject) {
+        if (window.twikoo) return resolve(window.twikoo);
+        if (i >= ADMIN_CDNS.length) return reject(new Error('twikoo load fail'));
+        var s = document.createElement('script');
+        s.src = ADMIN_CDNS[i];
+        s.async = true;
+        s.onload = function () {
+          window.twikoo ? resolve(window.twikoo) : loadTwikoo(i + 1).then(resolve, reject);
+        };
+        s.onerror = function () { loadTwikoo(i + 1).then(resolve, reject); };
+        document.head.appendChild(s);
+      });
+    }
+
+    function openAdmin() {
+      if (!adminModal) return;
+      adminModal.hidden = false;
+      if (adminReady) return;
+      adminReady = true;
+      loadTwikoo(0).then(function (twikoo) {
+        var el = document.createElement('div');
+        el.id = 'tnt-fb-admin';
+        adminMount.appendChild(el);
+        return twikoo.init({ envId: ENV, el: el, path: '/wiki/feedback', lang: langCode() });
+      }).then(function () {
+        // 等 Twikoo 加载完配置后，自动点开评论区齿轮（管理入口）
+        setTimeout(function () {
+          var acts = adminMount.querySelector('.tk-comments-actions');
+          if (!acts) return;
+          var icons = acts.querySelectorAll('.tk-icon');
+          if (icons.length) icons[icons.length - 1].click();
+        }, 1200);
+      }).catch(function () {
+        adminMount.innerHTML = '<p class="fb__empty">管理面板加载失败，请刷新页面重试。</p>';
+        adminReady = false;
+      });
+    }
+
+    function closeAdmin() {
+      if (!adminModal) return;
+      adminModal.hidden = true;
+      load();
+    }
+
+    document.addEventListener('click', function (e) {
+      if (!e.target || !e.target.closest) return;
+      if (e.target.closest('[data-fb-admin-open]')) { openAdmin(); return; }
+      if (e.target.closest('[data-fb-admin-close]')) { closeAdmin(); }
+    });
 
     load();
   })();

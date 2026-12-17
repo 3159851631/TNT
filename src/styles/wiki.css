@@ -1699,3 +1699,82 @@ body.wiki-body { overflow-x: hidden; }
   .fb__form-row { flex-direction: column; }
   .fb__select { flex-basis: auto; }
 }
+
+
+/* ---- 反馈页：标题输入小一点，正文大一点 ---- */
+.fb__title { max-width: 460px; flex: 0 0 auto; height: 36px; }
+.fb__textarea { min-height: 220px; }
+
+/* ---- 管理设置按钮 ---- */
+.fb-admin-btn {
+  margin-left: 6px;
+  background: transparent;
+  border: 1px solid rgba(198, 164, 104, 0.35);
+  color: var(--w-gold, #c6a468);
+  font-size: 12px;
+  padding: 6px 12px;
+  border-radius: 3px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.fb-admin-btn:hover { border-color: rgba(198, 164, 104, 0.85); }
+
+/* ---- 管理设置弹窗 ---- */
+.fb-admin {
+  position: fixed;
+  inset: 0;
+  z-index: 9950;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.fb-admin[hidden] { display: none; }
+.fb-admin__backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.62);
+}
+.fb-admin__panel {
+  position: relative;
+  width: min(1000px, 94vw);
+  height: min(88vh, 900px);
+  background: #0b100d;
+  border: 1px solid rgba(198, 164, 104, 0.35);
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+}
+.fb-admin__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  border-bottom: 1px solid rgba(198, 164, 104, 0.2);
+  color: var(--w-ink, #ece6d6);
+  font-size: 14px;
+}
+.fb-admin__close {
+  border: 1px solid rgba(198, 164, 104, 0.3);
+  background: transparent;
+  color: var(--w-ink, #ece6d6);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 15px;
+  line-height: 1;
+}
+.fb-admin__close:hover { color: var(--w-gold, #c6a468); border-color: rgba(198, 164, 104, 0.8); }
+.fb-admin__body {
+  flex: 1;
+  overflow: auto;
+  position: relative;
+  padding: 14px 16px 20px;
+}
+.fb-admin__body .twikoo { color: var(--w-ink, #ece6d6); }
+
+@media (max-width: 700px) {
+  .fb__title { max-width: 100%; }
+  .fb-admin__panel { width: 100vw; height: 100vh; }
+  .fb-admin-btn { margin-left: 0; }
+}
