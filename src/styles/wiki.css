@@ -1418,3 +1418,104 @@ body.wiki-body { overflow-x: hidden; }
   .lang-switch { right: 8px; bottom: 8px; }
   .lang-switch button { padding: 3px 6px; font-size: 8.5px; }
 }
+
+/* ================= 建议与反馈：右下角圆形按钮 + 右侧抽屉 ================= */
+.wf__fab {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 9998;
+  width: 54px;
+  height: 54px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border-radius: 50%;
+  border: 1px solid rgba(198, 164, 104, 0.5);
+  background: rgba(10, 14, 11, 0.92);
+  color: var(--w-gold, #c6a468);
+  cursor: pointer;
+  box-shadow: 0 6px 22px rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(6px);
+  transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+.wf__fab:hover {
+  transform: translateY(-2px);
+  border-color: rgba(198, 164, 104, 0.95);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.55);
+}
+
+/* 语言切换条上移，避免和圆形按钮重叠 */
+.lang-switch { bottom: 82px; right: 16px; }
+
+.wf__backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 9990;
+  background: rgba(0, 0, 0, 0.55);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease;
+}
+.wf.is-open .wf__backdrop { opacity: 1; pointer-events: auto; }
+
+.wf__panel {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 9995;
+  width: min(480px, 100vw);
+  display: flex;
+  flex-direction: column;
+  background: #0b100d;
+  border-left: 1px solid rgba(198, 164, 104, 0.25);
+  transform: translateX(102%);
+  transition: transform 0.28s cubic-bezier(0.22, 0.8, 0.3, 1);
+  box-shadow: -20px 0 40px rgba(0, 0, 0, 0.45);
+}
+.wf.is-open .wf__panel { transform: none; }
+
+.wf__head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 18px 20px 8px;
+  border-bottom: 1px solid rgba(198, 164, 104, 0.16);
+}
+.wf__kicker {
+  margin: 0 0 4px;
+  font-family: var(--mono, ui-monospace, monospace);
+  font-size: 9px;
+  letter-spacing: 0.16em;
+  color: var(--w-gold, #c6a468);
+}
+.wf__title { margin: 0; font-size: 18px; color: var(--w-ink, #ece6d6); }
+.wf__hint {
+  margin: 0;
+  padding: 10px 20px 0;
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--w-muted, #8b8574);
+}
+.wf__close {
+  border: 1px solid rgba(198, 164, 104, 0.3);
+  background: transparent;
+  color: var(--w-ink, #ece6d6);
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  font-size: 16px;
+  line-height: 1;
+  cursor: pointer;
+}
+.wf__close:hover { border-color: rgba(198, 164, 104, 0.8); color: var(--w-gold, #c6a468); }
+.wf__body { flex: 1; overflow-y: auto; padding: 14px 20px 30px; }
+.wf__placeholder { color: var(--w-muted, #8b8574); font-size: 13px; padding: 20px 0; }
+
+@media (max-width: 700px) {
+  .wf__fab { right: 10px; bottom: 10px; width: 48px; height: 48px; }
+  .lang-switch { bottom: 66px; right: 10px; }
+}

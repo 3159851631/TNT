@@ -1,6 +1,7 @@
 ---
 import meta from '../data/wiki/meta.json';
 import LegalFooter from '../components/LegalFooter.astro';
+import WikiFeedback from '../components/WikiFeedback.astro';
 import { ClientRouter } from 'astro:transitions';
 import '../styles/wiki.css';
 
@@ -237,6 +238,8 @@ const gameLd = {
         <span class="wiki-music__label" data-wiki-music-label>音乐 开</span>
       </button>
     </div>
+
+    <WikiFeedback />
 
   <script src="/wiki-music.js" defer></script>
   <script src="/wiki.js" defer></script>

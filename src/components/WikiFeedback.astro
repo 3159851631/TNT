@@ -1,0 +1,146 @@
+---
+// 「建议与反馈」右下角圆形悬浮按钮 + Twikoo 评论抽屉
+// 后端部署完成后，把地址填到下面的 TWIKOO_ENV（例如 Netlify 的 xxx.netlify.app/.netlify/functions/twikoo）
+const TWIKOO_ENV = '';
+---
+
+<div class="wf" data-wf data-env={TWIKOO_ENV} transition:persist data-i18n-skip>
+  <button class="wf__fab" type="button" data-wf-open aria-label="建议与反馈" title="建议与反馈">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path d="M4 5.5h16v10.2H9.6L5.2 19v-3.3H4V5.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+      <circle cx="8.6" cy="10.6" r="1" fill="currentColor" />
+      <circle cx="12" cy="10.6" r="1" fill="currentColor" />
+      <circle cx="15.4" cy="10.6" r="1" fill="currentColor" />
+    </svg>
+  </button>
+
+  <div class="wf__backdrop" data-wf-close></div>
+
+  <aside class="wf__panel" role="dialog" aria-modal="true" aria-labelledby="wf-title">
+    <header class="wf__head">
+      <div>
+        <p class="wf__kicker">FEEDBACK</p>
+        <h2 class="wf__title" id="wf-title" data-wf-title>建议与反馈</h2>
+      </div>
+      <button class="wf__close" type="button" data-wf-close aria-label="关闭">×</button>
+    </header>
+    <p class="wf__hint" data-wf-hint>发现错别字、资料错误、Bug，或者有什么想法，都可以写在这里。</p>
+    <div class="wf__body" data-twikoo-box></div>
+  </aside>
+</div>
+
+<script is:inline>
+  (function () {
+    var root = document.querySelector('[data-wf]');
+    if (!root || root.dataset.wfBound) return;
+    root.dataset.wfBound = '1';
+
+    var ENV = root.getAttribute('data-env') || '';
+    var box = root.querySelector('[data-twikoo-box]');
+    var titleEl = root.querySelector('[data-wf-title]');
+    var hintEl = root.querySelector('[data-wf-hint]');
+    var fab = root.querySelector('[data-wf-open]');
+    var inited = false;
+
+    var TEXT = {
+      zh: ['建议与反馈', '发现错别字、资料错误、Bug，或者有什么想法，都可以写在这里。', '评论系统正在准备中，很快就会开放。'],
+      en: ['Feedback', 'Found a typo, wrong info or a bug? Have a suggestion? Write it here.', 'Comments are being set up. Coming soon.'],
+      ja: ['ご意見・ご感想', '誤字・情報の誤り・不具合、またはご意見があればここへどうぞ。', 'コメント欄は準備中です。もうすぐ公開します。'],
+      ko: ['의견 및 피드백', '오타, 잘못된 정보, 버그 또는 건의 사항이 있으면 여기에 남겨 주세요.', '댓글 기능을 준비 중입니다. 곧 열립니다.'],
+    };
+    var TWIKOO_LANG = { zh: 'zh-CN', en: 'en-US', ja: 'ja-JP', ko: 'ko-KR' };
+
+    function curLang() {
+      var l = 'zh';
+      try { l = localStorage.getItem('tnt-lang') || 'zh'; } catch (e) {}
+      return TEXT[l] ? l : 'zh';
+    }
+
+    function applyText() {
+      var t = TEXT[curLang()];
+      if (titleEl) titleEl.textContent = t[0];
+      if (hintEl) hintEl.textContent = t[1];
+      if (fab) { fab.setAttribute('aria-label', t[0]); fab.setAttribute('title', t[0]); }
+      var ph = box && box.querySelector('.wf__placeholder');
+      if (ph) ph.textContent = t[2];
+    }
+
+    function open() {
+      root.classList.add('is-open');
+      document.documentElement.classList.add('wf-open');
+      init();
+    }
+
+    function close() {
+      root.classList.remove('is-open');
+      document.documentElement.classList.remove('wf-open');
+    }
+
+    function placeholder(msg) {
+      if (!box) return;
+      box.innerHTML = '';
+      var p = document.createElement('p');
+      p.className = 'wf__placeholder';
+      p.textContent = msg;
+      box.appendChild(p);
+    }
+
+    var CDNS = [
+      'https://registry.npmmirror.com/twikoo/2.0.20/files/dist/twikoo.min.js',
+      'https://cdn.jsdelivr.net/npm/twikoo@2.0.20/dist/twikoo.min.js',
+      'https://s4.zstatic.net/npm/twikoo@2.0.20/dist/twikoo.min.js',
+    ];
+
+    function loadTwikoo(i) {
+      return new Promise(function (resolve, reject) {
+        if (window.twikoo) return resolve(window.twikoo);
+        if (i >= CDNS.length) return reject(new Error('twikoo load fail'));
+        var s = document.createElement('script');
+        s.src = CDNS[i];
+        s.async = true;
+        s.onload = function () { window.twikoo ? resolve(window.twikoo) : loadTwikoo(i + 1).then(resolve, reject); };
+        s.onerror = function () { loadTwikoo(i + 1).then(resolve, reject); };
+        document.head.appendChild(s);
+      });
+    }
+
+    function init() {
+      if (inited) return;
+      inited = true;
+
+      if (!ENV) {
+        placeholder(TEXT[curLang()][2]);
+        return;
+      }
+
+      var mount = document.createElement('div');
+      mount.id = 'tnt-comments';
+      box.appendChild(mount);
+
+      loadTwikoo(0)
+        .then(function (twikoo) {
+          return twikoo.init({
+            envId: ENV,
+            el: '#tnt-comments',
+            path: '/wiki/feedback',
+            lang: TWIKOO_LANG[curLang()] || 'zh-CN',
+          });
+        })
+        .catch(function () {
+          placeholder('评论加载失败，请检查网络后重试。');
+        });
+    }
+
+    root.addEventListener('click', function (e) {
+      if (e.target.closest && e.target.closest('[data-wf-open]')) { open(); return; }
+      if (e.target.closest && e.target.closest('[data-wf-close]')) { close(); return; }
+    });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && root.classList.contains('is-open')) close();
+    });
+
+    document.addEventListener('tnt:lang', applyText);
+    applyText();
+  })();
+</script>
