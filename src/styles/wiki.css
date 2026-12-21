@@ -1778,3 +1778,7 @@ body.wiki-body { overflow-x: hidden; }
   .fb-admin__panel { width: 100vw; height: 100vh; }
   .fb-admin-btn { margin-left: 0; }
 }
+
+
+/* 圆形按钮现在是链接：去掉下划线 */
+.wf__fab { text-decoration: none; }

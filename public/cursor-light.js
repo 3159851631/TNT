@@ -42,7 +42,7 @@ html.tnt-cur-on [contenteditable="true"] { cursor: text !important; }
 
 .tnt-cur {
   position: fixed; left: 0; top: 0; width: 0; height: 0;
-  z-index: 400; pointer-events: none;
+  z-index: 10060; pointer-events: none;
   will-change: transform;
   filter: drop-shadow(0 0 1.5px rgba(0,0,0,.6)) drop-shadow(0 0 6px rgba(8,7,12,.4));
 }
