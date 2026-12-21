@@ -28,3 +28,12 @@
 
 /lang.js
   Cache-Control: public, max-age=0, must-revalidate
+
+/cursor-light.js
+  Cache-Control: public, max-age=0, must-revalidate
+
+/wiki.js
+  Cache-Control: public, max-age=0, must-revalidate
+
+/wiki-music.js
+  Cache-Control: public, max-age=0, must-revalidate
