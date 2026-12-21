@@ -1,0 +1,332 @@
+/* 「建议与反馈」帖子式看板：Twikoo 数据接口 + 帖子卡片渲染
+   同一份脚本同时服务 /wiki/feedback/ 页面和右下角侧边栏 */
+(function () {
+  var ENV = 'https://twikoo-netlify-a6zl.netlify.app/.netlify/functions/twikoo';
+  var TAGS = ['建议', 'Bug', '资料错误', '其他'];
+  var token = '';
+
+  function esc(s) {
+    return String(s || '').replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+
+  function api(event, payload) {
+    var body = Object.assign({ event: event }, payload || {});
+    var attempt = function (left) {
+      return fetch(ENV, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(body),
+      }).then(function (r) { return r.json(); }).then(function (data) {
+        if (data && data.accessToken) token = data.accessToken;
+        if (!data || data.code !== 0) throw new Error((data && data.message) || '请求失败');
+        return data;
+      }).catch(function (err) {
+        // 网络抖动（TypeError）时重试，最多 3 次
+        if (err && err.name === 'TypeError' && left > 0) {
+          return new Promise(function (res) { setTimeout(res, 900); }).then(function () { return attempt(left - 1); });
+        }
+        throw err;
+      });
+    };
+    return attempt(2);
+  }
+
+  function when(ts) {
+    var diff = Date.now() - ts;
+    if (diff < 60000) return '刚刚';
+    if (diff < 3600000) return Math.floor(diff / 60000) + ' 分钟前';
+    if (diff < 86400000) return Math.floor(diff / 3600000) + ' 小时前';
+    if (diff < 2592000000) return Math.floor(diff / 86400000) + ' 天前';
+    var d = new Date(ts);
+    return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+  }
+
+  function avatar(nick) {
+    var n = (nick || '?').trim() || '?';
+    var ch = n[0].toUpperCase();
+    var h = 0;
+    for (var i = 0; i < n.length; i++) h = (h * 31 + n.charCodeAt(i)) % 360;
+    return '<span class="fb-avatar" style="background:hsl(' + h + ',35%,30%)">' + esc(ch) + '</span>';
+  }
+
+  function initBoard(root) {
+    if (!root || root.dataset.bound) return;
+    root.dataset.bound = '1';
+
+    var listEl = root.querySelector('[data-fb-list]');
+    var form = root.querySelector('[data-fb-form]');
+    var msgEl = root.querySelector('[data-fb-msg]');
+    var searchEl = root.querySelector('[data-fb-search]');
+    var chipsEl = root.querySelector('[data-fb-chips]');
+
+    var posts = [];
+    var filter = '';
+    var keyword = '';
+
+    function parsePost(c) {
+      var holder = document.createElement('div');
+      holder.innerHTML = c.comment || '';
+      var first = holder.firstElementChild;
+      var titleText = (first ? first.textContent : holder.textContent || '').trim();
+      var tag = '其他';
+      var m = titleText.match(/^【(.+?)】\s*(.*)$/);
+      if (m) {
+        tag = TAGS.indexOf(m[1]) >= 0 ? m[1] : '其他';
+        titleText = m[2].trim() || titleText;
+      }
+      if (first) holder.removeChild(first);
+      var bodyHtml = holder.innerHTML.trim();
+      var bodyText = (holder.textContent || '').trim();
+      return { id: c.id, nick: c.nick, created: c.created, tag: tag, title: titleText, bodyHtml: bodyHtml, bodyText: bodyText };
+    }
+
+    function render() {
+      var html = '';
+      var shown = 0;
+      for (var i = 0; i < posts.length; i++) {
+        var p = posts[i];
+        if (filter && p.tag !== filter) continue;
+        if (keyword) {
+          var hay = (p.title + ' ' + p.bodyText + ' ' + p.nick).toLowerCase();
+          if (hay.indexOf(keyword) < 0) continue;
+        }
+        shown++;
+        html += '<article class="fb-post" data-post="' + esc(p.id) + '">';
+        html += '<header class="fb-post__head">';
+        html += '<span class="fb-tag fb-tag--' + (p.tag === 'Bug' ? 'bug' : p.tag === '资料错误' ? 'data' : p.tag === '建议' ? 'idea' : 'other') + '">' + esc(p.tag) + '</span>';
+        html += '<h3 class="fb-post__title">' + esc(p.title) + '</h3>';
+        html += '</header>';
+        html += '<div class="fb-post__meta">' + avatar(p.nick) + '<b>' + esc(p.nick) + '</b><span>·</span><time>' + when(p.created) + '</time></div>';
+        if (p.bodyHtml) html += '<div class="fb-post__body wiki-prose">' + p.bodyHtml + '</div>';
+        html += '<div class="fb-post__foot">';
+        html += '<button class="fb-link" type="button" data-fb-toggle>' + (p.replies.length ? '收起回复' : '回复') + ' <span class="fb-count">' + p.replies.length + '</span></button>';
+        html += '</div>';
+        html += '<div class="fb-replies" data-fb-replies' + (p.replies.length ? '' : ' hidden') + '>';
+        if (p.replies.length) {
+          html += '<ul class="fb-reply-list">';
+          for (var k = 0; k < p.replies.length; k++) {
+            var r = p.replies[k];
+            html += '<li class="fb-reply">' + avatar(r.nick) + '<div><div class="fb-reply__meta"><b>' + esc(r.nick) + '</b><time>' + when(r.created) + '</time></div><div class="fb-reply__body">' + (r.comment || '') + '</div></div></li>';
+          }
+          html += '</ul>';
+        }
+        html += '<form class="fb-reply-form" data-fb-reply-form hidden>';
+        html += '<div class="fb__form-row">';
+        html += '<input class="fb__input" data-fb-rnick placeholder="昵称（必填）" maxlength="32" required value="' + esc(localStorage.getItem('fb-nick') || '') + '" />';
+        html += '<input class="fb__input" data-fb-rmail type="email" placeholder="邮箱（必填）" maxlength="80" required value="' + esc(localStorage.getItem('fb-mail') || '') + '" />';
+        html += '</div>';
+        html += '<textarea class="fb__textarea" data-fb-rcontent placeholder="写回复…" maxlength="500" required></textarea>';
+        html += '<div class="fb__form-actions"><p class="fb__msg" data-fb-rmsg></p><button class="wiki-btn wiki-btn--primary" type="submit">回复</button></div>';
+        html += '</form>';
+        html += '</div>';
+        html += '</article>';
+      }
+      if (!shown) {
+        html = '<p class="fb__empty">' + (posts.length ? '没有找到符合条件的建议。' : '还没有任何建议，来发第一条吧。') + '</p>';
+      }
+      listEl.innerHTML = html;
+    }
+
+    function load() {
+      return api('COMMENT_GET', { url: '/wiki/feedback', pageSize: 100 }).then(function (data) {
+        var flat = {};
+        (data.data || []).forEach(function walk(c) {
+          if (!c || !c.id) return;
+          flat[c.id] = c;
+          (c.replies || []).forEach(walk);
+        });
+        var all = Object.keys(flat).map(function (k) { return flat[k]; });
+        var roots = all.filter(function (c) { return !c.pid; }).sort(function (a, b) { return b.created - a.created; });
+        var childMap = {};
+        all.forEach(function (c) {
+          if (!c.pid) return;
+          if (!childMap[c.pid]) childMap[c.pid] = [];
+          childMap[c.pid].push(c);
+        });
+        posts = roots.map(function (c) {
+          var p = parsePost(c);
+          p.replies = (childMap[c.id] || []).sort(function (a, b) { return a.created - b.created; });
+          return p;
+        });
+        render();
+      }).catch(function (err) {
+        listEl.innerHTML = '<p class="fb__empty">加载失败：' + esc(err.message) + '（刷新页面重试）</p>';
+      });
+    }
+
+    root.__fbLoad = load;
+
+    root.addEventListener('click', function (e) {
+      var t = e.target;
+      if (!t || !t.closest) return;
+      var filterBtn = t.closest('[data-fb-filter]');
+      if (filterBtn) {
+        filter = filterBtn.getAttribute('data-fb-filter') || '';
+        Array.prototype.forEach.call(chipsEl.querySelectorAll('[data-fb-filter]'), function (b) {
+          b.classList.toggle('is-active', b === filterBtn);
+        });
+        render();
+        return;
+      }
+      if (t.closest('[data-fb-new]')) {
+        form.hidden = false;
+        root.querySelector('[data-fb-title]').focus();
+        return;
+      }
+      if (t.closest('[data-fb-cancel]')) { form.hidden = true; return; }
+      var toggle = t.closest('[data-fb-toggle]');
+      if (toggle) {
+        var article = toggle.closest('.fb-post');
+        var box = article && article.querySelector('[data-fb-replies]');
+        if (box) {
+          box.hidden = !box.hidden;
+          var f = box.querySelector('[data-fb-reply-form]');
+          if (!box.hidden && f) f.hidden = false;
+          toggle.textContent = (box.hidden ? '回复' : '收起回复') + ' ' + box.querySelectorAll('.fb-reply').length;
+        }
+      }
+    });
+
+    searchEl.addEventListener('input', function () {
+      keyword = searchEl.value.trim().toLowerCase();
+      render();
+    });
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      msgEl.textContent = '';
+      var tag = form.querySelector('[data-fb-tag]').value;
+      var nick = form.querySelector('[data-fb-nick]').value.trim();
+      var mail = form.querySelector('[data-fb-mail]').value.trim();
+      var title = form.querySelector('[data-fb-title]').value.trim();
+      var content = form.querySelector('[data-fb-content]').value.trim();
+      if (!nick || !title) { msgEl.textContent = '请填写昵称和标题。'; return; }
+      var comment = '<p>【' + esc(tag) + '】' + esc(title) + '</p>';
+      content.split(/\n+/).forEach(function (line) { if (line.trim()) comment += '<p>' + esc(line.trim()) + '</p>'; });
+      ensureToken().then(function () {
+        return api('COMMENT_SUBMIT', {
+          url: '/wiki/feedback', comment: comment, nick: nick, mail: mail, link: '', pid: '', rid: '',
+          ua: navigator.userAgent, accessToken: token,
+        });
+      }).then(function () {
+        try { localStorage.setItem('fb-nick', nick); localStorage.setItem('fb-mail', mail); } catch (err) {}
+        form.reset();
+        form.hidden = true;
+        return load();
+      }).catch(function (err) { msgEl.textContent = '发布失败：' + err.message; });
+    });
+
+    root.addEventListener('submit', function (e) {
+      var f = e.target.closest ? e.target.closest('[data-fb-reply-form]') : null;
+      if (!f) return;
+      e.preventDefault();
+      var rmsg = f.querySelector('[data-fb-rmsg]');
+      var article = f.closest('.fb-post');
+      var pid = article && article.getAttribute('data-post');
+      var nick = f.querySelector('[data-fb-rnick]').value.trim();
+      var mail = f.querySelector('[data-fb-rmail]').value.trim();
+      var text = f.querySelector('[data-fb-rcontent]').value.trim();
+      if (!nick || !text) { if (rmsg) rmsg.textContent = '请填写昵称和内容。'; return; }
+      ensureToken().then(function () {
+        return api('COMMENT_SUBMIT', {
+          url: '/wiki/feedback', comment: '<p>' + esc(text) + '</p>', nick: nick, mail: mail, link: '',
+          pid: pid, rid: pid, ua: navigator.userAgent, accessToken: token,
+        });
+      }).then(function () {
+        try { localStorage.setItem('fb-nick', nick); localStorage.setItem('fb-mail', mail); } catch (err) {}
+        return load();
+      }).catch(function (err) { if (rmsg) rmsg.textContent = '回复失败：' + err.message; });
+    });
+
+    function ensureToken() {
+      if (token) return Promise.resolve();
+      return load().then(function () { return token; });
+    }
+
+    load();
+  }
+
+  /* ---------- 管理设置弹窗（Twikoo 原生管理面板），只在 /wiki/feedback/ 页出现 ---------- */
+  var ADMIN_CDNS = [
+    '/vendor/twikoo.min.js',
+    'https://registry.npmmirror.com/twikoo/2.0.20/files/dist/twikoo.min.js',
+    'https://cdn.jsdelivr.net/npm/twikoo@2.0.20/dist/twikoo.min.js',
+    'https://s4.zstatic.net/npm/twikoo@2.0.20/dist/twikoo.min.js',
+  ];
+  var adminBound = false;
+  var adminReady = false;
+
+  function langCode() {
+    try {
+      var l = localStorage.getItem('tnt-lang') || 'zh';
+      return { zh: 'zh-CN', en: 'en-US', ja: 'ja-JP', ko: 'ko-KR' }[l] || 'zh-CN';
+    } catch (e) { return 'zh-CN'; }
+  }
+
+  function loadTwikoo(i) {
+    return new Promise(function (resolve, reject) {
+      if (window.twikoo) return resolve(window.twikoo);
+      if (i >= ADMIN_CDNS.length) return reject(new Error('twikoo load fail'));
+      var s = document.createElement('script');
+      s.src = ADMIN_CDNS[i];
+      s.async = true;
+      s.onload = function () {
+        window.twikoo ? resolve(window.twikoo) : loadTwikoo(i + 1).then(resolve, reject);
+      };
+      s.onerror = function () { loadTwikoo(i + 1).then(resolve, reject); };
+      document.head.appendChild(s);
+    });
+  }
+
+  function openAdmin() {
+    var modal = document.querySelector('[data-fb-admin-modal]');
+    var mount = document.querySelector('[data-fb-admin-mount]');
+    if (!modal || !mount) return;
+    modal.hidden = false;
+    if (adminReady) return;
+    adminReady = true;
+    loadTwikoo(0).then(function (twikoo) {
+      var el = document.createElement('div');
+      el.id = 'tnt-fb-admin';
+      mount.appendChild(el);
+      return twikoo.init({ envId: ENV, el: el, path: '/wiki/feedback', lang: langCode() });
+    }).then(function () {
+      // 等 Twikoo 加载完配置后，自动点开评论区齿轮（管理入口）
+      setTimeout(function () {
+        var acts = mount.querySelector('.tk-comments-actions');
+        if (!acts) return;
+        var icons = acts.querySelectorAll('.tk-icon');
+        if (icons.length) icons[icons.length - 1].click();
+      }, 1200);
+    }).catch(function () {
+      mount.innerHTML = '<p class="fb__empty">管理面板加载失败，请刷新页面重试。</p>';
+      adminReady = false;
+    });
+  }
+
+  function closeAdmin() {
+    var modal = document.querySelector('[data-fb-admin-modal]');
+    if (!modal) return;
+    modal.hidden = true;
+    document.querySelectorAll('[data-fb]').forEach(function (r) { if (r.__fbLoad) r.__fbLoad(); });
+  }
+
+  if (!window.__fbAdminBound) {
+    window.__fbAdminBound = true;
+    document.addEventListener('click', function (e) {
+      if (!e.target || !e.target.closest) return;
+      if (e.target.closest('[data-fb-admin-open]')) { openAdmin(); return; }
+      if (e.target.closest('[data-fb-admin-close]')) { closeAdmin(); }
+    });
+  }
+
+  function scan() {
+    document.querySelectorAll('[data-fb]').forEach(initBoard);
+  }
+
+  scan();
+  document.addEventListener('astro:page-load', scan);
+  window.__fbScan = scan;
+})();

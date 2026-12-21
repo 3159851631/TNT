@@ -1,0 +1,59 @@
+---
+interface Props {
+  compact?: boolean;
+  admin?: boolean;
+}
+const { compact = false, admin = false } = Astro.props;
+---
+
+<div class:list={['fb', compact && 'fb--compact']} data-fb data-compact={compact ? '1' : undefined} data-admin={admin ? '1' : undefined}>
+  <div class="fb__bar">
+    <button class="wiki-btn wiki-btn--primary fb__new" type="button" data-fb-new>＋ 发布一条建议</button>
+    <div class="fb__chips" data-fb-chips>
+      <button class="wiki-chip is-active" type="button" data-fb-filter="">全部</button>
+      <button class="wiki-chip" type="button" data-fb-filter="建议">建议</button>
+      <button class="wiki-chip" type="button" data-fb-filter="Bug">Bug</button>
+      <button class="wiki-chip" type="button" data-fb-filter="资料错误">资料错误</button>
+      <button class="wiki-chip" type="button" data-fb-filter="其他">其他</button>
+    </div>
+    <input class="wiki-filter__search fb__search" type="search" placeholder="搜索建议…" data-fb-search aria-label="搜索建议" />
+    {admin && <button class="fb-admin-btn" type="button" data-fb-admin-open title="管理设置">⚙ 管理</button>}
+  </div>
+
+  <form class="fb__form" data-fb-form hidden>
+    <div class="fb__form-row">
+      <select class="fb__select" data-fb-tag aria-label="分类">
+        <option value="建议">建议</option>
+        <option value="Bug">Bug</option>
+        <option value="资料错误">资料错误</option>
+        <option value="其他">其他</option>
+      </select>
+      <input class="fb__input" data-fb-nick placeholder="昵称（必填）" maxlength="32" required />
+      <input class="fb__input" data-fb-mail type="email" placeholder="邮箱（必填，不会公开）" maxlength="80" required />
+    </div>
+    <input class="fb__input fb__title" data-fb-title placeholder="一句话说清楚（必填，最多 50 字）" maxlength="50" required />
+    <textarea class="fb__textarea" data-fb-content placeholder="补充细节（选填，最多 500 字）" maxlength="500"></textarea>
+    <div class="fb__form-actions">
+      <button class="wiki-btn" type="button" data-fb-cancel>取消</button>
+      <button class="wiki-btn wiki-btn--primary" type="submit">发布</button>
+    </div>
+    <p class="fb__msg" data-fb-msg></p>
+  </form>
+
+  <div class="fb__list" data-fb-list>
+    <p class="fb__loading">加载中…</p>
+  </div>
+</div>
+
+{admin && (
+  <div class="fb-admin" data-fb-admin-modal hidden>
+    <div class="fb-admin__backdrop" data-fb-admin-close></div>
+    <div class="fb-admin__panel">
+      <header class="fb-admin__head">
+        <b>管理设置</b>
+        <button class="fb-admin__close" type="button" data-fb-admin-close aria-label="关闭">×</button>
+      </header>
+      <div class="fb-admin__body" data-fb-admin-mount></div>
+    </div>
+  </div>
+)}

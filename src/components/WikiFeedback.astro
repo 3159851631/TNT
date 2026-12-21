@@ -1,33 +1,95 @@
 ---
-// 「建议与反馈」右下角圆形悬浮按钮 —— 点击进入帖子式反馈页面
+// 「建议与反馈」右下角圆形悬浮按钮 + 侧边栏（内嵌帖子式反馈板）
+import FeedbackBoard from './FeedbackBoard.astro';
 ---
 
 <div class="wf" data-wf transition:persist data-i18n-skip>
-  <a class="wf__fab" href="/wiki/feedback/" data-wf-fab data-label="建议与反馈" aria-label="建议与反馈" title="建议与反馈">
+  <button class="wf__fab" type="button" data-wf-open data-label="建议与反馈" aria-label="建议与反馈" title="建议与反馈">
     <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
       <path d="M4 5.5h16v10.2H9.6L5.2 19v-3.3H4V5.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
       <circle cx="8.6" cy="10.6" r="1" fill="currentColor" />
       <circle cx="12" cy="10.6" r="1" fill="currentColor" />
       <circle cx="15.4" cy="10.6" r="1" fill="currentColor" />
     </svg>
-  </a>
+  </button>
+
+  <div class="wf__backdrop" data-wf-close></div>
+
+  <aside class="wf__panel" role="dialog" aria-modal="true" aria-labelledby="wf-title">
+    <header class="wf__head">
+      <div>
+        <p class="wf__kicker">FEEDBACK</p>
+        <h2 class="wf__title" id="wf-title" data-wf-title>建议与反馈</h2>
+      </div>
+      <div class="wf__head-actions">
+        <a class="wf__more" href="/wiki/feedback/" data-wf-more>全部帖子 ↗</a>
+        <button class="wf__close" type="button" data-wf-close aria-label="关闭">×</button>
+      </div>
+    </header>
+    <p class="wf__hint" data-wf-hint>发一条建议，或者回复其他玩家的建议。</p>
+    <div class="wf__body">
+      <FeedbackBoard compact />
+    </div>
+  </aside>
 </div>
 
 <script is:inline>
   (function () {
-    var fab = document.querySelector('[data-wf-fab]');
-    if (!fab) return;
-    var TEXT = { zh: '建议与反馈', en: 'Feedback', ja: 'ご意見・ご感想', ko: '의견 및 피드백' };
-    function apply() {
+    var root = document.querySelector('[data-wf]');
+    if (!root || root.dataset.wfBound) return;
+    root.dataset.wfBound = '1';
+
+    var fab = root.querySelector('[data-wf-open]');
+    var titleEl = root.querySelector('[data-wf-title]');
+    var hintEl = root.querySelector('[data-wf-hint]');
+    var moreEl = root.querySelector('[data-wf-more]');
+
+    var TEXT = {
+      zh: ['建议与反馈', '发一条建议，或者回复其他玩家的建议。', '全部帖子 ↗'],
+      en: ['Feedback', 'Post a suggestion or reply to other players\' suggestions.', 'All posts ↗'],
+      ja: ['ご意見・ご感想', '提案を投稿したり、他の人の提案に返信できます。', 'すべての投稿 ↗'],
+      ko: ['의견 및 피드백', '제안을 올리거나 다른 사람의 제안에 답글을 달아 보세요.', '전체 글 ↗'],
+    };
+
+    function curLang() {
       var l = 'zh';
       try { l = localStorage.getItem('tnt-lang') || 'zh'; } catch (e) {}
-      var t = TEXT[l] || TEXT.zh;
-      fab.setAttribute('data-label', t);
-      fab.setAttribute('aria-label', t);
-      fab.setAttribute('title', t);
+      return TEXT[l] ? l : 'zh';
     }
-    document.addEventListener('tnt:lang', apply);
-    document.addEventListener('astro:page-load', apply);
-    apply();
+
+    function applyText() {
+      var t = TEXT[curLang()];
+      if (titleEl) titleEl.textContent = t[0];
+      if (hintEl) hintEl.textContent = t[1];
+      if (moreEl) moreEl.textContent = t[2];
+      if (fab) {
+        fab.setAttribute('aria-label', t[0]);
+        fab.setAttribute('title', t[0]);
+        fab.setAttribute('data-label', t[0]);
+      }
+    }
+
+    function open() {
+      root.classList.add('is-open');
+      document.documentElement.classList.add('wf-open');
+    }
+    function close() {
+      root.classList.remove('is-open');
+      document.documentElement.classList.remove('wf-open');
+    }
+
+    root.addEventListener('click', function (e) {
+      if (!e.target || !e.target.closest) return;
+      if (e.target.closest('[data-wf-open]')) { open(); return; }
+      if (e.target.closest('[data-wf-close]')) { close(); }
+    });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && root.classList.contains('is-open')) close();
+    });
+
+    document.addEventListener('tnt:lang', applyText);
+    document.addEventListener('astro:page-load', applyText);
+    applyText();
   })();
 </script>

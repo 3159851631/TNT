@@ -1782,3 +1782,27 @@ body.wiki-body { overflow-x: hidden; }
 
 /* 圆形按钮现在是链接：去掉下划线 */
 .wf__fab { text-decoration: none; }
+
+
+/* ---- 反馈侧边栏：头部动作 + 紧凑看板 ---- */
+.wf__head-actions { display: flex; align-items: center; gap: 8px; }
+.wf__more {
+  display: inline-block;
+  font-size: 12px;
+  color: var(--w-gold, #c6a468);
+  text-decoration: none;
+  border: 1px solid rgba(198, 164, 104, 0.35);
+  padding: 4px 10px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+.wf__more:hover { border-color: rgba(198, 164, 104, 0.85); }
+.wf__panel .fb { margin: 0; }
+.wf__panel .fb__bar { margin-bottom: 12px; }
+
+.fb--compact .fb__chips { order: 3; width: 100%; }
+.fb--compact .fb__search { margin-left: 0; flex: 1 1 140px; min-width: 0; }
+.fb--compact .fb__title { max-width: 100%; }
+.fb--compact .fb__textarea { min-height: 130px; }
+.fb--compact .fb-post { padding: 12px 14px; }
+.fb--compact .fb-post__title { font-size: 15px; }
