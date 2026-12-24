@@ -88,8 +88,45 @@ import FeedbackBoard from './FeedbackBoard.astro';
       if (e.key === 'Escape' && root.classList.contains('is-open')) close();
     });
 
+    // 2026-12-24：支持从游戏主菜单的「建议与反馈」按钮直接打开右下角侧边栏并展开投稿表单。
+    // 支持链接：/wiki/feedback/#feedback 、#fb 、?fb=1 、?feedback=1
+    function wantsFeedbackOpen() {
+      try {
+        var h = (location.hash || '').toLowerCase();
+        if (h === '#feedback' || h === '#fb' || h === '#feedback-panel') return true;
+        var p = new URLSearchParams(location.search);
+        var v = (p.get('fb') || p.get('feedback') || '').toLowerCase();
+        return v === '1' || v === 'open' || v === 'post';
+      } catch (e) { return false; }
+    }
+
+    var autoOpened = false;
+    function openFromUrl() {
+      if (autoOpened || !wantsFeedbackOpen()) return;
+      autoOpened = true;
+      open();
+      var tries = 0;
+      function openForm() {
+        if (!root.classList.contains('is-open')) return;
+        var btn = root.querySelector('[data-fb-new]');
+        var form = root.querySelector('[data-fb-form]');
+        if (btn && form && root.dataset.bound === '1') {
+          if (form.hidden) btn.click();
+          var title = root.querySelector('[data-fb-title]');
+          if (title) { try { title.focus(); } catch (e) {} }
+          return;
+        }
+        if (tries++ < 40) setTimeout(openForm, 80);
+      }
+      openForm();
+    }
+
     document.addEventListener('tnt:lang', applyText);
-    document.addEventListener('astro:page-load', applyText);
+    document.addEventListener('astro:page-load', function () { applyText(); openFromUrl(); });
     applyText();
+    openFromUrl();
+    setTimeout(openFromUrl, 120);
+    setTimeout(openFromUrl, 450);
+    window.addEventListener('hashchange', openFromUrl);
   })();
 </script>
