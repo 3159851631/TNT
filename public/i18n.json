@@ -13703,5 +13703,15 @@
 "en": "Download Demo v0.1.3 · Windows · 522 MB",
 "ja": "Demo v0.1.3 をダウンロード · Windows · 522 MB",
 "ko": "Demo v0.1.3 다운로드 · Windows · 522 MB"
+},
+"下载 Demo": {
+"en": "Download Demo",
+"ja": "デモをダウンロード",
+"ko": "데모 다운로드"
+},
+"下载 Windows 版 Demo v0.1.3（522 MB）": {
+"en": "Download Windows Demo v0.1.3 (522 MB)",
+"ja": "Windows 版 Demo v0.1.3 をダウンロード（522 MB）",
+"ko": "Windows용 Demo v0.1.3 다운로드 (522 MB)"
 }
 }
