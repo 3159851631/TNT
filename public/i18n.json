@@ -13713,5 +13713,20 @@
 "en": "Download Windows Demo v0.1.3 (522 MB)",
 "ja": "Windows 版 Demo v0.1.3 をダウンロード（522 MB）",
 "ko": "Windows용 Demo v0.1.3 다운로드 (522 MB)"
+},
+"下载测试版": {
+"en": "Download Beta",
+"ja": "テスト版をダウンロード",
+"ko": "테스트 버전 다운로드"
+},
+"下载测试版 v0.1.3 · Windows · 522 MB": {
+"en": "Download Beta v0.1.3 · Windows · 522 MB",
+"ja": "テスト版 v0.1.3 をダウンロード · Windows · 522 MB",
+"ko": "테스트 버전 v0.1.3 다운로드 · Windows · 522 MB"
+},
+"下载 Windows 版测试版 v0.1.3（522 MB）": {
+"en": "Download Windows Beta v0.1.3 (522 MB)",
+"ja": "Windows 版テスト版 v0.1.3 をダウンロード（522 MB）",
+"ko": "Windows용 테스트 버전 v0.1.3 다운로드 (522 MB)"
 }
 }
