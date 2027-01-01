@@ -57,12 +57,24 @@
     return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
   }
 
-  function avatar(nick) {
+  function letterAvatar(nick) {
     var n = (nick || '?').trim() || '?';
     var ch = n[0].toUpperCase();
     var h = 0;
     for (var i = 0; i < n.length; i++) h = (h * 31 + n.charCodeAt(i)) % 360;
     return '<span class="fb-avatar" style="background:hsl(' + h + ',35%,30%)">' + esc(ch) + '</span>';
+  }
+
+  // 和 Twikoo 官方界面一致：avatar 字段有值直接用；否则用邮箱哈希去 WeAvatar 取头像
+  // （注册过头像邮箱的玩家会显示自己的头像，没注册的由 WeAvatar 按昵称生成）
+  function avatar(c) {
+    var n = (c && c.nick || '?').trim() || '?';
+    var url = (c && c.avatar) || '';
+    if (!url && c && c.mailMd5) {
+      url = 'https://weavatar.com/avatar/' + encodeURIComponent(c.mailMd5) + '?d=initials&name=' + encodeURIComponent(n);
+    }
+    if (!url) return letterAvatar(n);
+    return '<img class="fb-avatar fb-avatar--img" src="' + esc(url) + '" alt="" loading="lazy" referrerpolicy="no-referrer" data-fb-avatar data-fb-nick="' + esc(n) + '" />';
   }
 
   function initBoard(root) {
@@ -74,6 +86,16 @@
     var msgEl = root.querySelector('[data-fb-msg]');
     var searchEl = root.querySelector('[data-fb-search]');
     var chipsEl = root.querySelector('[data-fb-chips]');
+
+    // 头像图片加载失败（服务不可用/超时）时，自动回退成昵称首字母头像
+    listEl.addEventListener('error', function (e) {
+      var img = e.target;
+      if (!img || img.tagName !== 'IMG' || !img.hasAttribute('data-fb-avatar')) return;
+      if (!img.parentNode) return;
+      var holder = document.createElement('span');
+      holder.innerHTML = letterAvatar(img.getAttribute('data-fb-nick'));
+      if (holder.firstChild) img.parentNode.replaceChild(holder.firstChild, img);
+    }, true);
 
     var posts = [];
     var filter = '';
@@ -108,7 +130,7 @@
       if (first) holder.removeChild(first);
       var bodyHtml = holder.innerHTML.trim();
       var bodyText = (holder.textContent || '').trim();
-      return { id: c.id, nick: c.nick, created: c.created, tag: tag, title: titleText, bodyHtml: bodyHtml, bodyText: bodyText, isOwner: !!c.isOwner };
+      return { id: c.id, nick: c.nick, avatar: c.avatar || '', mailMd5: c.mailMd5 || '', created: c.created, tag: tag, title: titleText, bodyHtml: bodyHtml, bodyText: bodyText, isOwner: !!c.isOwner };
     }
 
     function render() {
@@ -127,7 +149,7 @@
         html += '<span class="fb-tag fb-tag--' + (p.tag === 'Bug' ? 'bug' : p.tag === '资料错误' ? 'data' : p.tag === '建议' ? 'idea' : 'other') + '">' + esc(p.tag) + '</span>';
         html += '<h3 class="fb-post__title">' + esc(p.title) + '</h3>';
         html += '</header>';
-        html += '<div class="fb-post__meta">' + avatar(p.nick) + '<b>' + esc(p.nick) + '</b><span>·</span><time>' + when(p.created) + '</time></div>';
+        html += '<div class="fb-post__meta">' + avatar(p) + '<b>' + esc(p.nick) + '</b><span>·</span><time>' + when(p.created) + '</time></div>';
         if (p.bodyHtml) html += '<div class="fb-post__body wiki-prose">' + p.bodyHtml + '</div>';
         html += '<div class="fb-post__foot">';
         html += '<button class="fb-link" type="button" data-fb-toggle>' + (p.replies.length ? '收起回复' : '回复') + ' <span class="fb-count">' + p.replies.length + '</span></button>';
@@ -139,7 +161,7 @@
           for (var k = 0; k < p.replies.length; k++) {
             var r = p.replies[k];
             var rdel = r.isOwner ? '<button class="fb-link fb-del" type="button" data-fb-del data-id="' + esc(r.id) + '">删除</button>' : '';
-            html += '<li class="fb-reply">' + avatar(r.nick) + '<div><div class="fb-reply__meta"><b>' + esc(r.nick) + '</b><time>' + when(r.created) + '</time>' + rdel + '</div><div class="fb-reply__body">' + (r.comment || '') + '</div></div></li>';
+            html += '<li class="fb-reply">' + avatar(r) + '<div><div class="fb-reply__meta"><b>' + esc(r.nick) + '</b><time>' + when(r.created) + '</time>' + rdel + '</div><div class="fb-reply__body">' + (r.comment || '') + '</div></div></li>';
           }
           html += '</ul>';
         }

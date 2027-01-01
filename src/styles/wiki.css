@@ -1868,3 +1868,16 @@ body.wiki-body { overflow-x: hidden; }
 .fb-reply__meta .fb-del { margin-left: 8px; font-size: 11px; }
 .fb__form button[type="submit"]:disabled,
 .fb-reply-form button[type="submit"]:disabled { opacity: 0.55; cursor: not-allowed; }
+
+
+/* ---- 反馈板：真实头像图片（WeAvatar），加载失败自动回退字母头像 ---- */
+.fb-avatar--img {
+  display: block;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: rgba(198, 164, 104, 0.16);
+  border: 1px solid rgba(198, 164, 104, 0.28);
+  flex: none;
+}
