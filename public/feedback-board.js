@@ -130,9 +130,36 @@
     }
 
     function load() {
-      return api('COMMENT_GET', { url: '/wiki/feedback', pageSize: 100 }).then(function (data) {
+      // Twikoo 2.0 的 COMMENT_GET 每次只返回一页（默认 8 条），more=true 时要用
+      // before = 已加载评论里最小的 created 时间戳 继续翻页，直到 more=false。
+      var collected = [];
+      var seen = {};
+      var pages = 0;
+
+      function fetchPage(before) {
+        pages++;
+        if (pages > 80) return Promise.resolve(collected);
+        var payload = { url: '/wiki/feedback' };
+        if (before) payload.before = before;
+        return api('COMMENT_GET', payload).then(function (data) {
+          (data.data || []).forEach(function (c) {
+            if (c && c.id && !seen[c.id]) { seen[c.id] = 1; collected.push(c); }
+          });
+          if (data.more) {
+            var min = Infinity;
+            for (var i = 0; i < collected.length; i++) {
+              var c = collected[i];
+              if (!c.top && typeof c.created === 'number' && c.created < min) min = c.created;
+            }
+            if (min !== Infinity) return fetchPage(min);
+          }
+          return collected;
+        });
+      }
+
+      return fetchPage().then(function (list) {
         var flat = {};
-        (data.data || []).forEach(function walk(c) {
+        list.forEach(function walk(c) {
           if (!c || !c.id) return;
           flat[c.id] = c;
           (c.replies || []).forEach(walk);
