@@ -3,6 +3,13 @@
 (function () {
   var ENV = 'https://twikoo-netlify-a6zl.netlify.app/.netlify/functions/twikoo';
   var TAGS = ['建议', 'Bug', '资料错误', '其他'];
+  // 开发自测时误发、且当时没有保存 accessToken 而无法自助删除的 3 条测试帖。
+  // 这里只从看板显示中隐藏，数据库里的评论没有删除；等管理员登录后再真正删除。
+  var HIDDEN_TEST_IDS = {
+    '776afc02e6be4fc79b3db263363c21ee': 1,
+    'b28ed600caae46c68124e6190014bd32': 1,
+    '1f7f3e059a884c50bad4b0ec08bbf638': 1,
+  };
   var token = '';
   // 和 Twikoo 官方前端用同一个 storage key，刷新后仍记得「我是谁」
   try { token = localStorage.getItem('twikoo-access-token') || ''; } catch (e) {}
@@ -189,7 +196,7 @@
           (c.replies || []).forEach(walk);
         });
         var all = Object.keys(flat).map(function (k) { return flat[k]; });
-        var roots = all.filter(function (c) { return !c.pid; }).sort(function (a, b) { return b.created - a.created; });
+        var roots = all.filter(function (c) { return !c.pid && !HIDDEN_TEST_IDS[c.id]; }).sort(function (a, b) { return b.created - a.created; });
         var childMap = {};
         all.forEach(function (c) {
           if (!c.pid) return;
