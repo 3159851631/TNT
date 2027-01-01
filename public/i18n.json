@@ -13728,5 +13728,70 @@
 "en": "Download Windows Beta v0.1.3 (522 MB)",
 "ja": "Windows 版テスト版 v0.1.3 をダウンロード（522 MB）",
 "ko": "Windows용 테스트 버전 v0.1.3 다운로드 (522 MB)"
+},
+"查看历代版本": {
+"en": "View version history",
+"ja": "過去のバージョンを見る",
+"ko": "이전 버전 보기"
+},
+"历代版本": {
+"en": "Version history",
+"ja": "過去のバージョン",
+"ko": "이전 버전"
+},
+"测试版更新记录 · 从早期版本到最新版本": {
+"en": "Beta update log · from the earliest to the latest version",
+"ja": "テスト版更新履歴 · 初期版から最新版まで",
+"ko": "테스트 버전 업데이트 기록 · 초기 버전부터 최신 버전까지"
+},
+"当前最新": {
+"en": "Latest",
+"ja": "最新",
+"ko": "최신"
+},
+"旧版本不再提供下载": {
+"en": "Old versions are no longer available for download",
+"ja": "旧バージョンのダウンロードは終了しました",
+"ko": "이전 버전은 더 이상 다운로드할 수 없습니다"
+},
+"下载此版本": {
+"en": "Download this version",
+"ja": "このバージョンをダウンロード",
+"ko": "이 버전 다운로드"
+},
+"更新说明待补充": {
+"en": "Update notes coming soon",
+"ja": "更新内容は後日追記",
+"ko": "업데이트 내용 추후 추가"
+},
+"只保留最新版本的下载，旧版本仅保留更新记录。": {
+"en": "Only the latest version is available for download; older versions keep their update notes only.",
+"ja": "最新版のみダウンロード可能です。旧バージョンは更新履歴のみ残しています。",
+"ko": "최신 버전만 다운로드할 수 있으며, 이전 버전은 업데이트 기록만 남습니다."
+},
+"版本更新": {
+"en": "Version update",
+"ja": "バージョン更新",
+"ko": "버전 업데이트"
+},
+"版本更新提醒": {
+"en": "Version update notice",
+"ja": "バージョン更新のお知らせ",
+"ko": "버전 업데이트 알림"
+},
+"查看更新详情": {
+"en": "View update details",
+"ja": "更新内容を見る",
+"ko": "업데이트 상세 보기"
+},
+"早期测试版": {
+"en": "Early beta",
+"ja": "初期テスト版",
+"ko": "초기 테스트 버전"
+},
+"测试版发布": {
+"en": "Beta release",
+"ja": "テスト版リリース",
+"ko": "테스트 버전 출시"
 }
 }

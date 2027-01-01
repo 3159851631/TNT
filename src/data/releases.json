@@ -1,0 +1,24 @@
+{
+  "releases": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-25",
+      "size": "724 MB",
+      "file": "",
+      "title": "早期测试版",
+      "summary": "",
+      "changes": [],
+      "notify": false
+    },
+    {
+      "version": "0.1.3",
+      "date": "2026-12-31",
+      "size": "522 MB",
+      "file": "MONSTER-GIRL-SYNTHESIS-PARK_v0.1.3_Windows.zip",
+      "title": "测试版发布",
+      "summary": "",
+      "changes": [],
+      "notify": false
+    }
+  ]
+}

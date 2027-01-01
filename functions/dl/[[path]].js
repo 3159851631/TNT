@@ -5,10 +5,9 @@
  * 这样国内能打开 wiki 的玩家也能下载（不必依赖被墙的 r2.dev）。
  *
  * 需要 Pages 项目里绑定一个 R2 bucket binding：R2_BUCKET → tnt-downloads
+ * 路径规则：/dl/<R2 对象的文件名>；文件名只能是字母、数字、点、下划线、连字符，
+ * 且必须以 .zip 结尾。以后发新版本只要把新 zip 上传到桶根目录即可。
  */
-
-const FILE_KEY = 'MONSTER-GIRL-SYNTHESIS-PARK_v0.1.3_Windows.zip';
-const FILE_NAME = 'MONSTER-GIRL-SYNTHESIS-PARK_v0.1.3_Windows.zip';
 
 function notFound() {
   return new Response('Not Found', { status: 404, headers: { 'content-type': 'text/plain; charset=utf-8' } });
@@ -21,11 +20,24 @@ function missingBinding() {
   );
 }
 
-function baseHeaders(obj) {
+function keyFromRequest(request) {
+  try {
+    const url = new URL(request.url);
+    let raw = url.pathname.slice('/dl/'.length);
+    raw = decodeURIComponent(raw);
+    if (!raw || raw.includes('/') || raw.includes('\\') || raw.includes('..')) return '';
+    if (!/^[A-Za-z0-9._-]+\.zip$/.test(raw)) return '';
+    return raw;
+  } catch (err) {
+    return '';
+  }
+}
+
+function baseHeaders(obj, fileName) {
   const headers = new Headers();
   if (obj && typeof obj.writeHttpMetadata === 'function') obj.writeHttpMetadata(headers);
   headers.set('content-type', 'application/zip');
-  headers.set('content-disposition', `attachment; filename="${FILE_NAME}"`);
+  headers.set('content-disposition', `attachment; filename="${fileName}"`);
   headers.set('accept-ranges', 'bytes');
   if (obj && obj.httpEtag) headers.set('etag', obj.httpEtag);
   // 版本号固定在文件名里，内容不会变 → 可以长期缓存
@@ -43,20 +55,23 @@ export async function onRequest(context) {
   const bucket = env.R2_BUCKET;
   if (!bucket) return missingBinding();
 
+  const fileKey = keyFromRequest(request);
+  if (!fileKey) return notFound();
+
   try {
     if (request.method === 'HEAD') {
-      const obj = await bucket.head(FILE_KEY);
+      const obj = await bucket.head(fileKey);
       if (!obj) return notFound();
-      const headers = baseHeaders(obj);
+      const headers = baseHeaders(obj, fileKey);
       headers.set('content-length', String(obj.size));
       return new Response(null, { status: 200, headers });
     }
 
     const hasRange = Boolean(request.headers.get('range'));
-    const obj = await bucket.get(FILE_KEY, hasRange ? { range: request.headers } : undefined);
+    const obj = await bucket.get(fileKey, hasRange ? { range: request.headers } : undefined);
     if (!obj) return notFound();
 
-    const headers = baseHeaders(obj);
+    const headers = baseHeaders(obj, fileKey);
 
     // 条件请求：If-None-Match 命中 → 304
     const inm = request.headers.get('if-none-match');

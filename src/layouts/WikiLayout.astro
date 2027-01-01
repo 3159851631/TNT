@@ -1,5 +1,6 @@
 ---
 import meta from '../data/wiki/meta.json';
+import releasesData from '../data/releases.json';
 import LegalFooter from '../components/LegalFooter.astro';
 import WikiFeedback from '../components/WikiFeedback.astro';
 import { ClientRouter } from 'astro:transitions';
@@ -28,6 +29,19 @@ const ogImage = new URL('/og-default.jpg', siteBase);
 const wikiHome = new URL('/wiki/', siteBase).href;
 const searchUrl = new URL('/wiki/search/', siteBase).href;
 const gameUrl = new URL('/projects/monster-girl-synthesis/', siteBase).href;
+// 版本数据的最后一条就是「最新版本」：下载按钮、历代版本弹窗和新版本提醒都读这里
+const releases = (releasesData.releases || []) as Array<any>;
+const latestIndex = releases.length - 1;
+const latestRelease = latestIndex >= 0 ? releases[latestIndex] : null;
+if (!latestRelease || !latestRelease.file) {
+  throw new Error('src/data/releases.json 缺少最新版本，或最新版本没有填写 file 文件名');
+}
+const toastHighlights: string[] = [];
+for (const group of latestRelease.changes || []) {
+  for (const item of group.items || []) {
+    if (toastHighlights.length < 2) toastHighlights.push(item);
+  }
+}
 const websiteLd = {
   '@context': 'https://schema.org',
   '@type': 'WebSite',
@@ -245,26 +259,132 @@ const gameLd = {
       </button>
     </div>
 
-    <a
-      class="wiki-dl"
-      href="/dl/MONSTER-GIRL-SYNTHESIS-PARK_v0.1.3_Windows.zip"
-      title="下载 Windows 版测试版 v0.1.3（522 MB）"
-      download
-    >
-      <span class="wiki-dl__icon" aria-hidden="true">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
-          <path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 19h16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+    <div class="wiki-dlbar">
+      <button
+        class="wiki-verbtn"
+        type="button"
+        data-versions-open
+        aria-haspopup="dialog"
+        aria-controls="wiki-versions"
+        aria-label="查看历代版本"
+        title="查看历代版本"
+      >
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M3.5 12a8.5 8.5 0 1 0 2.6-6.1M3.5 4v4.5H8M12 7.5v5l3 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
         </svg>
-      </span>
-      <span class="wiki-dl__text">
-        <strong>下载测试版</strong>
-        <small>Windows · 522 MB</small>
-      </span>
-    </a>
+        <span>查看历代版本</span>
+      </button>
+      <a
+        class="wiki-dl"
+        href={`/dl/${encodeURIComponent(latestRelease.file)}`}
+        title={`下载 Windows 版测试版 v${latestRelease.version}（${latestRelease.size}）`}
+        download
+      >
+        <span class="wiki-dl__icon" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+            <path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 19h16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <span class="wiki-dl__vbadge">v{latestRelease.version}</span>
+        </span>
+        <span class="wiki-dl__text">
+          <strong>下载测试版</strong>
+          <small>Windows · v{latestRelease.version} · {latestRelease.size}</small>
+        </span>
+      </a>
+    </div>
+
+    {latestRelease.notify === true && (
+      <div
+        class="wiki-update"
+        data-release-toast
+        data-release-version={latestRelease.version}
+        role="region"
+        aria-label="版本更新提醒"
+        hidden
+      >
+        <button class="wiki-update__close" type="button" data-release-toast-close aria-label="关闭">×</button>
+        <button class="wiki-update__body" type="button" data-versions-open data-release-goto="latest">
+          <span class="wiki-update__kicker">版本更新</span>
+          <strong class="wiki-update__title" id="wiki-update-title">v{latestRelease.version}</strong>
+          <span class="wiki-update__date">{latestRelease.date}</span>
+          {latestRelease.title && <span class="wiki-update__name">{latestRelease.title}</span>}
+          {toastHighlights.length > 0 ? (
+            <span class="wiki-update__list">
+              {toastHighlights.map((item) => <span class="wiki-update__item">· {item}</span>)}
+            </span>
+          ) : latestRelease.summary ? (
+            <span class="wiki-update__desc">{latestRelease.summary}</span>
+          ) : null}
+          <span class="wiki-update__more">查看更新详情 <span aria-hidden="true">→</span></span>
+        </button>
+      </div>
+    )}
+
+    <div
+      class="wiki-versions"
+      id="wiki-versions"
+      data-versions-modal
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="wiki-versions-title"
+      hidden
+    >
+      <div class="wiki-versions__backdrop" data-versions-close></div>
+      <div class="wiki-versions__panel" role="document">
+        <header class="wiki-versions__head">
+          <div class="wiki-versions__headtext">
+            <p class="wiki-versions__kicker">TEST BUILDS</p>
+            <h2 class="wiki-versions__title" id="wiki-versions-title">历代版本</h2>
+            <p class="wiki-versions__intro">测试版更新记录 · 从早期版本到最新版本</p>
+          </div>
+          <button class="wiki-versions__close" type="button" data-versions-close aria-label="关闭">×</button>
+        </header>
+        <ol class="wiki-versions__list" data-versions-list>
+          {releases.map((r, i) => (
+            <li
+              class:list={['wiki-version', { 'is-latest': i === latestIndex }]}
+              data-release={r.version}
+              data-release-latest={i === latestIndex ? '' : undefined}
+            >
+              <div class="wiki-version__head">
+                <span class="wiki-version__ver">v{r.version}</span>
+                {i === latestIndex && <span class="wiki-version__badge">当前最新</span>}
+                <time class="wiki-version__date" datetime={r.date}>{r.date}</time>
+              </div>
+              {r.title && <h3 class="wiki-version__title">{r.title}</h3>}
+              {r.summary && <p class="wiki-version__summary">{r.summary}</p>}
+              {Array.isArray(r.changes) && r.changes.length > 0 ? (
+                <div class="wiki-version__groups">
+                  {r.changes.map((group) => (
+                    <div class="wiki-version__group">
+                      {group.label && <span class="wiki-version__glabel">{group.label}</span>}
+                      <ul>
+                        {(group.items || []).map((item) => <li>{item}</li>)}
+                      </ul>
+                    </div>
+                  ))}
+                </div>
+              ) : (
+                <p class="wiki-version__pending">更新说明待补充</p>
+              )}
+              <div class="wiki-version__foot">
+                {i === latestIndex ? (
+                  <a class="wiki-version__dl" href={`/dl/${encodeURIComponent(r.file)}`} download>下载此版本</a>
+                ) : (
+                  <span class="wiki-version__old">旧版本不再提供下载</span>
+                )}
+              </div>
+            </li>
+          ))}
+        </ol>
+        <p class="wiki-versions__note">只保留最新版本的下载，旧版本仅保留更新记录。</p>
+      </div>
+    </div>
 
     <WikiFeedback />
 
     <script src="/feedback-board.js" defer></script>
+    <script src="/releases.js" defer></script>
   <script src="/wiki-music.js" defer></script>
   <script src="/wiki.js" defer></script>
   <script src="/cursor-light.js" defer></script>

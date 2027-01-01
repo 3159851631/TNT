@@ -1,8 +1,11 @@
 ---
 import Base from '../../layouts/Base.astro';
 import projectsData from '../../data/projects.json';
+import releasesData from '../../data/releases.json';
 
 const sorted = [...projectsData.projects].sort((a, b) => a.order - b.order);
+const releaseList = (releasesData.releases || []) as Array<any>;
+const latestRelease = releaseList.length ? releaseList[releaseList.length - 1] : null;
 
 export function getStaticPaths() {
   const allProjects = [...projectsData.projects].sort((a, b) => a.order - b.order);
@@ -21,7 +24,19 @@ const gallery = (project.gallery || []).filter((src) => src !== project.cover);
 const paragraphs = (project.body || []).map((paragraph: string | { paragraph?: string }) =>
   typeof paragraph === 'string' ? paragraph : paragraph.paragraph || ''
 );
-const links = (project.links || []).filter((link: { url?: string }) => link && link.url);
+const links = (project.links || [])
+  .filter((link: { url?: string }) => link && link.url)
+  .map((link: { label: string; url: string }) => {
+    // 项目页里的下载测试版链接也统一跟 releases.json 的最新版本走，避免以后版本号写死在两个地方
+    if (project.slug === 'monster-girl-synthesis' && latestRelease?.file && link.url.startsWith('/dl/')) {
+      return {
+        ...link,
+        label: `下载测试版 v${latestRelease.version} · Windows · ${latestRelease.size}`,
+        url: `/dl/${encodeURIComponent(latestRelease.file)}`,
+      };
+    }
+    return link;
+  });
 ---
 
 <Base title={project.title} description={project.summary} image={project.cover}>
