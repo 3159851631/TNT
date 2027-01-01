@@ -31,6 +31,7 @@ const { compact = false, admin = false } = Astro.props;
       <input class="fb__input" data-fb-nick placeholder="昵称（必填）" maxlength="32" required />
       <input class="fb__input" data-fb-mail type="email" placeholder="邮箱（必填，不会公开）" maxlength="80" required />
     </div>
+    <p class="fb__remember" data-fb-remember hidden>已记住你的昵称和邮箱，下次自动填好 · <button type="button" class="fb__forget" data-fb-forget>换一个</button></p>
     <input class="fb__input fb__title" data-fb-title placeholder="一句话说清楚（必填，最多 50 字）" maxlength="50" required />
     <textarea class="fb__textarea" data-fb-content placeholder="补充细节（选填，最多 500 字）" maxlength="500"></textarea>
     <div class="fb__form-actions">

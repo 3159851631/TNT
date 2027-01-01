@@ -1846,3 +1846,17 @@ body.wiki-body { overflow-x: hidden; }
   .wiki-dl__text small { display: none; }
   .wiki-dl__icon { width: 26px; height: 26px; }
 }
+
+
+/* ---- 反馈表单：已记住昵称/邮箱提示 ---- */
+.fb__remember { margin: 0; font-size: 12px; color: var(--w-muted, #8b8574); }
+.fb__remember[hidden] { display: none; }
+.fb__forget {
+  background: none;
+  border: 0;
+  padding: 0;
+  color: var(--w-gold, #c6a468);
+  cursor: pointer;
+  font-size: 12px;
+  text-decoration: underline;
+}

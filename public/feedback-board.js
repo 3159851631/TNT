@@ -65,6 +65,21 @@
     var filter = '';
     var keyword = '';
 
+    // 记住上次填过的昵称/邮箱（localStorage，按浏览器保存）
+    function savedNick() { try { return localStorage.getItem('fb-nick') || ''; } catch (e) { return ''; } }
+    function savedMail() { try { return localStorage.getItem('fb-mail') || ''; } catch (e) { return ''; } }
+
+    function prefillIdentity() {
+      var n = savedNick();
+      var m = savedMail();
+      var ni = form.querySelector('[data-fb-nick]');
+      var mi = form.querySelector('[data-fb-mail]');
+      if (ni && !ni.value && n) ni.value = n;
+      if (mi && !mi.value && m) mi.value = m;
+      var rem = form.querySelector('[data-fb-remember]');
+      if (rem) rem.hidden = !(n || m);
+    }
+
     function parsePost(c) {
       var holder = document.createElement('div');
       holder.innerHTML = c.comment || '';
@@ -198,11 +213,24 @@
         return;
       }
       if (t.closest('[data-fb-new]')) {
+        prefillIdentity();
         form.hidden = false;
         root.querySelector('[data-fb-title]').focus();
         return;
       }
       if (t.closest('[data-fb-cancel]')) { form.hidden = true; return; }
+      if (t.closest('[data-fb-forget]')) {
+        try { localStorage.removeItem('fb-nick'); localStorage.removeItem('fb-mail'); } catch (err) {}
+        var fni = form.querySelector('[data-fb-nick]');
+        var fmi = form.querySelector('[data-fb-mail]');
+        if (fni && fni.value === savedNick()) fni.value = '';
+        if (fmi && fmi.value === savedMail()) fmi.value = '';
+        if (fni) { fni.value = ''; fni.focus(); }
+        if (fmi) fmi.value = '';
+        var frem = form.querySelector('[data-fb-remember]');
+        if (frem) frem.hidden = true;
+        return;
+      }
       var toggle = t.closest('[data-fb-toggle]');
       if (toggle) {
         var article = toggle.closest('.fb-post');
@@ -240,6 +268,7 @@
       }).then(function () {
         try { localStorage.setItem('fb-nick', nick); localStorage.setItem('fb-mail', mail); } catch (err) {}
         form.reset();
+        prefillIdentity();
         form.hidden = true;
         return load();
       }).catch(function (err) { msgEl.textContent = '发布失败：' + err.message; });
@@ -272,6 +301,7 @@
       return load().then(function () { return token; });
     }
 
+    prefillIdentity();
     load();
   }
 
