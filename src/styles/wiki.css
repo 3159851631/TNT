@@ -1860,3 +1860,11 @@ body.wiki-body { overflow-x: hidden; }
   font-size: 12px;
   text-decoration: underline;
 }
+
+
+/* ---- 评论自删按钮 + 提交中禁用状态 ---- */
+.fb-del { color: var(--w-rose, #c98a86); margin-left: 12px; }
+.fb-del:disabled { opacity: 0.5; cursor: default; }
+.fb-reply__meta .fb-del { margin-left: 8px; font-size: 11px; }
+.fb__form button[type="submit"]:disabled,
+.fb-reply-form button[type="submit"]:disabled { opacity: 0.55; cursor: not-allowed; }

@@ -4,6 +4,8 @@
   var ENV = 'https://twikoo-netlify-a6zl.netlify.app/.netlify/functions/twikoo';
   var TAGS = ['建议', 'Bug', '资料错误', '其他'];
   var token = '';
+  // 和 Twikoo 官方前端用同一个 storage key，刷新后仍记得「我是谁」
+  try { token = localStorage.getItem('twikoo-access-token') || ''; } catch (e) {}
 
   function esc(s) {
     return String(s || '').replace(/[&<>"']/g, function (c) {
@@ -13,18 +15,23 @@
 
   function api(event, payload) {
     var body = Object.assign({ event: event }, payload || {});
+    if (token && body.accessToken === undefined) body.accessToken = token;
     var attempt = function (left) {
       return fetch(ENV, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(body),
       }).then(function (r) { return r.json(); }).then(function (data) {
-        if (data && data.accessToken) token = data.accessToken;
+        if (data && data.accessToken) {
+          token = data.accessToken;
+          try { localStorage.setItem('twikoo-access-token', token); } catch (e) {}
+        }
         if (!data || data.code !== 0) throw new Error((data && data.message) || '请求失败');
         return data;
       }).catch(function (err) {
-        // 网络抖动（TypeError）时重试，最多 3 次
-        if (err && err.name === 'TypeError' && left > 0) {
+        // 读操作网络抖动（TypeError）时重试，最多 3 次；写操作（COMMENT_SUBMIT / DELETE）
+        // 不自动重试——服务器可能已经处理成功、只是响应丢了，重试会造成重复评论
+        if (err && err.name === 'TypeError' && left > 0 && event === 'COMMENT_GET') {
           return new Promise(function (res) { setTimeout(res, 900); }).then(function () { return attempt(left - 1); });
         }
         throw err;
@@ -94,7 +101,7 @@
       if (first) holder.removeChild(first);
       var bodyHtml = holder.innerHTML.trim();
       var bodyText = (holder.textContent || '').trim();
-      return { id: c.id, nick: c.nick, created: c.created, tag: tag, title: titleText, bodyHtml: bodyHtml, bodyText: bodyText };
+      return { id: c.id, nick: c.nick, created: c.created, tag: tag, title: titleText, bodyHtml: bodyHtml, bodyText: bodyText, isOwner: !!c.isOwner };
     }
 
     function render() {
@@ -117,13 +124,15 @@
         if (p.bodyHtml) html += '<div class="fb-post__body wiki-prose">' + p.bodyHtml + '</div>';
         html += '<div class="fb-post__foot">';
         html += '<button class="fb-link" type="button" data-fb-toggle>' + (p.replies.length ? '收起回复' : '回复') + ' <span class="fb-count">' + p.replies.length + '</span></button>';
+        if (p.isOwner) html += '<button class="fb-link fb-del" type="button" data-fb-del data-id="' + esc(p.id) + '">删除</button>';
         html += '</div>';
         html += '<div class="fb-replies" data-fb-replies' + (p.replies.length ? '' : ' hidden') + '>';
         if (p.replies.length) {
           html += '<ul class="fb-reply-list">';
           for (var k = 0; k < p.replies.length; k++) {
             var r = p.replies[k];
-            html += '<li class="fb-reply">' + avatar(r.nick) + '<div><div class="fb-reply__meta"><b>' + esc(r.nick) + '</b><time>' + when(r.created) + '</time></div><div class="fb-reply__body">' + (r.comment || '') + '</div></div></li>';
+            var rdel = r.isOwner ? '<button class="fb-link fb-del" type="button" data-fb-del data-id="' + esc(r.id) + '">删除</button>' : '';
+            html += '<li class="fb-reply">' + avatar(r.nick) + '<div><div class="fb-reply__meta"><b>' + esc(r.nick) + '</b><time>' + when(r.created) + '</time>' + rdel + '</div><div class="fb-reply__body">' + (r.comment || '') + '</div></div></li>';
           }
           html += '</ul>';
         }
@@ -231,6 +240,20 @@
         if (frem) frem.hidden = true;
         return;
       }
+      var delBtn = t.closest('[data-fb-del]');
+      if (delBtn) {
+        var did = delBtn.getAttribute('data-id');
+        if (!did || delBtn.disabled) return;
+        if (!window.confirm('确定要删除这条评论吗？删除后无法恢复。')) return;
+        delBtn.disabled = true;
+        api('COMMENT_DELETE_FOR_USER', { id: did, accessToken: token }).then(function () {
+          return load();
+        }).catch(function (err) {
+          delBtn.disabled = false;
+          window.alert('删除失败：' + err.message);
+        });
+        return;
+      }
       var toggle = t.closest('[data-fb-toggle]');
       if (toggle) {
         var article = toggle.closest('.fb-post');
@@ -249,8 +272,10 @@
       render();
     });
 
+    var submittingPost = false;
     form.addEventListener('submit', function (e) {
       e.preventDefault();
+      if (submittingPost) return;
       msgEl.textContent = '';
       var tag = form.querySelector('[data-fb-tag]').value;
       var nick = form.querySelector('[data-fb-nick]').value.trim();
@@ -260,6 +285,9 @@
       if (!nick || !title) { msgEl.textContent = '请填写昵称和标题。'; return; }
       var comment = '<p>【' + esc(tag) + '】' + esc(title) + '</p>';
       content.split(/\n+/).forEach(function (line) { if (line.trim()) comment += '<p>' + esc(line.trim()) + '</p>'; });
+      submittingPost = true;
+      var submitBtn = form.querySelector('button[type="submit"]');
+      if (submitBtn) submitBtn.disabled = true;
       ensureToken().then(function () {
         return api('COMMENT_SUBMIT', {
           url: '/wiki/feedback', comment: comment, nick: nick, mail: mail, link: '', pid: '', rid: '',
@@ -270,14 +298,21 @@
         form.reset();
         prefillIdentity();
         form.hidden = true;
+        submittingPost = false;
+        if (submitBtn) submitBtn.disabled = false;
         return load();
-      }).catch(function (err) { msgEl.textContent = '发布失败：' + err.message; });
+      }).catch(function (err) {
+        msgEl.textContent = '发布失败：' + err.message + '（如果内容已发出，刷新页面看看）';
+        submittingPost = false;
+        if (submitBtn) submitBtn.disabled = false;
+      });
     });
 
     root.addEventListener('submit', function (e) {
       var f = e.target.closest ? e.target.closest('[data-fb-reply-form]') : null;
       if (!f) return;
       e.preventDefault();
+      if (f.dataset.submitting === '1') return;
       var rmsg = f.querySelector('[data-fb-rmsg]');
       var article = f.closest('.fb-post');
       var pid = article && article.getAttribute('data-post');
@@ -285,6 +320,9 @@
       var mail = f.querySelector('[data-fb-rmail]').value.trim();
       var text = f.querySelector('[data-fb-rcontent]').value.trim();
       if (!nick || !text) { if (rmsg) rmsg.textContent = '请填写昵称和内容。'; return; }
+      f.dataset.submitting = '1';
+      var rbtn = f.querySelector('button[type="submit"]');
+      if (rbtn) rbtn.disabled = true;
       ensureToken().then(function () {
         return api('COMMENT_SUBMIT', {
           url: '/wiki/feedback', comment: '<p>' + esc(text) + '</p>', nick: nick, mail: mail, link: '',
@@ -292,8 +330,14 @@
         });
       }).then(function () {
         try { localStorage.setItem('fb-nick', nick); localStorage.setItem('fb-mail', mail); } catch (err) {}
+        f.dataset.submitting = '';
+        if (rbtn) rbtn.disabled = false;
         return load();
-      }).catch(function (err) { if (rmsg) rmsg.textContent = '回复失败：' + err.message; });
+      }).catch(function (err) {
+        if (rmsg) rmsg.textContent = '回复失败：' + err.message + '（如果内容已发出，刷新页面看看）';
+        f.dataset.submitting = '';
+        if (rbtn) rbtn.disabled = false;
+      });
     });
 
     function ensureToken() {
