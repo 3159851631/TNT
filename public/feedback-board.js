@@ -13,6 +13,13 @@
   var token = '';
   // 和 Twikoo 官方前端用同一个 storage key，刷新后仍记得「我是谁」
   try { token = localStorage.getItem('twikoo-access-token') || ''; } catch (e) {}
+  // 作者模式 / 「已解决」状态（数据来自 /api/feedback-status，存在 R2）
+  var statusMap = {};
+  var statusLoading = null;
+  var authorKey = '';
+  try { authorKey = localStorage.getItem('fb-author-key') || ''; } catch (e) {}
+  var authorMode = false;
+  var authorVerifying = false;
 
   function esc(s) {
     return String(s || '').replace(/[&<>"']/g, function (c) {
@@ -75,6 +82,64 @@
     }
     if (!url) return letterAvatar(n);
     return '<img class="fb-avatar fb-avatar--img" src="' + esc(url) + '" alt="" loading="lazy" referrerpolicy="no-referrer" data-fb-avatar data-fb-nick="' + esc(n) + '" />';
+  }
+
+  function normalizeResolved(payload) {
+    var out = {};
+    var resolved = payload && payload.resolved;
+    if (resolved && typeof resolved === 'object') {
+      Object.keys(resolved).forEach(function (id) {
+        if (resolved[id]) out[id] = true;
+      });
+    }
+    return out;
+  }
+
+  function applyAuthorStatus(payload) {
+    if (payload && payload.resolved) statusMap = normalizeResolved(payload);
+  }
+
+  function loadResolvedStatus() {
+    if (statusLoading) return statusLoading;
+    statusLoading = fetch('/api/feedback-status', { cache: 'no-store' })
+      .then(function (r) {
+        if (!r.ok) throw new Error('status http ' + r.status);
+        return r.json();
+      })
+      .then(function (data) { applyAuthorStatus(data); return statusMap; })
+      .catch(function () { return statusMap; });
+    return statusLoading;
+  }
+
+  function authorHeaders(key) {
+    return { 'Content-Type': 'application/json', 'x-fb-author-key': key };
+  }
+
+  function checkAuthor(candidate) {
+    return fetch('/api/feedback-status', {
+      method: 'POST',
+      headers: authorHeaders(candidate),
+      body: JSON.stringify({ action: 'verify' }),
+    }).then(function (r) {
+      return r.json().catch(function () { return {}; }).then(function (data) {
+        return { ok: r.ok && !!(data && data.ok), status: r.status, data: data };
+      });
+    });
+  }
+
+  function refreshBoards() {
+    var roots = document.querySelectorAll('[data-fb]');
+    for (var i = 0; i < roots.length; i++) {
+      if (typeof roots[i].__fbRender === 'function') roots[i].__fbRender();
+    }
+  }
+
+  function updateAuthorUI() {
+    var btn = document.querySelector('[data-fb-author-open]');
+    if (!btn) return;
+    btn.textContent = authorMode ? '✓ 作者模式' : '✎ 作者登录';
+    btn.classList.toggle('is-on', authorMode);
+    btn.title = authorMode ? '已进入作者模式，点击退出' : '作者登录：登录后可标记已解决';
   }
 
   function initBoard(root) {
@@ -144,15 +209,20 @@
           if (hay.indexOf(keyword) < 0) continue;
         }
         shown++;
-        html += '<article class="fb-post" data-post="' + esc(p.id) + '">';
+        var resolved = !!statusMap[p.id];
+        html += '<article class="fb-post' + (resolved ? ' is-resolved' : '') + '" data-post="' + esc(p.id) + '">';
         html += '<header class="fb-post__head">';
         html += '<span class="fb-tag fb-tag--' + (p.tag === 'Bug' ? 'bug' : p.tag === '资料错误' ? 'data' : p.tag === '建议' ? 'idea' : 'other') + '">' + esc(p.tag) + '</span>';
         html += '<h3 class="fb-post__title">' + esc(p.title) + '</h3>';
+        if (resolved) html += '<span class="fb-resolved-badge">✓ 已解决</span>';
         html += '</header>';
         html += '<div class="fb-post__meta">' + avatar(p) + '<b>' + esc(p.nick) + '</b><span>·</span><time>' + when(p.created) + '</time></div>';
         if (p.bodyHtml) html += '<div class="fb-post__body wiki-prose">' + p.bodyHtml + '</div>';
         html += '<div class="fb-post__foot">';
         html += '<button class="fb-link" type="button" data-fb-toggle>' + (p.replies.length ? '收起回复' : '回复') + ' <span class="fb-count">' + p.replies.length + '</span></button>';
+        if (authorMode) {
+          html += '<button class="fb-link fb-solve' + (resolved ? ' is-on' : '') + '" type="button" data-fb-solve data-id="' + esc(p.id) + '" data-resolved="' + (resolved ? '1' : '0') + '" title="' + (resolved ? '点击撤销已解决标记' : '标记这条建议为已解决') + '">' + (resolved ? '✓ 已解决（取消）' : '✓ 标记已解决') + '</button>';
+        }
         if (p.isOwner) html += '<button class="fb-link fb-del" type="button" data-fb-del data-id="' + esc(p.id) + '">删除</button>';
         html += '</div>';
         html += '<div class="fb-replies" data-fb-replies' + (p.replies.length ? '' : ' hidden') + '>';
@@ -230,13 +300,14 @@
           p.replies = (childMap[c.id] || []).sort(function (a, b) { return a.created - b.created; });
           return p;
         });
-        render();
+        return loadResolvedStatus().then(function () { render(); });
       }).catch(function (err) {
         listEl.innerHTML = '<p class="fb__empty">加载失败：' + esc(err.message) + '（刷新页面重试）</p>';
       });
     }
 
     root.__fbLoad = load;
+    root.__fbRender = render;
 
     root.addEventListener('click', function (e) {
       var t = e.target;
@@ -280,6 +351,45 @@
         }).catch(function (err) {
           delBtn.disabled = false;
           window.alert('删除失败：' + err.message);
+        });
+        return;
+      }
+      var solveBtn = t.closest('[data-fb-solve]');
+      if (solveBtn) {
+        if (!authorMode || solveBtn.disabled) return;
+        var solveId = solveBtn.getAttribute('data-id');
+        if (!solveId) return;
+        var nextResolved = solveBtn.getAttribute('data-resolved') !== '1';
+        solveBtn.disabled = true;
+        solveBtn.textContent = '保存中…';
+        fetch('/api/feedback-status', {
+          method: 'POST',
+          headers: authorHeaders(authorKey),
+          body: JSON.stringify({ action: 'set', id: solveId, resolved: nextResolved }),
+        }).then(function (r) {
+          return r.json().catch(function () { return {}; }).then(function (data) {
+            if (!r.ok || !data || !data.ok) {
+              var err = new Error((data && data.error) || '请求失败');
+              err.status = r.status;
+              throw err;
+            }
+            applyAuthorStatus(data);
+            refreshBoards();
+          });
+        }).catch(function (err) {
+          var st = err && err.status;
+          if (st === 403 || st === 401) {
+            authorMode = false;
+            authorKey = '';
+            try { localStorage.removeItem('fb-author-key'); } catch (e3) {}
+            updateAuthorUI();
+            refreshBoards();
+            window.alert('作者登录已失效，请重新点「作者登录」。');
+          } else {
+            solveBtn.disabled = false;
+            solveBtn.textContent = solveBtn.getAttribute('data-resolved') === '1' ? '✓ 已解决（取消）' : '✓ 标记已解决';
+            window.alert('操作失败：' + ((err && err.message) || '网络错误'));
+          }
         });
         return;
       }
@@ -443,6 +553,99 @@
     document.querySelectorAll('[data-fb]').forEach(function (r) { if (r.__fbLoad) r.__fbLoad(); });
   }
 
+  /* ---------- 作者模式（反馈页专用：登录后可给帖子标记已解决） ---------- */
+  function maybeVerifyAuthor() {
+    var adminRoot = document.querySelector('[data-fb][data-admin]');
+    if (!adminRoot) {
+      if (authorMode) authorMode = false;
+      updateAuthorUI();
+      return;
+    }
+    updateAuthorUI();
+    if (authorMode || authorVerifying || !authorKey) return;
+    authorVerifying = true;
+    checkAuthor(authorKey).then(function (res) {
+      authorVerifying = false;
+      if (res.ok) {
+        applyAuthorStatus(res.data);
+        authorMode = true;
+        updateAuthorUI();
+        refreshBoards();
+      } else if (res.status === 403) {
+        authorKey = '';
+        try { localStorage.removeItem('fb-author-key'); } catch (e) {}
+        updateAuthorUI();
+        refreshBoards();
+      }
+    }).catch(function () { authorVerifying = false; });
+  }
+
+  function openAuthorModal() {
+    var modal = document.querySelector('[data-fb-author-modal]');
+    if (!modal) return;
+    // 作者登录表单的 submit 必须绑在表单自己身上：Astro 的路由在 document 上监听 submit，
+    // 如果我们也监听 document，会晚于路由执行，导致页面被客户端路由刷新。
+    var form = modal.querySelector('[data-fb-author-form]');
+    if (form && !form.__fbAuthorSubmitBound) {
+      form.__fbAuthorSubmitBound = '1';
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        submitAuthorLogin(form);
+      });
+    }
+    modal.hidden = false;
+    var input = modal.querySelector('[data-fb-author-key]');
+    var msg = modal.querySelector('[data-fb-author-msg]');
+    if (msg) msg.textContent = '';
+    if (input) {
+      input.value = '';
+      setTimeout(function () { try { input.focus(); } catch (e) {} }, 30);
+    }
+  }
+
+  function closeAuthorModal() {
+    var modal = document.querySelector('[data-fb-author-modal]');
+    if (modal) modal.hidden = true;
+  }
+
+  function submitAuthorLogin(form) {
+    var input = form.querySelector('[data-fb-author-key]');
+    var msg = form.querySelector('[data-fb-author-msg]');
+    var btn = form.querySelector('button[type="submit"]');
+    var candidate = input ? input.value.trim() : '';
+    if (!candidate) {
+      if (msg) msg.textContent = '请输入作者密码。';
+      if (input) input.focus();
+      return;
+    }
+    if (form.dataset.busy === '1') return;
+    form.dataset.busy = '1';
+    if (btn) btn.disabled = true;
+    if (msg) msg.textContent = '验证中…';
+    checkAuthor(candidate).then(function (res) {
+      form.dataset.busy = '';
+      if (btn) btn.disabled = false;
+      if (res.ok) {
+        authorKey = candidate;
+        try { localStorage.setItem('fb-author-key', candidate); } catch (e) {}
+        applyAuthorStatus(res.data);
+        authorMode = true;
+        updateAuthorUI();
+        refreshBoards();
+        closeAuthorModal();
+      } else if (res.status === 403) {
+        if (msg) msg.textContent = '作者密码不正确。';
+        if (input) input.focus();
+      } else {
+        if (msg) msg.textContent = '验证失败：' + ((res.data && res.data.error) || '服务暂时不可用');
+      }
+    }).catch(function () {
+      form.dataset.busy = '';
+      if (btn) btn.disabled = false;
+      if (msg) msg.textContent = '验证失败：网络错误，请稍后再试。';
+    });
+  }
+
   if (!window.__fbAdminBound) {
     window.__fbAdminBound = true;
     document.addEventListener('click', function (e) {
@@ -452,8 +655,32 @@
     });
   }
 
+  if (!window.__fbAuthorBound) {
+    window.__fbAuthorBound = true;
+    document.addEventListener('click', function (e) {
+      var t = e.target;
+      if (!t || !t.closest) return;
+      if (t.closest('[data-fb-author-open]')) {
+        if (authorMode) {
+          if (window.confirm('退出作者模式吗？')) {
+            authorMode = false;
+            authorKey = '';
+            try { localStorage.removeItem('fb-author-key'); } catch (err) {}
+            updateAuthorUI();
+            refreshBoards();
+          }
+        } else {
+          openAuthorModal();
+        }
+        return;
+      }
+      if (t.closest('[data-fb-author-close]')) closeAuthorModal();
+    });
+  }
+
   function scan() {
     document.querySelectorAll('[data-fb]').forEach(initBoard);
+    maybeVerifyAuthor();
   }
 
   scan();

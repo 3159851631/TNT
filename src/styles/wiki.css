@@ -2233,3 +2233,77 @@ body.wiki-modal-open { overflow: hidden; }
   .wiki-update { transition: none; }
   .wiki-versions__panel { animation: none; }
 }
+
+
+/* ---- 反馈板：作者模式 + 已解决高亮 ---- */
+.fb-author-btn {
+  background: transparent;
+  border: 1px solid rgba(198, 164, 104, 0.35);
+  color: var(--w-gold, #c6a468);
+  font-size: 12px;
+  padding: 6px 12px;
+  border-radius: 3px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.fb-author-btn:hover { border-color: rgba(198, 164, 104, 0.85); }
+.fb-author-btn.is-on {
+  color: #cfe3b4;
+  border-color: rgba(159, 192, 124, 0.65);
+  background: rgba(159, 192, 124, 0.1);
+}
+
+.fb-author-modal .fb-admin__panel {
+  width: min(430px, 92vw);
+  height: auto;
+  max-height: 88vh;
+  border-radius: 6px;
+}
+.fb-author-modal .fb-admin__body { padding: 16px 18px 18px; }
+.fb-author-form { display: flex; flex-direction: column; gap: 10px; }
+.fb-author-label { font-size: 12px; color: var(--w-muted, #8b8574); }
+.fb-author-input { width: 100%; box-sizing: border-box; flex: none; }
+.fb-author-tip { margin: 0; font-size: 12px; line-height: 1.7; color: var(--w-muted, #8b8574); }
+.fb-author-actions { display: flex; justify-content: flex-end; gap: 8px; }
+
+/* 已解决的帖子：金绿高亮 + 徽章 */
+.fb-post.is-resolved {
+  position: relative;
+  border-color: rgba(159, 192, 124, 0.55);
+  background: linear-gradient(180deg, rgba(30, 44, 31, 0.96), rgba(12, 20, 13, 0.94));
+  box-shadow: 0 0 0 1px rgba(198, 164, 104, 0.12), 0 0 26px rgba(159, 192, 124, 0.16), 0 0 2px rgba(198, 164, 104, 0.35) inset;
+}
+.fb-post.is-resolved::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 12px;
+  bottom: 12px;
+  width: 3px;
+  border-radius: 0 2px 2px 0;
+  background: linear-gradient(180deg, #e6c47f, #9fc07c);
+}
+.fb-post.is-resolved .fb-post__title { color: #f1ead6; }
+.fb-resolved-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: #16220f;
+  background: linear-gradient(135deg, #e6c47f, #b6d391);
+  box-shadow: 0 0 14px rgba(159, 192, 124, 0.35);
+  white-space: nowrap;
+}
+.fb-solve { color: #9fc07c; }
+.fb-solve:hover { color: #cfe3b4; }
+.fb-solve.is-on { color: #e0efcd; }
+.fb-solve:disabled { opacity: 0.55; cursor: default; }
+
+@media (max-width: 700px) {
+  .fb-author-btn { padding: 5px 10px; }
+  .fb-author-modal .fb-admin__panel { width: calc(100vw - 24px); height: auto; }
+}

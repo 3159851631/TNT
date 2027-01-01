@@ -17,7 +17,12 @@ const { compact = false, admin = false } = Astro.props;
       <button class="wiki-chip" type="button" data-fb-filter="其他">其他</button>
     </div>
     <input class="wiki-filter__search fb__search" type="search" placeholder="搜索建议…" data-fb-search aria-label="搜索建议" />
-    {admin && <button class="fb-admin-btn" type="button" data-fb-admin-open title="管理设置">⚙ 管理</button>}
+    {admin && (
+      <>
+        <button class="fb-author-btn" type="button" data-fb-author-open title="作者登录：登录后可标记已解决">✎ 作者登录</button>
+        <button class="fb-admin-btn" type="button" data-fb-admin-open title="管理设置">⚙ 管理</button>
+      </>
+    )}
   </div>
 
   <form class="fb__form" data-fb-form hidden>
@@ -55,6 +60,30 @@ const { compact = false, admin = false } = Astro.props;
         <button class="fb-admin__close" type="button" data-fb-admin-close aria-label="关闭">×</button>
       </header>
       <div class="fb-admin__body" data-fb-admin-mount></div>
+    </div>
+  </div>
+)}
+
+{admin && (
+  <div class="fb-admin fb-author-modal" data-fb-author-modal hidden>
+    <div class="fb-admin__backdrop" data-fb-author-close></div>
+    <div class="fb-admin__panel">
+      <header class="fb-admin__head">
+        <b>作者模式</b>
+        <button class="fb-admin__close" type="button" data-fb-author-close aria-label="关闭">×</button>
+      </header>
+      <div class="fb-admin__body">
+        <form class="fb-author-form" data-fb-author-form>
+          <label class="fb-author-label" for="fb-author-key">作者密码</label>
+          <input class="fb__input fb-author-input" id="fb-author-key" type="password" data-fb-author-key placeholder="请输入作者密码" autocomplete="current-password" required />
+          <p class="fb-author-tip">登录后可以在每条建议旁点「✓ 标记已解决」，所有玩家都会看到已解决的高亮效果。</p>
+          <p class="fb__msg" data-fb-author-msg></p>
+          <div class="fb-author-actions">
+            <button class="wiki-btn" type="button" data-fb-author-close>取消</button>
+            <button class="wiki-btn wiki-btn--primary" type="submit">登录</button>
+          </div>
+        </form>
+      </div>
     </div>
   </div>
 )}
